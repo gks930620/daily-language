@@ -1,0 +1,333 @@
+{
+  "schema_version": 1,
+  "lang": "en",
+  "date": "2026-11-29",
+  "passage_note": "과학·인프라 — 태양 폭풍(우주 기상)이 전력망·위성에 주는 위협과, 드물다는 이유로 대비를 미루는 전력회사들(해설 기사)",
+  "sentences": [
+    {
+      "en": "For most of human history, a violent flare on the surface of the sun was a harmless curiosity, noticed only by those lucky enough to glimpse an unusually vivid aurora.",
+      "ko": "인류 역사의 대부분 동안 태양 표면의 격렬한 플레어는 무해한 진기한 현상에 지나지 않았고, 이례적으로 선명한 오로라를 언뜻 볼 만큼 운이 좋은 사람들만 그것을 알아차렸다.",
+      "structure": "· noticed only by ~ : 과거분사구가 a harmless curiosity를 뒤에서 보충 설명(수동 의미 — '~에 의해서만 알아차려진').\n· those lucky enough to ~ = those (who were) lucky enough to ~ : 형용사구가 those(사람들)를 뒤에서 수식.\n· 형용사 + enough to부정사 = '~할 만큼 충분히 …한'.",
+      "vocab_notes": [
+        { "word": "for most of human history", "ko": "인류 역사의 대부분 동안" },
+        { "word": "violent", "ko": "격렬한, 맹렬한" },
+        { "word": "flare", "ko": "(태양) 플레어, 확 타오르는 폭발" },
+        { "word": "surface", "ko": "표면" },
+        { "word": "harmless", "ko": "무해한" },
+        { "word": "curiosity", "ko": "진기한 것, 신기한 구경거리" },
+        { "word": "notice", "ko": "알아차리다" },
+        { "word": "those", "ko": "(~한) 사람들" },
+        { "word": "lucky enough to", "ko": "~할 만큼 운이 좋은" },
+        { "word": "glimpse", "ko": "언뜻 보다" },
+        { "word": "unusually", "ko": "이례적으로, 유난히" },
+        { "word": "vivid", "ko": "선명한, 생생한" },
+        { "word": "aurora", "ko": "오로라, 극광" }
+      ]
+    },
+    {
+      "en": "Today, however, a society tethered to satellites, power grids and GPS has made itself acutely susceptible to what scientists call space weather — bursts of charged particles that can induce stray currents in long transmission lines and scramble radio signals.",
+      "ko": "그러나 오늘날 인공위성과 전력망, GPS에 매여 있는 사회는 과학자들이 '우주 기상'이라 부르는 것, 즉 긴 송전선에 엉뚱한 전류를 유도하고 전파 신호를 교란할 수 있는 하전 입자의 분출에 스스로를 극도로 취약하게 만들어 놓았다.",
+      "structure": "· 주어 a society를 과거분사구 tethered to ~ 가 뒤에서 수식하고, 본동사는 has made(현재완료).\n· make + 재귀대명사 + 형용사(susceptible) : 5형식 — '스스로를 ~하게 만들다'.\n· what scientists call space weather : 관계대명사 what + call A B(A를 B라 부르다) 구조 — '과학자들이 우주 기상이라 부르는 것'.\n· 대시(—) 뒤는 space weather를 풀어 쓴 동격 설명. that은 주격 관계대명사(선행사 bursts of charged particles)이고, 동사 induce와 scramble이 and로 병렬.",
+      "vocab_notes": [
+        { "word": "however", "ko": "그러나" },
+        { "word": "tethered to", "ko": "~에 (밧줄로) 매인, 묶인" },
+        { "word": "satellite", "ko": "인공위성" },
+        { "word": "power grid", "ko": "전력망" },
+        { "word": "make oneself", "ko": "스스로를 (~하게) 만들다" },
+        { "word": "acutely", "ko": "극도로, 심각하게" },
+        { "word": "susceptible to", "ko": "~에 취약한, 영향받기 쉬운" },
+        { "word": "what scientists call", "ko": "과학자들이 ~라고 부르는 것" },
+        { "word": "space weather", "ko": "우주 기상(태양 활동이 지구 주변에 일으키는 변화)" },
+        { "word": "burst", "ko": "분출, 폭발" },
+        { "word": "charged particle", "ko": "하전 입자(전기를 띤 입자)" },
+        { "word": "induce", "ko": "(전류를) 유도하다; 유발하다" },
+        { "word": "stray current", "ko": "누설 전류(엉뚱한 곳으로 흐르는 전류)" },
+        { "word": "transmission line", "ko": "송전선" },
+        { "word": "scramble", "ko": "뒤죽박죽으로 만들다, 교란하다" },
+        { "word": "radio signal", "ko": "전파 신호" }
+      ]
+    },
+    {
+      "en": "The most cited cautionary tale is the Carrington Event of 1859, a geomagnetic storm so intense that telegraph wires sparked and some operators reportedly received electric shocks.",
+      "ko": "가장 많이 인용되는 교훈담은 1859년의 캐링턴 사건으로, 이 지자기 폭풍은 너무도 강력해서 전신선에서 불꽃이 튀었고 일부 전신 기사는 감전되기까지 했다고 전해진다.",
+      "structure": "· a geomagnetic storm ~ 은 the Carrington Event of 1859와 동격.\n· so + 형용사 + that ~ : '너무 ~해서 …하다'(결과). so intense that ~ 전체가 storm을 뒤에서 수식.\n· reportedly는 '전해진 바에 따르면'이라는 문장 부사 — 사실 확인이 덜 된 내용을 전할 때 기사에서 즐겨 쓴다.",
+      "vocab_notes": [
+        { "word": "most cited", "ko": "가장 많이 인용되는" },
+        { "word": "cautionary tale", "ko": "교훈담, 경계로 삼을 이야기" },
+        { "word": "the Carrington Event", "ko": "캐링턴 사건(1859년 관측 사상 최대급 태양 폭풍)" },
+        { "word": "geomagnetic storm", "ko": "지자기 폭풍" },
+        { "word": "intense", "ko": "강렬한, 극심한" },
+        { "word": "telegraph wire", "ko": "전신선" },
+        { "word": "spark", "ko": "불꽃을 튀기다" },
+        { "word": "operator", "ko": "(전신) 기사, 조작자" },
+        { "word": "reportedly", "ko": "전해진 바에 따르면" },
+        { "word": "receive an electric shock", "ko": "감전되다" }
+      ]
+    },
+    {
+      "en": "Were a storm of comparable strength to strike now, insurers estimate, it could cripple high-voltage transformers that take months, if not years, to replace, plunging entire regions into prolonged blackouts.",
+      "ko": "보험업계의 추산으로는, 그에 맞먹는 세기의 폭풍이 지금 덮친다면 교체하는 데 몇 달, 어쩌면 몇 년이 걸리는 고압 변압기를 마비시켜 지역 전체를 장기 정전에 빠뜨릴 수 있다.",
+      "structure": "· Were a storm ~ to strike = If a storm were to strike : 가정법 미래(were to)에서 if를 생략하면서 주어·동사가 도치.\n· insurers estimate는 삽입절 — '보험사들의 추산에 따르면'.\n· take + 시간 + to부정사 : '~하는 데 (시간이) 걸리다'. that은 주격 관계대명사(선행사 transformers).\n· A, if not B : 'B까지는 아니더라도 A' → 'A, 어쩌면 B'.\n· plunging ~ : 앞 내용의 결과를 나타내는 분사구문.",
+      "vocab_notes": [
+        { "word": "comparable", "ko": "비슷한, 맞먹는" },
+        { "word": "strength", "ko": "세기, 강도" },
+        { "word": "strike", "ko": "덮치다, 강타하다" },
+        { "word": "insurer", "ko": "보험사" },
+        { "word": "estimate", "ko": "추산하다" },
+        { "word": "cripple", "ko": "무력화하다, 마비시키다" },
+        { "word": "high-voltage", "ko": "고압의, 고전압의" },
+        { "word": "transformer", "ko": "변압기" },
+        { "word": "if not years", "ko": "어쩌면 몇 년까지도" },
+        { "word": "replace", "ko": "교체하다" },
+        { "word": "plunge A into B", "ko": "A를 B(상태)에 빠뜨리다" },
+        { "word": "entire", "ko": "전체의" },
+        { "word": "prolonged", "ko": "장기화된, 오래 끄는" },
+        { "word": "blackout", "ko": "정전" }
+      ]
+    },
+    {
+      "en": "Yet because such storms are rare and their forecasts notoriously imprecise, utilities have been slow to invest in protective equipment, preferring to gamble that the next big one will not arrive on their watch.",
+      "ko": "그러나 이런 폭풍은 드물고 그 예보는 부정확하기로 악명 높아서, 전력회사들은 보호 장비에 대한 투자를 미적거려 왔고, 차라리 다음 대형 폭풍이 자기네 임기 중에는 오지 않으리라는 쪽에 운을 거는 편을 택해 왔다.",
+      "structure": "· their forecasts (are) notoriously imprecise : 앞 절과 겹치는 be동사 are가 생략된 형태.\n· have been slow to ~ : 현재완료(계속) — '(지금까지) ~하는 데 굼떴다'.\n· preferring to ~ : 부대상황(동시 동작)의 분사구문 — '~하는 편을 택하면서'.\n· the next big one의 one은 storm을 받는 대명사. gamble that ~ 의 that은 명사절 접속사.",
+      "vocab_notes": [
+        { "word": "yet", "ko": "그러나, 그럼에도" },
+        { "word": "rare", "ko": "드문" },
+        { "word": "forecast", "ko": "예보, 예측" },
+        { "word": "notoriously", "ko": "악명 높게, (나쁜 쪽으로) 유명하게" },
+        { "word": "imprecise", "ko": "부정확한" },
+        { "word": "utility", "ko": "(전기·가스 등) 공익사업체, 전력회사" },
+        { "word": "be slow to", "ko": "~하는 데 굼뜨다, 좀처럼 ~하지 않다" },
+        { "word": "invest in", "ko": "~에 투자하다" },
+        { "word": "protective equipment", "ko": "보호 장비" },
+        { "word": "prefer to", "ko": "(차라리) ~하는 쪽을 택하다" },
+        { "word": "gamble", "ko": "(~라는 쪽에) 운을 걸다, 도박하다" },
+        { "word": "the next big one", "ko": "다음번 대형 (폭풍)" },
+        { "word": "on one's watch", "ko": "~의 재임·담당 기간 중에" }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "headword": "geomagnetic",
+      "pos": "a.",
+      "ko": "지자기의",
+      "example_en": "Airlines rerouted several polar flights after forecasters warned of a strong geomagnetic storm.",
+      "example_ko": "예보관들이 강한 지자기 폭풍을 경고하자 항공사들은 극지 항로 몇 편의 경로를 바꿨다.",
+      "collocations": ["geomagnetic storm", "geomagnetic field"],
+      "note": "geo-(땅·지구) + magnetic(자기의) — geography(땅+기록=지리)·geology(땅+학문=지질학)·geothermal(땅+열=지열)과 같은 geo-다. 앞부분만 보면 뜻이 풀린다.",
+      "family": [
+        { "word": "magnetic", "pos": "a.", "ko": "자기의, 자석 같은" },
+        { "word": "magnetism", "pos": "n.", "ko": "자기(력); (사람의) 매력" },
+        { "word": "geothermal", "pos": "a.", "ko": "지열의" }
+      ]
+    },
+    {
+      "headword": "flare",
+      "pos": "n./v.",
+      "ko": "확 타오름, (태양) 플레어; 확 타오르다, (갈등이) 불거지다",
+      "example_en": "Tensions between the two unions flared again when the contract talks collapsed.",
+      "example_ko": "계약 협상이 결렬되자 두 노조 사이의 갈등이 다시 불거졌다.",
+      "collocations": ["solar flare", "flare up", "tempers flare"],
+      "note": "핵심 그림은 '잠잠하던 불이 순간 확 치솟는 것' — 그래서 태양 폭발, 분쟁 재발(violence flared up), 지병 재발(my back pain flared up), 화(tempers flared)에 두루 쓴다. flare-up은 명사로 '재발·발발'.",
+      "related": [
+        { "word": "flair", "ko": "재능, 감각", "note": "발음이 같은 동음이의어 — a flair for languages(언어에 대한 재능). 철자 ai냐 a-e냐로 구별" }
+      ]
+    },
+    {
+      "headword": "glimpse",
+      "pos": "n./v.",
+      "ko": "언뜻 봄; 언뜻 보다",
+      "example_en": "The quarterly report offers a rare glimpse into how the company sets its prices.",
+      "example_ko": "그 분기 보고서는 회사가 가격을 어떻게 정하는지 엿볼 수 있는 드문 기회를 준다.",
+      "collocations": ["catch a glimpse of", "a rare glimpse into"],
+      "note": "시사 영어에서는 실제로 '보는' 것보다 '내부 사정을 엿보게 해 준다(offer a glimpse into)'는 비유로 훨씬 자주 나온다.",
+      "related": [
+        { "word": "glance", "ko": "흘끗 보다", "note": "glance는 '보는 사람이 일부러 짧게 본다', glimpse는 '(우연히·잠깐) 눈에 들어온다' — glance at, catch a glimpse of" }
+      ]
+    },
+    {
+      "headword": "aurora",
+      "pos": "n.",
+      "ko": "오로라, 극광",
+      "example_en": "Tour operators in northern Norway sold out aurora-viewing packages as solar activity peaked.",
+      "example_ko": "태양 활동이 정점에 이르자 노르웨이 북부의 여행사들은 오로라 관측 상품을 매진시켰다.",
+      "collocations": ["aurora borealis", "see the aurora"],
+      "note": "로마 신화의 새벽 여신 Aurora에서 왔다. 북극광은 aurora borealis(borealis = 북쪽의), 남극광은 aurora australis(australis = 남쪽의 — Australia와 같은 뿌리).",
+      "family": [
+        { "word": "aurora borealis", "ko": "북극광 (= the northern lights)" },
+        { "word": "aurora australis", "ko": "남극광 (= the southern lights)" }
+      ]
+    },
+    {
+      "headword": "acute",
+      "pos": "a.",
+      "ko": "극심한, 심각한; (병이) 급성의; 예리한",
+      "example_en": "The hospital is facing an acute shortage of nurses this winter.",
+      "example_ko": "그 병원은 올겨울 극심한 간호사 부족을 겪고 있다.",
+      "collocations": ["acute shortage", "acutely aware of", "acute pain"],
+      "note": "라틴어 acus(바늘)에서 — '뾰족하게 찌르는' 느낌이라 '극심한·급성의·예리한'이 모두 나온다. 의학에서 acute(급성) ↔ chronic(만성)은 짝으로 외운다. acutely aware of(뼈저리게 의식하는)는 빈출 표현.",
+      "family": [
+        { "word": "acutely", "pos": "ad.", "ko": "극도로, 절실히" },
+        { "word": "acuity", "pos": "n.", "ko": "(감각·판단의) 예리함" }
+      ],
+      "related": [
+        { "word": "chronic", "ko": "만성의", "note": "반의어 — acute는 갑자기 심하게, chronic은 오래 끈질기게" }
+      ]
+    },
+    {
+      "headword": "induce",
+      "pos": "v.",
+      "ko": "유발하다; 설득해 ~하게 하다; (전류를) 유도하다",
+      "example_en": "The company offered generous bonuses to induce senior engineers to stay.",
+      "example_ko": "회사는 선임 엔지니어들이 남도록 유도하기 위해 후한 보너스를 제시했다.",
+      "collocations": ["induce sb to do", "stress-induced", "induce labor"],
+      "note": "in-(안으로) + duc(이끌다) — 어떤 상태 '안으로 끌고 들어간다'. produce(앞으로 이끌다=생산)·reduce(뒤로 이끌다=줄이다)·deduce(끌어내다=추론)와 같은 duc 계열. -induced는 '~로 인한'(sleep-induced, stress-induced).",
+      "family": [
+        { "word": "inducement", "pos": "n.", "ko": "유인책, 장려금" },
+        { "word": "induction", "pos": "n.", "ko": "(전자기) 유도; 귀납; 신입 교육" }
+      ],
+      "related": [
+        { "word": "deduce", "ko": "추론하다", "note": "induce(유발하다)와 철자 한 글자 차이 — 뜻은 완전히 다르니 주의" }
+      ]
+    },
+    {
+      "headword": "stray",
+      "pos": "a./v.",
+      "ko": "길 잃은, 엉뚱한 곳으로 빗나간; (정해진 길에서) 벗어나다",
+      "example_en": "The speaker strayed from the agenda and spent twenty minutes on an unrelated topic.",
+      "example_ko": "발표자는 안건에서 벗어나 관련 없는 주제로 20분을 보냈다.",
+      "collocations": ["stray from the topic", "stray dog", "stray bullet"],
+      "note": "'있어야 할 곳에서 벗어나 떠도는' 이미지 — 길고양이(stray cat), 유탄(stray bullet), 누설 전류(stray current), 주제 이탈(stray from)이 모두 같은 그림이다."
+    },
+    {
+      "headword": "scramble",
+      "pos": "v./n.",
+      "ko": "허둥지둥 서두르다, 앞다퉈 ~하다; 뒤섞다, (신호를) 교란하다",
+      "example_en": "Retailers scrambled to restock shelves after the supply disruption ended.",
+      "example_ko": "공급 차질이 끝나자 소매업체들은 앞다퉈 진열대를 다시 채웠다.",
+      "collocations": ["scramble to do", "a scramble for", "scrambled eggs"],
+      "note": "기본 그림은 '뒤죽박죽 마구 섞임' — 계란을 휘저으면 scrambled eggs, 신호를 뒤섞으면 '교란', 사람들이 뒤엉켜 움직이면 '앞다퉈 서두르다(scramble to do)'. 뉴스에선 scramble to ~ 가 압도적으로 많이 나온다."
+    },
+    {
+      "headword": "ionosphere",
+      "pos": "n.",
+      "ko": "전리층",
+      "example_en": "Disturbances in the ionosphere can degrade the accuracy of GPS navigation for hours.",
+      "example_ko": "전리층의 교란은 몇 시간 동안 GPS 내비게이션의 정확도를 떨어뜨릴 수 있다.",
+      "collocations": ["ionospheric disturbance", "the upper ionosphere"],
+      "note": "ion(이온) + sphere(구·층) = 태양 에너지로 기체가 이온화된 대기층. 같은 -sphere 계열로 atmosphere(대기)·stratosphere(성층권)·biosphere(생물권)가 있다.",
+      "family": [
+        { "word": "ionospheric", "pos": "a.", "ko": "전리층의" },
+        { "word": "stratosphere", "pos": "n.", "ko": "성층권" },
+        { "word": "biosphere", "pos": "n.", "ko": "생물권" }
+      ]
+    },
+    {
+      "headword": "cautionary",
+      "pos": "a.",
+      "ko": "경고의, 교훈이 되는",
+      "example_en": "The startup's sudden collapse has become a cautionary tale for investors chasing rapid growth.",
+      "example_ko": "그 스타트업의 갑작스러운 몰락은 급성장을 좇는 투자자들에게 교훈담이 되었다.",
+      "collocations": ["cautionary tale", "cautionary note"],
+      "note": "cautionary tale(교훈이 되는 실패담)이 거의 한 단어처럼 굳어 쓰인다. -ary는 '~에 관한' 형용사 어미 — 행동이 조심스럽다는 cautious와 달리 cautionary는 '경고를 담은' 이야기·말에 붙는다.",
+      "related": [
+        { "word": "cautious", "ko": "조심스러운", "note": "사람·태도에 — a cautious investor. cautionary는 이야기·메시지에 — a cautionary tale" }
+      ]
+    },
+    {
+      "headword": "cripple",
+      "pos": "v.",
+      "ko": "(기능을) 마비시키다, 심각한 손상을 입히다",
+      "example_en": "A cyberattack crippled the port's booking system for nearly a week.",
+      "example_ko": "사이버 공격으로 그 항만의 예약 시스템이 거의 일주일간 마비되었다.",
+      "collocations": ["cripple the economy", "crippling debt", "crippling costs"],
+      "note": "원래 '불구로 만들다'라는 뜻이라 사람에게 쓰면 모욕적이니 피하고, 시사에서는 시스템·경제·기업을 '제 기능을 못 하게 만들다'로만 쓴다. 형용사 crippling(감당 못 할 만큼 심한)도 crippling debt처럼 빈출."
+    },
+    {
+      "headword": "transformer",
+      "pos": "n.",
+      "ko": "변압기",
+      "example_en": "Utilities have warned that a shortage of transformers is delaying new housing projects.",
+      "example_ko": "전력회사들은 변압기 부족이 신규 주택 사업을 지연시키고 있다고 경고했다.",
+      "collocations": ["power transformer", "transformer shortage"],
+      "note": "trans-(바꿔) + form(모양) — '형태를 바꾸는 것'으로 전기에선 전압을 바꾸는 변압기다. AI 모델 이름(Transformer)도 같은 단어 — 입력을 다른 표현으로 '변환'한다는 뜻.",
+      "family": [
+        { "word": "transform", "pos": "v.", "ko": "변형시키다, 탈바꿈시키다" },
+        { "word": "transformation", "pos": "n.", "ko": "변화, 변혁" }
+      ]
+    },
+    {
+      "headword": "comparable",
+      "pos": "a.",
+      "ko": "비슷한, 맞먹는, 비교할 만한",
+      "example_en": "Rents downtown are now comparable to those in the suburbs.",
+      "example_ko": "이제 도심 임대료가 교외 임대료와 맞먹는 수준이다.",
+      "collocations": ["comparable to", "comparable figures", "on a comparable basis"],
+      "note": "compare(비교하다) + -able — '비교할 수 있을 만큼 비슷한'. 발음은 강세가 앞에 오는 [캄퍼러블]이 표준이다(compare와 강세 위치가 다름).",
+      "related": [
+        { "word": "comparative", "ko": "비교의, 상대적인", "note": "comparable은 '서로 비슷한', comparative는 '비교를 통한' — comparative advantage(비교 우위), comparative study(비교 연구)" }
+      ]
+    },
+    {
+      "headword": "imprecise",
+      "pos": "a.",
+      "ko": "부정확한, 정밀하지 못한",
+      "example_en": "Critics argue that the survey's imprecise wording produced misleading results.",
+      "example_ko": "비판자들은 설문 문항의 부정확한 표현이 오해를 부르는 결과를 낳았다고 주장한다.",
+      "collocations": ["imprecise measurement", "notoriously imprecise"],
+      "note": "im-(부정) + precise(정밀한). inaccurate는 '틀렸다'에 가깝고 imprecise는 '대충이라 범위가 넓다'에 가깝다 — 예보가 '내일 비 올 수도'처럼 흐릿한 게 imprecise.",
+      "family": [
+        { "word": "precise", "pos": "a.", "ko": "정밀한, 정확한" },
+        { "word": "precision", "pos": "n.", "ko": "정밀성" }
+      ],
+      "related": [
+        { "word": "inaccurate", "ko": "부정확한(틀린)", "note": "accurate=과녁에 맞음, precise=흩어지지 않고 좁게 모임 — 둘은 다른 개념" }
+      ]
+    },
+    {
+      "headword": "gamble",
+      "pos": "v./n.",
+      "ko": "도박하다, (위험을 무릅쓰고) ~에 걸다; 도박, 모험",
+      "example_en": "The airline is gambling that demand for business travel will recover next year.",
+      "example_ko": "그 항공사는 내년에 출장 수요가 회복되리라는 쪽에 승부를 걸고 있다.",
+      "collocations": ["gamble that ~", "a calculated gamble", "the gamble paid off"],
+      "note": "시사에선 카지노보다 '불확실한 결과에 전략을 거는 것'으로 쓴다. gamble that + 절(~라는 데 걸다), The gamble paid off(모험이 성공했다)가 단골 표현.",
+      "related": [
+        { "word": "gambit", "ko": "(선수를 치는) 계략, 수", "note": "gamble은 운에 거는 모험, gambit은 이득을 노리고 계산해서 두는 '한 수' — an opening gambit" }
+      ]
+    },
+    {
+      "headword": "on one's watch",
+      "pos": "idiom",
+      "ko": "~의 재임·담당 기간 중에",
+      "example_en": "The CEO insisted that no customer data had been leaked on her watch.",
+      "example_ko": "그 최고경영자는 자신의 재임 중에는 고객 정보가 유출된 적이 없다고 주장했다.",
+      "collocations": ["not on my watch", "happen on sb's watch"],
+      "note": "watch는 원래 '보초 근무'. '내가 보초 서는 동안'이라 책임 소재를 따질 때 쓴다 — Not on my watch!(내가 있는 한 그런 일은 없다)는 회화에서도 자주 나온다."
+    },
+    {
+      "headword": "blackout",
+      "pos": "n.",
+      "ko": "정전; (보도·정보의) 차단; 일시적 의식 상실",
+      "example_en": "The heat wave triggered rolling blackouts across the region.",
+      "example_ko": "폭염으로 그 지역 전역에 순환 정전이 일어났다.",
+      "collocations": ["rolling blackouts", "media blackout", "blackout period"],
+      "note": "'까맣게(black) 꺼져 나감(out)' — 전기가 나가도, 뉴스가 막혀도(media blackout), 기억이 끊겨도 blackout. 주식에서 blackout period는 임원의 자사주 거래 금지 기간.",
+      "related": [
+        { "word": "outage", "ko": "(전기·서비스) 중단", "note": "outage는 전기·인터넷·서버 등 서비스 중단 전반의 중립적 용어, blackout은 주로 전기가 나가 '깜깜해진' 상황" }
+      ]
+    },
+    {
+      "headword": "harbinger",
+      "pos": "n.",
+      "ko": "전조, 조짐(을 알리는 것)",
+      "example_en": "Some economists see the slump in shipping rates as a harbinger of a global slowdown.",
+      "example_ko": "일부 경제학자들은 해운 운임의 급락을 세계 경기 둔화의 전조로 본다.",
+      "collocations": ["a harbinger of", "harbinger of doom"],
+      "note": "원래 '앞서 가서 묵을 곳을 마련하는 사람' — 본대가 오기 전에 먼저 나타나는 존재라 '전조'가 됐다. 주로 a harbinger of + 나쁜 일 형태로 쓴다.",
+      "related": [
+        { "word": "herald", "ko": "예고하다; 전령", "note": "herald는 동사로도 쓰이고 좋은 소식에도 쓴다. harbinger는 명사 전용, 불길한 쪽에 더 자주" }
+      ]
+    }
+  ]
+}

@@ -944,6 +944,14 @@
       "content_sha256": "1dc8c043f7117d5a6a0b6885cc8767264aae154f12dbd22f4b54ddf05d78cb7c",
       "notes": [],
       "built_at": "2026-11-28T01:20:09.822Z"
+    },
+    "2026-11-29": {
+      "prepared_at": "2026-11-28T23:26:32.451Z",
+      "settled": true,
+      "settled_at": "2026-11-28T23:29:10.580Z",
+      "content_sha256": "7b00195b444697872a73731d256b6527df5081d7454496e1a06715744f1fae50",
+      "notes": [],
+      "built_at": "2026-11-28T23:29:10.741Z"
     }
   }
 }
