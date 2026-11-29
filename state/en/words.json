@@ -5355,6 +5355,51 @@
     },
     "gamble": {
       "added_on": "2026-11-29"
+    },
+    "sleeper": {
+      "added_on": "2026-11-30"
+    },
+    "buoy": {
+      "added_on": "2026-11-30"
+    },
+    "embrace": {
+      "added_on": "2026-11-30"
+    },
+    "sustain": {
+      "added_on": "2026-11-30"
+    },
+    "unforgiving": {
+      "added_on": "2026-11-30"
+    },
+    "carriage": {
+      "added_on": "2026-11-30"
+    },
+    "rolling stock": {
+      "added_on": "2026-11-30"
+    },
+    "novelty": {
+      "added_on": "2026-11-30"
+    },
+    "nostalgic": {
+      "added_on": "2026-11-30"
+    },
+    "renaissance": {
+      "added_on": "2026-11-30"
+    },
+    "fleeting": {
+      "added_on": "2026-11-30"
+    },
+    "fare": {
+      "added_on": "2026-11-30"
+    },
+    "layover": {
+      "added_on": "2026-11-30"
+    },
+    "flight shame": {
+      "added_on": "2026-11-30"
+    },
+    "ramp up": {
+      "added_on": "2026-11-30"
     }
   }
 }

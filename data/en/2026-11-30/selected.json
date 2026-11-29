@@ -1,0 +1,346 @@
+{
+  "date": "2026-11-30",
+  "words": [
+    {
+      "headword": "sleeper",
+      "pos": "n.",
+      "ko": "침대 열차(침대차); 뒤늦게 뜬 히트작",
+      "example_en": "The new sleeper from Vienna to Paris sold out within hours of going on sale.",
+      "example_ko": "빈발 파리행 신규 침대 열차는 판매 개시 몇 시간 만에 매진됐다.",
+      "collocations": [
+        "sleeper train",
+        "sleeper service",
+        "sleeper hit"
+      ],
+      "note": "'자는 것'이 기본 — 열차면 침대칸, 영화·제품이면 '자고 있다가 뒤늦게 깨어난' 의외의 흥행작(sleeper hit), 첩보에선 잠복 요원(sleeper cell). 문맥이 '잠들어 있던 것'인지 보면 뜻이 풀린다.",
+      "related": [
+        {
+          "word": "berth",
+          "ko": "침대칸 자리, 정박지",
+          "note": "sleeper는 열차·차량 전체, berth는 그 안의 침대 한 자리"
+        }
+      ]
+    },
+    {
+      "headword": "buoy",
+      "pos": "v.",
+      "ko": "떠받치다, 기운을 북돋우다",
+      "example_en": "Retail stocks were buoyed by stronger-than-expected holiday sales.",
+      "example_ko": "소매업 주가는 예상보다 강한 연말 매출에 힘입어 상승했다.",
+      "collocations": [
+        "be buoyed by",
+        "buoy demand",
+        "buoy the economy"
+      ],
+      "note": "명사 buoy는 바다에 띄우는 '부표' — 물 위에 떠 있게 받쳐 주는 이미지에서 '(시장·기분을) 떠받치다'가 나왔다. 기사에선 거의 수동태 be buoyed by(~에 힘입어)로 쓴다.",
+      "family": [
+        {
+          "word": "buoyant",
+          "pos": "a.",
+          "ko": "(시장이) 활황인; 낙천적인; 부력이 있는"
+        },
+        {
+          "word": "buoyancy",
+          "pos": "n.",
+          "ko": "부력; 활기, 호조"
+        }
+      ]
+    },
+    {
+      "headword": "embrace",
+      "pos": "v.",
+      "ko": "(생각·변화를) 적극 받아들이다; 껴안다",
+      "example_en": "Smaller firms have been quicker to embrace remote work than large corporations.",
+      "example_ko": "소규모 기업들이 대기업보다 원격 근무를 더 빨리 받아들였다.",
+      "collocations": [
+        "embrace change",
+        "embrace technology",
+        "warmly embrace"
+      ],
+      "note": "em-(안으로) + brace(팔, 라틴어 bracchium) — 팔 안으로 끌어안는 것. 팔찌 bracelet과 같은 뿌리다. accept가 '받아들이다'라면 embrace는 '두 팔 벌려 반기며' 받아들이는 적극적 뉘앙스.",
+      "related": [
+        {
+          "word": "accept",
+          "ko": "받아들이다",
+          "note": "중립적 수용 — 마지못해 받아들일 때도 쓴다. embrace는 열렬한 환영"
+        }
+      ]
+    },
+    {
+      "headword": "sustain",
+      "pos": "v.",
+      "ko": "지탱하다, 유지하다; (피해를) 입다",
+      "example_en": "The company cannot sustain its current growth rate without new investment.",
+      "example_ko": "그 회사는 신규 투자 없이는 현재의 성장률을 유지할 수 없다.",
+      "collocations": [
+        "sustain growth",
+        "sustain injuries",
+        "sustain losses"
+      ],
+      "note": "sus-(아래에서) + tain(잡다) — 밑에서 받쳐 들고 있는 것. contain(함께 잡다=담다)·retain(뒤에 잡아 두다=보유)·obtain(얻다)과 같은 -tain 가족. '부상·손실을 입다(sustain injuries)'의 뜻도 시험 빈출.",
+      "family": [
+        {
+          "word": "sustainable",
+          "pos": "a.",
+          "ko": "지속 가능한"
+        },
+        {
+          "word": "sustainability",
+          "pos": "n.",
+          "ko": "지속 가능성"
+        },
+        {
+          "word": "sustenance",
+          "pos": "n.",
+          "ko": "생계 수단, 영양(음식) — '유지'가 아니라 '먹고살 것'"
+        }
+      ]
+    },
+    {
+      "headword": "unforgiving",
+      "pos": "a.",
+      "ko": "가혹한, 실수를 용납하지 않는",
+      "example_en": "Retail is an unforgiving industry where a single bad season can sink a chain.",
+      "example_ko": "소매업은 한 철만 망쳐도 체인 전체가 무너질 수 있는 가혹한 업종이다.",
+      "collocations": [
+        "unforgiving market",
+        "unforgiving terrain",
+        "unforgiving economics"
+      ],
+      "note": "사람에게 쓰면 '용서하지 않는', 사물·환경에 쓰면 '조금의 실수도 봐주지 않는' — 험한 지형, 빠듯한 수익 구조처럼 '여유가 없어 한 번 틀리면 끝'이라는 뉘앙스로 기사에 자주 나온다.",
+      "related": [
+        {
+          "word": "harsh",
+          "ko": "혹독한",
+          "note": "harsh는 일반적인 혹독함, unforgiving은 '실수 한 번에 대가를 치르게 하는' 쪽에 초점"
+        }
+      ]
+    },
+    {
+      "headword": "carriage",
+      "pos": "n.",
+      "ko": "(열차의) 객차; 마차; 운송(비)",
+      "example_en": "The first-class carriage was nearly empty on the late-night service.",
+      "example_ko": "심야 열차의 1등석 객차는 거의 비어 있었다.",
+      "collocations": [
+        "train carriage",
+        "carriage of goods",
+        "baby carriage"
+      ],
+      "note": "carry(나르다) + -age(행위·그 결과) — '나르는 것'이라 마차·객차가 되고, 무역 서류에선 '운송·운임(carriage paid = 운임 지불필)'이 된다. 영국은 carriage, 미국은 car(railroad car)를 더 쓴다.",
+      "family": [
+        {
+          "word": "carrier",
+          "pos": "n.",
+          "ko": "운송업체, 항공사; 보균자"
+        },
+        {
+          "word": "miscarriage",
+          "pos": "n.",
+          "ko": "유산; (재판의) 오심 — miscarriage of justice"
+        }
+      ]
+    },
+    {
+      "headword": "rolling stock",
+      "pos": "n.",
+      "ko": "(한 회사가 보유한) 철도 차량 전체",
+      "example_en": "The rail operator plans to replace its aging rolling stock by 2030.",
+      "example_ko": "그 철도 운영사는 2030년까지 노후 차량을 교체할 계획이다.",
+      "collocations": [
+        "aging rolling stock",
+        "rolling stock manufacturer"
+      ],
+      "note": "stock은 '보유 물량·재고'(in stock = 재고 있는) — 바퀴로 굴러가는(rolling) 보유 자산, 즉 기관차·객차·화차를 통틀어 이르는 철도 업계 용어. 선로·역 같은 '고정 시설(infrastructure)'과 대비된다.",
+      "related": [
+        {
+          "word": "fleet",
+          "ko": "(한 회사의) 차량·선박·항공기 전체",
+          "note": "fleet은 운송 수단 일반, rolling stock은 철도 차량에만 쓴다"
+        }
+      ]
+    },
+    {
+      "headword": "novelty",
+      "pos": "n.",
+      "ko": "신기함, 새로움; 신기한 것",
+      "example_en": "Once the novelty wore off, sales of the gadget fell sharply.",
+      "example_ko": "신기함이 사라지자 그 기기의 판매량은 급감했다.",
+      "collocations": [
+        "the novelty wears off",
+        "novelty item",
+        "novelty value"
+      ],
+      "note": "novel은 형용사로 '새로운', 명사로 '소설' — 둘 다 라틴어 novus(새로운)에서 왔다(소설 = 새로운 이야기). novelty는 '새로움'인데, '반짝 신기할 뿐 오래 못 간다'는 살짝 낮춰 보는 뉘앙스가 자주 붙는다.",
+      "family": [
+        {
+          "word": "novel",
+          "pos": "a./n.",
+          "ko": "새로운, 참신한 / 소설"
+        },
+        {
+          "word": "novice",
+          "pos": "n.",
+          "ko": "초보자 — '새로 들어온 사람'"
+        },
+        {
+          "word": "innovate",
+          "pos": "v.",
+          "ko": "혁신하다 — in(안에) + nov(새롭게)"
+        }
+      ]
+    },
+    {
+      "headword": "nostalgic",
+      "pos": "a.",
+      "ko": "향수를 불러일으키는, 옛날을 그리워하는",
+      "example_en": "The brand is cashing in on nostalgic consumers who grew up in the 1990s.",
+      "example_ko": "그 브랜드는 1990년대에 자란 추억에 젖은 소비자들을 이용해 돈을 벌고 있다.",
+      "collocations": [
+        "nostalgic appeal",
+        "feel nostalgic",
+        "nostalgic for the past"
+      ],
+      "note": "그리스어 nostos(귀향) + algos(고통) — 원래는 '집에 못 가서 아픈 병(향수병)'. 진통제 analgesic(an-없음 + alg 고통)과 같은 -alg-가 '아픔'이다.",
+      "family": [
+        {
+          "word": "nostalgia",
+          "pos": "n.",
+          "ko": "향수, 옛 시절에 대한 그리움"
+        }
+      ]
+    },
+    {
+      "headword": "renaissance",
+      "pos": "n.",
+      "ko": "부흥, 부활; (the R-) 르네상스",
+      "example_en": "The city's downtown is enjoying a renaissance after years of neglect.",
+      "example_ko": "그 도시의 도심은 수년간 방치된 끝에 부흥기를 맞고 있다.",
+      "collocations": [
+        "enjoy a renaissance",
+        "undergo a renaissance",
+        "cultural renaissance"
+      ],
+      "note": "re-(다시) + naissance(프랑스어 '탄생') = 다시 태어남. native(타고난)·nascent(막 생겨난)와 같은 nasc-(태어나다) 뿌리. 대문자면 14~16세기 문예부흥, 소문자면 어떤 분야의 '화려한 재기'.",
+      "related": [
+        {
+          "word": "revival",
+          "ko": "부활, 재유행",
+          "note": "revival은 다시 살아남 일반, renaissance는 문화적·질적으로 '꽃피는' 부흥이라 더 거창하다"
+        }
+      ]
+    },
+    {
+      "headword": "fleeting",
+      "pos": "a.",
+      "ko": "순식간의, 덧없는",
+      "example_en": "The stock's rally proved fleeting as investors took profits the next day.",
+      "example_ko": "투자자들이 이튿날 차익을 실현하면서 그 주식의 반등은 순식간에 끝났다.",
+      "collocations": [
+        "a fleeting glimpse",
+        "fleeting moment",
+        "prove fleeting"
+      ],
+      "note": "동사 fleet(빨리 지나가다)에서 왔다 — '함대·차량단'의 명사 fleet와는 철자만 같은 다른 단어. 'prove fleeting(덧없는 것으로 드러나다)'은 반짝 회복·인기를 깎아내릴 때 기사에 단골로 나온다.",
+      "related": [
+        {
+          "word": "ephemeral",
+          "ko": "단명하는, 하루살이의",
+          "note": "ephemeral은 '원래 수명이 짧은 것', fleeting은 '눈 깜짝할 새 지나간 순간'"
+        },
+        {
+          "word": "fleet",
+          "ko": "함대, (회사 소유) 차량 전체",
+          "note": "동형이의어 — fleeting과 뜻이 이어지지 않는다"
+        }
+      ]
+    },
+    {
+      "headword": "fare",
+      "pos": "n.",
+      "ko": "(교통) 요금, 운임",
+      "example_en": "Budget airlines lure customers with low base fares and then charge for luggage.",
+      "example_ko": "저가 항공사들은 낮은 기본 운임으로 손님을 끈 뒤 수하물에 요금을 매긴다.",
+      "collocations": [
+        "bus fare",
+        "fare hike",
+        "one-way fare"
+      ],
+      "note": "토익 요금 4형제 구분이 핵심: fare = 승객이 내는 교통 요금, fee = 전문 서비스·입장 수수료, toll = 도로·다리 통행료, charge = 요금 일반. 동음어 fair(공정한, 박람회)와 철자 혼동 주의.",
+      "related": [
+        {
+          "word": "fee",
+          "ko": "수수료, 요금",
+          "note": "변호사비·입장료·등록금 등 서비스 대가"
+        },
+        {
+          "word": "toll",
+          "ko": "통행료; 사상자 수",
+          "note": "도로·다리를 지날 때 내는 돈"
+        }
+      ]
+    },
+    {
+      "headword": "layover",
+      "pos": "n.",
+      "ko": "(여행 중) 경유 대기, 중간 체류",
+      "example_en": "The cheapest option includes a six-hour layover in Frankfurt.",
+      "example_ko": "가장 싼 선택지는 프랑크푸르트에서 6시간 경유 대기가 포함돼 있다.",
+      "collocations": [
+        "a long layover",
+        "overnight layover"
+      ],
+      "note": "lay over(잠시 머물다) → 갈아탈 때까지 공항에서 기다리는 시간. 모양이 비슷한 layoff(해고)와 절대 헷갈리지 말 것 — over는 '머무름', off는 '떨어져 나감'.",
+      "related": [
+        {
+          "word": "stopover",
+          "ko": "도중 체류",
+          "note": "보통 layover보다 길게(하루 이상) 머무는 경유"
+        },
+        {
+          "word": "layoff",
+          "ko": "해고",
+          "note": "철자만 비슷 — 뜻은 전혀 다름"
+        }
+      ]
+    },
+    {
+      "headword": "flight shame",
+      "pos": "n.",
+      "ko": "비행 수치심(탄소 배출 때문에 비행기 타기를 부끄러워하는 것)",
+      "example_en": "Rail companies say flight shame has helped boost demand for long-distance trains.",
+      "example_ko": "철도 회사들은 '비행 수치심'이 장거리 열차 수요를 끌어올리는 데 도움이 됐다고 말한다.",
+      "collocations": [
+        "the flight shame movement"
+      ],
+      "note": "스웨덴어 flygskam을 그대로 번역한 신조어 — 2019년 무렵 기후 운동과 함께 퍼졌다. 반대로 기차 타는 자부심은 tågskryt(train bragging)라고 부른다. 시사 기사에서 항공 수요·야간 열차 이야기에 단골로 등장.",
+      "related": [
+        {
+          "word": "greenwashing",
+          "ko": "친환경 위장",
+          "note": "같은 기후 담론 신조어 — 이쪽은 기업의 '가짜 친환경'을 비판하는 말"
+        }
+      ]
+    },
+    {
+      "headword": "ramp up",
+      "pos": "phr. v.",
+      "ko": "(생산·노력을) 점차 늘리다, 끌어올리다",
+      "example_en": "The automaker is ramping up production to meet rising demand for hybrids.",
+      "example_ko": "그 자동차 회사는 하이브리드 수요 증가에 맞추기 위해 생산을 늘리고 있다.",
+      "collocations": [
+        "ramp up production",
+        "ramp up efforts",
+        "ramp up spending"
+      ],
+      "note": "ramp는 계단 없는 '경사로' — 계단처럼 한 번에 뛰지 않고 비탈을 오르듯 '단계적으로' 늘린다는 그림. 반대는 ramp down 또는 scale back. 명사형 ramp-up(생산 확대 기간)도 보고서에 자주 쓴다.",
+      "related": [
+        {
+          "word": "scale back",
+          "ko": "축소하다",
+          "note": "ramp up의 반대 방향"
+        }
+      ]
+    }
+  ]
+}
