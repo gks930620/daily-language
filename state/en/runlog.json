@@ -960,6 +960,14 @@
       "content_sha256": "0c1bea4a40cce61ed34730d54e5753499f5bd285890f261da3aadb00087d9989",
       "notes": [],
       "built_at": "2026-11-29T23:55:29.857Z"
+    },
+    "2026-12-01": {
+      "prepared_at": "2026-12-01T08:23:27.970Z",
+      "settled": true,
+      "settled_at": "2026-12-01T08:26:14.225Z",
+      "content_sha256": "a1baae9b236988f71b004b3e96a38f9455106488a76859754f5c9a5318229a02",
+      "notes": [],
+      "built_at": "2026-12-01T08:26:14.396Z"
     }
   }
 }
