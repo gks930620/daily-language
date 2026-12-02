@@ -1,0 +1,332 @@
+{
+  "date": "2026-12-02",
+  "words": [
+    {
+      "headword": "overpass",
+      "pos": "n.",
+      "ko": "고가 통로, 육교",
+      "example_en": "The city plans to build a pedestrian overpass above the busy intersection.",
+      "example_ko": "시는 혼잡한 교차로 위에 보행자용 육교를 지을 계획이다.",
+      "collocations": [
+        "highway overpass",
+        "wildlife overpass"
+      ],
+      "note": "over(위로) + pass(지나가다) = 위로 지나가는 길. 반대로 아래로 지나가면 underpass, 돌아서 지나가면 bypass — pass 앞의 전치사만 바꿔 세 단어를 한 번에 외운다.",
+      "related": [
+        {
+          "word": "underpass",
+          "ko": "지하도",
+          "note": "아래로 지나는 길 — 생태통로도 overpass(고가형)·underpass(지하형) 두 형태가 있다"
+        },
+        {
+          "word": "bypass",
+          "ko": "우회도로; 우회하다",
+          "note": "옆으로 돌아가는 길. 동사로 '(규칙·절차를) 건너뛰다'로도 시사 빈출"
+        }
+      ]
+    },
+    {
+      "headword": "roadkill",
+      "pos": "n.",
+      "ko": "로드킬(도로에서 차에 치여 죽은 동물)",
+      "example_en": "Residents reported a sharp rise in roadkill after the new highway opened.",
+      "example_ko": "주민들은 새 고속도로가 개통된 뒤 로드킬이 급증했다고 신고했다.",
+      "collocations": [
+        "reduce roadkill",
+        "roadkill rates"
+      ],
+      "note": "road + kill 합성어로, 주로 셀 수 없는 명사로 쓴다(a roadkill보다 roadkill). 비유적으로 '경쟁·변화에 짓밟힌 패자'를 뜻하기도 한다(become roadkill = 낙오되다)."
+    },
+    {
+      "headword": "swerve",
+      "pos": "v.",
+      "ko": "(갑자기) 방향을 홱 틀다",
+      "example_en": "The bus driver swerved to avoid a cyclist and hit a guardrail.",
+      "example_ko": "버스 기사는 자전거 운전자를 피하려고 핸들을 꺾다가 가드레일을 들이받았다.",
+      "collocations": [
+        "swerve to avoid",
+        "swerve into the oncoming lane"
+      ],
+      "note": "위험을 피하려고 '순간적으로' 꺾는 동작이 핵심. 비슷한 veer는 서서히 방향이 바뀌는 것(정책이 좌로 veer하다)이라 뉘앙스가 다르다.",
+      "related": [
+        {
+          "word": "veer",
+          "ko": "방향을 바꾸다",
+          "note": "점진적·완만한 방향 전환 — 비유적으로 '논의가 주제에서 벗어나다(veer off topic)'"
+        }
+      ]
+    },
+    {
+      "headword": "sever",
+      "pos": "v.",
+      "ko": "끊다, 절단하다; (관계를) 단절하다",
+      "example_en": "The company severed ties with the supplier after the safety scandal.",
+      "example_ko": "그 회사는 안전 스캔들 이후 공급업체와 관계를 끊었다.",
+      "collocations": [
+        "sever ties",
+        "sever a connection"
+      ],
+      "note": "separate(분리하다)와 같은 라틴어 뿌리. 명사 severance는 고용 관계를 '끊을 때' 주는 돈, 즉 퇴직금(severance pay)으로 토익 빈출.",
+      "family": [
+        {
+          "word": "severance",
+          "pos": "n.",
+          "ko": "단절; 퇴직금(severance pay)"
+        }
+      ],
+      "related": [
+        {
+          "word": "severe",
+          "ko": "심각한, 가혹한",
+          "note": "철자만 비슷하고 뿌리가 다르다 — sever(끊다) vs severe(가혹한), e 하나 차이로 뜻이 전혀 다름"
+        }
+      ]
+    },
+    {
+      "headword": "corridor",
+      "pos": "n.",
+      "ko": "복도; (교통·생태) 회랑 지대",
+      "example_en": "The proposed rail corridor would link the two largest cities in the region.",
+      "example_ko": "제안된 철도 회랑은 그 지역의 두 대도시를 연결하게 된다.",
+      "collocations": [
+        "wildlife corridor",
+        "transport corridor",
+        "corridors of power"
+      ],
+      "note": "어원: 라틴어 currere(달리다) — 원래 '달려가는 길'. current(흐름)·courier(택배원)·course(진로)와 같은 뿌리. 시사에선 건물 복도보다 '교통 회랑·생태 회랑'으로 더 자주 나온다."
+    },
+    {
+      "headword": "gene pool",
+      "pos": "n.",
+      "ko": "유전자 풀(집단이 가진 유전자 전체)",
+      "example_en": "Small, isolated herds have a limited gene pool and struggle to adapt to disease.",
+      "example_ko": "작고 고립된 무리는 유전자 풀이 제한되어 있어 질병에 적응하기 어렵다.",
+      "collocations": [
+        "a shallow gene pool",
+        "diversify the gene pool"
+      ],
+      "note": "개체가 아니라 '집단 전체'의 유전자를 담은 저수지(pool)라는 비유. 같은 pool이 talent pool(인재 풀)·labor pool(노동력 풀)에도 쓰인다 — '꺼내 쓸 수 있는 공동 자원'.",
+      "related": [
+        {
+          "word": "talent pool",
+          "ko": "인재 풀",
+          "note": "같은 pool 비유 — 채용 기사에서 '뽑을 수 있는 인재 집단'"
+        }
+      ]
+    },
+    {
+      "headword": "inbreeding",
+      "pos": "n.",
+      "ko": "근친교배",
+      "example_en": "Decades of inbreeding left the population with weak hearts and low fertility.",
+      "example_ko": "수십 년에 걸친 근친교배로 그 개체군은 심장이 약하고 번식력이 낮아졌다.",
+      "collocations": [
+        "inbreeding depression",
+        "risk of inbreeding"
+      ],
+      "note": "in(안에서) + breed(번식하다) — 집단 '안에서만' 번식한다는 뜻. 형용사 inbred는 비유적으로 '폐쇄적인, 끼리끼리의'(an inbred elite)로도 쓴다.",
+      "family": [
+        {
+          "word": "breed",
+          "pos": "v./n.",
+          "ko": "번식시키다; 품종"
+        },
+        {
+          "word": "inbred",
+          "pos": "a.",
+          "ko": "근친교배된; 폐쇄적인"
+        },
+        {
+          "word": "crossbreed",
+          "pos": "v./n.",
+          "ko": "교배하다; 잡종"
+        }
+      ]
+    },
+    {
+      "headword": "fauna",
+      "pos": "n.",
+      "ko": "(한 지역의) 동물상, 동물군",
+      "example_en": "The island's unique fauna evolved in isolation for millions of years.",
+      "example_ko": "그 섬의 독특한 동물상은 수백만 년 동안 고립된 채 진화했다.",
+      "collocations": [
+        "flora and fauna",
+        "native fauna"
+      ],
+      "note": "로마 신화의 숲·동물 여신 Fauna에서 왔다. 짝꿍 flora(식물상)는 꽃의 여신 Flora — flo-가 flower의 '꽃'이라 기억하면 둘이 안 헷갈린다. 늘 'flora and fauna' 순서로 붙어 다닌다.",
+      "related": [
+        {
+          "word": "flora",
+          "ko": "식물상",
+          "note": "fauna의 짝 — flora(식물) / fauna(동물)"
+        }
+      ]
+    },
+    {
+      "headword": "vegetation",
+      "pos": "n.",
+      "ko": "초목, 식생",
+      "example_en": "Dense vegetation along the riverbank helps prevent soil erosion.",
+      "example_ko": "강둑을 따라 우거진 초목은 토양 침식을 막는 데 도움이 된다.",
+      "collocations": [
+        "dense vegetation",
+        "native vegetation"
+      ],
+      "note": "vegetable(채소)과 같은 뿌리(라틴어 vegere, 활기차다). 그런데 동사 vegetate는 '식물처럼 하는 일 없이 지내다'로 뜻이 갈라지고, vegetative state는 '식물인간 상태' — 파생에서 뉘앙스가 확 바뀌는 세트.",
+      "family": [
+        {
+          "word": "vegetated",
+          "pos": "a.",
+          "ko": "초목으로 덮인"
+        },
+        {
+          "word": "vegetate",
+          "pos": "v.",
+          "ko": "무위도식하다 — '식물을 기르다'가 아님에 주의"
+        },
+        {
+          "word": "vegetative",
+          "pos": "a.",
+          "ko": "식물의; 식물인간 상태의"
+        }
+      ]
+    },
+    {
+      "headword": "connectivity",
+      "pos": "n.",
+      "ko": "연결성, 접속성",
+      "example_en": "Poor internet connectivity in rural areas makes remote work difficult.",
+      "example_ko": "농촌 지역의 열악한 인터넷 연결 상태는 원격 근무를 어렵게 만든다.",
+      "collocations": [
+        "network connectivity",
+        "habitat connectivity"
+      ],
+      "note": "connect → connective(연결하는) → connectivity: -ive 형용사에 -ity가 붙으면 '그런 성질·정도'라는 추상명사(active → activity와 같은 규칙). 통신에선 '접속 상태', 생태학에선 '서식지끼리 이어진 정도'.",
+      "family": [
+        {
+          "word": "connection",
+          "pos": "n.",
+          "ko": "연결, 관계"
+        },
+        {
+          "word": "connective",
+          "pos": "a.",
+          "ko": "연결하는(connective tissue 결합 조직)"
+        }
+      ]
+    },
+    {
+      "headword": "crumble",
+      "pos": "v.",
+      "ko": "바스러지다, (서서히) 무너지다",
+      "example_en": "Investors fled as the company's profits crumbled year after year.",
+      "example_ko": "회사 이익이 해마다 무너져 내리자 투자자들이 떠났다.",
+      "collocations": [
+        "crumbling infrastructure",
+        "crumble under pressure"
+      ],
+      "note": "crumb(빵 부스러기)에서 — 빵가루처럼 '조금씩 부서져 내리는' 이미지. collapse가 한 번에 와르르 무너지는 것이라면 crumble은 서서히 허물어지는 것.",
+      "family": [
+        {
+          "word": "crumb",
+          "pos": "n.",
+          "ko": "부스러기"
+        }
+      ],
+      "related": [
+        {
+          "word": "collapse",
+          "ko": "붕괴하다",
+          "note": "한꺼번에 무너짐 — crumble(서서히)과 속도가 다르다"
+        }
+      ]
+    },
+    {
+      "headword": "inaction",
+      "pos": "n.",
+      "ko": "무대응, (해야 할) 조치를 하지 않음",
+      "example_en": "Shareholders blamed the board's inaction for the steep fall in the stock price.",
+      "example_ko": "주주들은 주가 급락의 책임을 이사회의 무대응 탓으로 돌렸다.",
+      "collocations": [
+        "government inaction",
+        "the cost of inaction"
+      ],
+      "note": "in-(부정) + action. 그냥 '활동이 없음'인 inactivity와 달리, inaction은 '해야 할 일을 안 했다'는 비난조가 담긴다 — 정책 비판 기사의 단골어.",
+      "related": [
+        {
+          "word": "inactivity",
+          "ko": "비활동, 활동 부족",
+          "note": "중립적 — physical inactivity(신체 활동 부족)처럼 쓴다"
+        }
+      ]
+    },
+    {
+      "headword": "upfront",
+      "pos": "a./ad.",
+      "ko": "선불의, 초기의; 솔직한",
+      "example_en": "The software requires no upfront payment, only a small monthly fee.",
+      "example_ko": "그 소프트웨어는 선불 결제 없이 적은 월 이용료만 내면 된다.",
+      "collocations": [
+        "upfront cost",
+        "pay upfront",
+        "be upfront about"
+      ],
+      "note": "'맨 앞(up front)에 먼저 내는' → 선불·초기 비용. 사람에게 쓰면 '처음부터 숨김없이 말하는' → 솔직한(be upfront with someone). 두 뜻 모두 토익 빈출.",
+      "related": [
+        {
+          "word": "in advance",
+          "ko": "미리, 사전에",
+          "note": "pay in advance = pay upfront. 다만 upfront는 '큰 초기 비용'의 뉘앙스가 강하다"
+        }
+      ]
+    },
+    {
+      "headword": "appropriation",
+      "pos": "n.",
+      "ko": "(예산의) 책정, 충당금; 전유",
+      "example_en": "Congress approved an appropriation of $2 billion for bridge repairs.",
+      "example_ko": "의회는 교량 보수에 20억 달러의 예산 책정을 승인했다.",
+      "collocations": [
+        "budget appropriation",
+        "cultural appropriation"
+      ],
+      "note": "appropriate는 형용사 '적절한'(-ət)과 동사 '(예산을) 책정하다; 착복하다'(-eɪt) 두 갈래로 갈라지고 발음도 다르다. 명사 appropriation은 동사 쪽 — '예산 책정' 또는 '남의 것을 제 것으로 삼기(cultural appropriation 문화적 전유)'.",
+      "family": [
+        {
+          "word": "appropriate",
+          "pos": "a.",
+          "ko": "적절한"
+        },
+        {
+          "word": "appropriate",
+          "pos": "v.",
+          "ko": "(예산을) 책정하다; 착복하다"
+        },
+        {
+          "word": "misappropriate",
+          "pos": "v.",
+          "ko": "횡령하다, 유용하다"
+        }
+      ]
+    },
+    {
+      "headword": "deferred maintenance",
+      "pos": "n.",
+      "ko": "미뤄 둔 보수·유지 관리",
+      "example_en": "The school district faces a $500 million backlog of deferred maintenance.",
+      "example_ko": "그 학군은 미뤄 둔 보수 공사가 5억 달러어치나 밀려 있다.",
+      "collocations": [
+        "a backlog of deferred maintenance",
+        "address deferred maintenance"
+      ],
+      "note": "defer(미루다)의 과거분사 + maintenance. 당장 안 고친 비용은 사라지지 않고 이자처럼 불어나기 때문에 인프라·공공재정 기사에서 '보이지 않는 부채'로 자주 등장한다.",
+      "related": [
+        {
+          "word": "maintenance",
+          "ko": "유지 관리",
+          "note": "maintain(유지하다)의 명사 — 철자 maintAIN → maintEnance로 바뀌는 점 주의"
+        }
+      ]
+    }
+  ]
+}

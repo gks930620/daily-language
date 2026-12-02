@@ -5445,6 +5445,51 @@
     },
     "impeccable": {
       "added_on": "2026-12-01"
+    },
+    "overpass": {
+      "added_on": "2026-12-02"
+    },
+    "roadkill": {
+      "added_on": "2026-12-02"
+    },
+    "swerve": {
+      "added_on": "2026-12-02"
+    },
+    "sever": {
+      "added_on": "2026-12-02"
+    },
+    "corridor": {
+      "added_on": "2026-12-02"
+    },
+    "gene pool": {
+      "added_on": "2026-12-02"
+    },
+    "inbreeding": {
+      "added_on": "2026-12-02"
+    },
+    "fauna": {
+      "added_on": "2026-12-02"
+    },
+    "vegetation": {
+      "added_on": "2026-12-02"
+    },
+    "connectivity": {
+      "added_on": "2026-12-02"
+    },
+    "crumble": {
+      "added_on": "2026-12-02"
+    },
+    "inaction": {
+      "added_on": "2026-12-02"
+    },
+    "upfront": {
+      "added_on": "2026-12-02"
+    },
+    "appropriation": {
+      "added_on": "2026-12-02"
+    },
+    "deferred maintenance": {
+      "added_on": "2026-12-02"
     }
   }
 }
