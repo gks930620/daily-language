@@ -1,0 +1,344 @@
+{
+  "date": "2026-12-04",
+  "words": [
+    {
+      "headword": "heir",
+      "pos": "n.",
+      "ko": "상속인, 후계자",
+      "example_en": "As the only heir, she inherited the family business and all of its debts.",
+      "example_ko": "유일한 상속인으로서 그녀는 가업과 그 모든 빚을 물려받았다.",
+      "collocations": [
+        "sole heir",
+        "heir to the throne",
+        "legal heir"
+      ],
+      "note": "h는 묵음 — air(공기)와 발음이 똑같다. 그래서 관사도 an heir. heritage(유산)·inherit(물려받다)와 같은 뿌리(라틴어 heres=상속인).",
+      "family": [
+        {
+          "word": "heiress",
+          "pos": "n.",
+          "ko": "여성 상속인"
+        },
+        {
+          "word": "heirloom",
+          "pos": "n.",
+          "ko": "가보(대대로 물려온 물건)"
+        }
+      ],
+      "related": [
+        {
+          "word": "air",
+          "ko": "공기",
+          "note": "발음 동일(동음이의어) — 듣기에서 문맥으로 구분해야 한다"
+        }
+      ]
+    },
+    {
+      "headword": "derelict",
+      "pos": "a.",
+      "ko": "버려져 황폐한, 방치된",
+      "example_en": "The city plans to turn the derelict factory into affordable housing.",
+      "example_ko": "시는 버려진 공장을 저렴한 주택으로 바꿀 계획이다.",
+      "collocations": [
+        "derelict building",
+        "derelict land"
+      ],
+      "note": "de-(완전히) + relinquere(남겨 두다) — 완전히 '두고 떠난' 상태. relinquish(포기하다)와 같은 뿌리. 형용사 외에 '직무 유기'라는 뜻의 dereliction of duty로도 시사에 자주 나온다.",
+      "family": [
+        {
+          "word": "dereliction",
+          "pos": "n.",
+          "ko": "방치; (직무) 유기"
+        }
+      ],
+      "related": [
+        {
+          "word": "dilapidated",
+          "ko": "다 허물어져 가는",
+          "note": "dilapidated는 '낡아서 무너져 가는' 상태, derelict는 '사람이 버리고 떠난' 상태에 초점"
+        }
+      ]
+    },
+    {
+      "headword": "decrepit",
+      "pos": "a.",
+      "ko": "노후한, 낡아빠진; 노쇠한",
+      "example_en": "Passengers have complained for years about the decrepit trains on the line.",
+      "example_ko": "승객들은 그 노선의 낡아빠진 열차에 대해 수년간 불평해 왔다.",
+      "collocations": [
+        "decrepit infrastructure",
+        "old and decrepit"
+      ],
+      "note": "원래 '늙어서 기력이 쇠한' 사람에게 쓰던 말이 건물·기계·제도로 넓어졌다. decrepit infrastructure(노후 인프라)는 시사 단골 표현.",
+      "related": [
+        {
+          "word": "derelict",
+          "note": "decrepit은 '오래 써서 낡은', derelict는 '버려져 방치된' — 낡았지만 사람이 쓰고 있으면 decrepit"
+        }
+      ]
+    },
+    {
+      "headword": "eyesore",
+      "pos": "n.",
+      "ko": "흉물, 보기 흉한 것",
+      "example_en": "Residents called the abandoned shopping mall an eyesore and demanded that it be torn down.",
+      "example_ko": "주민들은 버려진 쇼핑몰을 흉물이라 부르며 철거를 요구했다.",
+      "collocations": [
+        "a public eyesore",
+        "become an eyesore"
+      ],
+      "note": "eye + sore(아픈) — 보기만 해도 '눈이 아픈' 것. sore throat(인후통)의 그 sore다. 우리말 '눈엣가시'와 달리 사람이 아니라 주로 건물·풍경에 쓴다."
+    },
+    {
+      "headword": "inheritance",
+      "pos": "n.",
+      "ko": "상속(재산), 유산",
+      "example_en": "Many young people now rely on an inheritance to afford their first home.",
+      "example_ko": "요즘 많은 젊은이들이 첫 집을 마련하는 데 상속 재산에 의존한다.",
+      "collocations": [
+        "inheritance tax",
+        "renounce an inheritance"
+      ],
+      "note": "inherit는 '물려받다'(받는 쪽 관점). 물려'주다'는 bequeath·leave. 그래서 'He inherited the house to his son'은 틀린 문장 — 받는 사람이 주어다.",
+      "family": [
+        {
+          "word": "inherit",
+          "pos": "v.",
+          "ko": "물려받다, 상속하다"
+        },
+        {
+          "word": "inherited",
+          "pos": "a.",
+          "ko": "물려받은; 유전된"
+        }
+      ],
+      "related": [
+        {
+          "word": "inherent",
+          "ko": "내재된, 본래의",
+          "note": "철자가 비슷하지만 어원이 다르다 — inherent는 in+haerere(붙어 있다), 상속과 무관"
+        }
+      ]
+    },
+    {
+      "headword": "unclaimed",
+      "pos": "a.",
+      "ko": "주인이 찾아가지 않은, 청구되지 않은",
+      "example_en": "Banks hold billions of dollars in unclaimed deposits from customers who have died or moved away.",
+      "example_ko": "은행에는 사망하거나 이사 간 고객들이 찾아가지 않은 예금이 수십억 달러 쌓여 있다.",
+      "collocations": [
+        "unclaimed property",
+        "unclaimed luggage",
+        "go unclaimed"
+      ],
+      "note": "claim은 '주장하다'보다 '내 것이라고 요구하다'가 핵심. 그래서 baggage claim(수하물 찾는 곳), insurance claim(보험금 청구). unclaimed = 아무도 '내 것'이라 하지 않은.",
+      "family": [
+        {
+          "word": "claim",
+          "pos": "v./n.",
+          "ko": "(권리를) 요구하다, 청구; 주장하다"
+        },
+        {
+          "word": "claimant",
+          "pos": "n.",
+          "ko": "청구인, 원고"
+        }
+      ]
+    },
+    {
+      "headword": "renovate",
+      "pos": "v.",
+      "ko": "개조하다, 보수하다",
+      "example_en": "The hotel will close for six months while it renovates its guest rooms.",
+      "example_ko": "그 호텔은 객실을 보수하는 6개월 동안 문을 닫는다.",
+      "collocations": [
+        "renovate a house",
+        "fully renovated"
+      ],
+      "note": "re-(다시) + nov(새로운) — '다시 새것으로' 만든다. nov는 novel(새로운; 소설)·novice(초보자)·innovate(혁신하다)와 같은 뿌리.",
+      "family": [
+        {
+          "word": "renovation",
+          "pos": "n.",
+          "ko": "개조, 보수 공사"
+        }
+      ],
+      "related": [
+        {
+          "word": "remodel",
+          "ko": "구조를 바꾸다",
+          "note": "renovate는 낡은 것을 새것처럼 고치기, remodel은 구조·배치 자체를 바꾸기"
+        }
+      ]
+    },
+    {
+      "headword": "rejuvenate",
+      "pos": "v.",
+      "ko": "다시 활력을 불어넣다, 젊어지게 하다",
+      "example_en": "The new subway line is expected to rejuvenate the city's run-down eastern districts.",
+      "example_ko": "새 지하철 노선이 도시의 낙후된 동부 지역에 활력을 불어넣을 것으로 기대된다.",
+      "collocations": [
+        "rejuvenate the economy",
+        "rejuvenate the skin"
+      ],
+      "note": "re-(다시) + juven(젊은) — juvenile(청소년의)과 같은 뿌리. 화장품 광고의 '피부 회춘'과 시사의 '지역·경제 재활성화' 양쪽에 쓰인다.",
+      "family": [
+        {
+          "word": "rejuvenation",
+          "pos": "n.",
+          "ko": "회춘; 재활성화"
+        },
+        {
+          "word": "juvenile",
+          "pos": "a.",
+          "ko": "청소년의"
+        }
+      ]
+    },
+    {
+      "headword": "depopulation",
+      "pos": "n.",
+      "ko": "인구 감소",
+      "example_en": "Rural depopulation has forced many villages to close their only school.",
+      "example_ko": "농촌 인구 감소로 많은 마을이 하나뿐인 학교를 닫아야 했다.",
+      "collocations": [
+        "rural depopulation",
+        "depopulation crisis"
+      ],
+      "note": "de-(제거) + populate(사람을 살게 하다) — 사람이 '빠져나간' 상태. 출산율 저하로 인한 감소는 population decline이라고도 하며, depopulation은 특정 지역이 비어 가는 현상에 더 잘 붙는다.",
+      "family": [
+        {
+          "word": "depopulate",
+          "pos": "v.",
+          "ko": "인구를 줄이다"
+        },
+        {
+          "word": "populous",
+          "pos": "a.",
+          "ko": "인구가 많은"
+        }
+      ]
+    },
+    {
+      "headword": "outskirts",
+      "pos": "n.",
+      "ko": "변두리, 교외",
+      "example_en": "The new logistics center will be built on the outskirts of the city.",
+      "example_ko": "새 물류 센터는 도시 변두리에 지어질 예정이다.",
+      "collocations": [
+        "on the outskirts of",
+        "the northern outskirts"
+      ],
+      "note": "out + skirt(치마 자락) — 도시의 '바깥 치맛자락'. 항상 복수형 + the: on the outskirts of ~.",
+      "related": [
+        {
+          "word": "suburb",
+          "ko": "교외 주거지",
+          "note": "suburb는 도시 밖 주택가(긍정·중립), outskirts는 단순히 '가장자리'라 다소 외진 느낌"
+        }
+      ]
+    },
+    {
+      "headword": "squatter",
+      "pos": "n.",
+      "ko": "무단 점유자",
+      "example_en": "Squatters had moved into the empty building before the owner could sell it.",
+      "example_ko": "주인이 팔기도 전에 무단 점유자들이 빈 건물에 들어와 살고 있었다.",
+      "collocations": [
+        "evict squatters",
+        "squatter settlement"
+      ],
+      "note": "squat = 쪼그려 앉다(헬스장의 스쿼트) → 남의 땅에 '주저앉아 버린' 사람. squatter's rights(오래 점유하면 생기는 권리)는 빈집 문제 기사에 자주 나온다.",
+      "family": [
+        {
+          "word": "squat",
+          "pos": "v.",
+          "ko": "쪼그려 앉다; 무단 점유하다"
+        }
+      ]
+    },
+    {
+      "headword": "forsake",
+      "pos": "v.",
+      "ko": "버리다, 저버리다",
+      "example_en": "Young people continue to forsake the countryside for jobs in the capital.",
+      "example_ko": "젊은이들은 수도의 일자리를 찾아 계속 시골을 떠나고 있다.",
+      "collocations": [
+        "forsake A for B",
+        "godforsaken"
+      ],
+      "note": "불규칙 변화 forsake–forsook–forsaken. 형용사 godforsaken(신에게도 버림받은 = 황량한 외딴)은 회화에서 자주 쓰는 과장 표현.",
+      "related": [
+        {
+          "word": "abandon",
+          "ko": "버리다",
+          "note": "abandon은 일상·중립, forsake는 문어적이며 '정이나 의무를 저버린다'는 감정이 실린다"
+        }
+      ]
+    },
+    {
+      "headword": "deed",
+      "pos": "n.",
+      "ko": "(부동산) 증서; 행위",
+      "example_en": "You will need the original deed to prove that you own the land.",
+      "example_ko": "그 땅을 소유하고 있음을 증명하려면 원본 증서가 필요하다.",
+      "collocations": [
+        "title deed",
+        "a good deed"
+      ],
+      "note": "do의 명사형 친척 — 원래 '한 일(행위)'. a good deed(선행)가 기본 뜻이고, 법적 '행위'를 기록한 문서라서 부동산 '증서'가 되었다.",
+      "related": [
+        {
+          "word": "title",
+          "ko": "소유권",
+          "note": "title은 소유권이라는 권리 자체, deed는 그 권리를 옮기는 문서"
+        }
+      ]
+    },
+    {
+      "headword": "burgeon",
+      "pos": "v.",
+      "ko": "급성장하다, 싹트다",
+      "example_en": "The burgeoning demand for electric vehicles has created a shortage of batteries.",
+      "example_ko": "급증하는 전기차 수요가 배터리 부족을 낳았다.",
+      "collocations": [
+        "burgeoning demand",
+        "burgeoning industry"
+      ],
+      "note": "원래 '새싹이 돋다'. 시사에서는 거의 형용사형 burgeoning(급성장하는)으로 쓰인다 — 동사 원형보다 burgeoning을 먼저 외워라.",
+      "related": [
+        {
+          "word": "booming",
+          "ko": "호황인",
+          "note": "booming은 이미 활황, burgeoning은 막 싹터서 빠르게 커 가는 단계"
+        }
+      ]
+    },
+    {
+      "headword": "allot",
+      "pos": "v.",
+      "ko": "할당하다, 배분하다",
+      "example_en": "Each speaker is allotted ten minutes to present their proposal.",
+      "example_ko": "각 발표자에게는 제안을 발표할 시간이 10분씩 할당된다.",
+      "collocations": [
+        "allotted time",
+        "allot funds"
+      ],
+      "note": "lot(제비, 몫)을 나눠 준다 — lottery(복권)와 같은 lot. 토익에서는 수동태 be allotted + 시간/예산 형태로 자주 나온다.",
+      "family": [
+        {
+          "word": "allotment",
+          "pos": "n.",
+          "ko": "할당(량); (영국) 텃밭"
+        }
+      ],
+      "related": [
+        {
+          "word": "a lot",
+          "ko": "많이",
+          "note": "allot(할당하다, 한 단어)과 a lot(많이, 두 단어) 철자 혼동 주의"
+        }
+      ]
+    }
+  ]
+}

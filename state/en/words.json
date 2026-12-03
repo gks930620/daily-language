@@ -5490,6 +5490,51 @@
     },
     "deferred maintenance": {
       "added_on": "2026-12-02"
+    },
+    "heir": {
+      "added_on": "2026-12-04"
+    },
+    "derelict": {
+      "added_on": "2026-12-04"
+    },
+    "decrepit": {
+      "added_on": "2026-12-04"
+    },
+    "eyesore": {
+      "added_on": "2026-12-04"
+    },
+    "inheritance": {
+      "added_on": "2026-12-04"
+    },
+    "unclaimed": {
+      "added_on": "2026-12-04"
+    },
+    "renovate": {
+      "added_on": "2026-12-04"
+    },
+    "rejuvenate": {
+      "added_on": "2026-12-04"
+    },
+    "depopulation": {
+      "added_on": "2026-12-04"
+    },
+    "outskirts": {
+      "added_on": "2026-12-04"
+    },
+    "squatter": {
+      "added_on": "2026-12-04"
+    },
+    "forsake": {
+      "added_on": "2026-12-04"
+    },
+    "deed": {
+      "added_on": "2026-12-04"
+    },
+    "burgeon": {
+      "added_on": "2026-12-04"
+    },
+    "allot": {
+      "added_on": "2026-12-04"
     }
   }
 }
