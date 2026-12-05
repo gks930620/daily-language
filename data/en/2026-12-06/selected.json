@@ -1,0 +1,367 @@
+{
+  "date": "2026-12-06",
+  "words": [
+    {
+      "headword": "monotony",
+      "pos": "n.",
+      "ko": "단조로움",
+      "example_en": "Rotating staff between stations helps break the monotony of assembly-line work.",
+      "example_ko": "직원을 여러 작업대에 돌아가며 배치하면 조립 라인 작업의 단조로움을 깨는 데 도움이 된다.",
+      "collocations": [
+        "break the monotony",
+        "the monotony of routine work"
+      ],
+      "note": "어원: mono-(하나) + tone(음) — 한 음만 계속 울리는 상태. monopoly(혼자 파는 것)·monologue(혼자 하는 말)와 같은 mono-.",
+      "family": [
+        {
+          "word": "monotonous",
+          "pos": "a.",
+          "ko": "단조로운, 지루한"
+        },
+        {
+          "word": "monotone",
+          "pos": "n.",
+          "ko": "(목소리의) 단조로운 어조"
+        }
+      ]
+    },
+    {
+      "headword": "endure",
+      "pos": "v.",
+      "ko": "견디다, 참다; 오래가다",
+      "example_en": "Commuters endured two-hour delays after the signal failure.",
+      "example_ko": "신호 장애 이후 통근객들은 두 시간의 지연을 견뎌야 했다.",
+      "collocations": [
+        "endure hardship",
+        "endure pain"
+      ],
+      "note": "'참다'와 '오래가다' 두 갈래 — endurance(인내력)는 '참다', enduring(오래 지속되는)은 '오래가다' 계열이다. an enduring legacy = 오래 남는 유산.",
+      "family": [
+        {
+          "word": "endurance",
+          "pos": "n.",
+          "ko": "인내(력), 지구력"
+        },
+        {
+          "word": "enduring",
+          "pos": "a.",
+          "ko": "오래 지속되는 — '참는'이 아님에 주의"
+        },
+        {
+          "word": "unendurable",
+          "pos": "a.",
+          "ko": "견딜 수 없는"
+        }
+      ]
+    },
+    {
+      "headword": "reflexive",
+      "pos": "a.",
+      "ko": "반사적인, 무의식적인",
+      "example_en": "Checking email has become a reflexive habit for many office workers.",
+      "example_ko": "많은 직장인에게 이메일 확인은 반사적인 습관이 되었다.",
+      "collocations": [
+        "a reflexive response",
+        "reach reflexively for"
+      ],
+      "note": "reflex(반사 작용, 무릎 반사의 '반사')에서 나왔다 — 생각을 거치지 않고 튀어나오는 행동. 문법의 '재귀대명사'(reflexive pronoun)도 같은 단어다.",
+      "related": [
+        {
+          "word": "reflective",
+          "ko": "깊이 생각하는; 빛을 반사하는",
+          "note": "철자가 비슷하지만 뜻이 거의 반대 — reflective는 곰곰이 '생각하는', reflexive는 생각 '없이' 나오는"
+        }
+      ]
+    },
+    {
+      "headword": "prod",
+      "pos": "v.",
+      "ko": "(쿡) 찌르다; 재촉하다",
+      "example_en": "Rising complaints finally prodded the airline into revising its refund policy.",
+      "example_ko": "늘어나는 불만이 마침내 항공사가 환불 정책을 수정하도록 압박했다.",
+      "collocations": [
+        "prod A into -ing",
+        "prod A to do"
+      ],
+      "note": "원래 막대기로 '쿡 찌르다' → 비유적으로 '꾸물대는 사람을 재촉하다'. nudge(살짝 옆구리 찌르기)보다 세고, push보다는 약한 압박.",
+      "related": [
+        {
+          "word": "nudge",
+          "ko": "슬쩍 밀다, 넌지시 유도하다",
+          "note": "nudge는 부드러운 유도, prod는 좀 더 노골적인 재촉"
+        },
+        {
+          "word": "prodigy",
+          "ko": "신동",
+          "note": "철자만 비슷할 뿐 무관한 단어 — 혼동 주의"
+        }
+      ]
+    },
+    {
+      "headword": "inventive",
+      "pos": "a.",
+      "ko": "독창적인, 창의력이 풍부한",
+      "example_en": "The startup found an inventive way to cut delivery costs.",
+      "example_ko": "그 스타트업은 배송비를 줄이는 기발한 방법을 찾아냈다.",
+      "collocations": [
+        "an inventive solution",
+        "inventive design"
+      ],
+      "note": "invent(발명하다)에 -ive(~하는 성질의)가 붙어 '발명하는 기질이 있는' → 독창적인. 같은 뿌리의 inventory(재고 목록)는 '찾아낸 것을 적은 목록'으로 뜻이 갈라졌다.",
+      "family": [
+        {
+          "word": "invent",
+          "pos": "v.",
+          "ko": "발명하다; (이야기를) 지어내다"
+        },
+        {
+          "word": "invention",
+          "pos": "n.",
+          "ko": "발명(품)"
+        },
+        {
+          "word": "inventor",
+          "pos": "n.",
+          "ko": "발명가"
+        },
+        {
+          "word": "inventory",
+          "pos": "n.",
+          "ko": "재고(목록) — '발명'이 아님에 주의"
+        }
+      ]
+    },
+    {
+      "headword": "wander",
+      "pos": "v.",
+      "ko": "(정처 없이) 돌아다니다; (생각이) 딴 데로 새다",
+      "example_en": "During long meetings, my mind tends to wander.",
+      "example_ko": "긴 회의 중에는 내 정신이 자꾸 딴 데로 샌다.",
+      "collocations": [
+        "mind-wandering",
+        "wander off"
+      ],
+      "note": "발음 [원더]·철자가 wonder(궁금해하다 [원더])와 헷갈린다 — wAnder는 '걷다(walk)'처럼 a, wOnder는 '오!' 하고 놀라는 o로 외운다.",
+      "related": [
+        {
+          "word": "wonder",
+          "ko": "궁금해하다; 경이",
+          "note": "철자 한 글자 차이, 뜻은 무관"
+        }
+      ]
+    },
+    {
+      "headword": "restless",
+      "pos": "a.",
+      "ko": "가만히 있지 못하는, 들썩이는; 불안한",
+      "example_en": "Investors grew restless as the merger talks dragged on.",
+      "example_ko": "합병 협상이 질질 끌어지자 투자자들은 초조해졌다.",
+      "collocations": [
+        "grow restless",
+        "a restless night"
+      ],
+      "note": "rest(휴식) + -less(없는) = '쉼이 없는'. -less는 '없음'이라 priceless(값을 매길 수 없을 만큼 귀한)처럼 오히려 강조가 되는 예외에 주의.",
+      "family": [
+        {
+          "word": "restlessness",
+          "pos": "n.",
+          "ko": "들썩임, 안절부절"
+        },
+        {
+          "word": "restlessly",
+          "pos": "ad.",
+          "ko": "가만있지 못하고"
+        }
+      ]
+    },
+    {
+      "headword": "daydream",
+      "pos": "v./n.",
+      "ko": "공상하다; 백일몽, 공상",
+      "example_en": "He spent the train ride daydreaming about opening his own café.",
+      "example_ko": "그는 기차를 타고 가는 내내 자기 카페를 차리는 공상을 했다.",
+      "collocations": [
+        "daydream about",
+        "lost in a daydream"
+      ],
+      "note": "day(낮) + dream(꿈) = 깨어 있는 낮에 꾸는 꿈. 한자어 '백일몽(白日夢)'이 이 단어의 직역이다.",
+      "related": [
+        {
+          "word": "fantasize",
+          "ko": "환상을 품다",
+          "note": "daydream은 가벼운 멍때림, fantasize는 비현실적인 바람을 품는 뉘앙스가 강하다"
+        }
+      ]
+    },
+    {
+      "headword": "fidget",
+      "pos": "v.",
+      "ko": "(지루하거나 초조해서) 꼼지락거리다, 안절부절못하다",
+      "example_en": "Several passengers fidgeted in their seats as the delay stretched past an hour.",
+      "example_ko": "지연이 한 시간을 넘기자 승객 몇 명이 자리에서 들썩이며 안절부절못했다.",
+      "collocations": [
+        "fidget with a pen",
+        "fidget in one's seat"
+      ],
+      "note": "몸이 가만히 있지 못하는 '동작'에 초점 — restless가 상태라면 fidget은 그 상태가 손발로 드러나는 행동. '피젯 스피너'(fidget spinner)가 바로 손 꼼지락용 장난감.",
+      "family": [
+        {
+          "word": "fidgety",
+          "pos": "a.",
+          "ko": "안절부절못하는"
+        }
+      ]
+    },
+    {
+      "headword": "listless",
+      "pos": "a.",
+      "ko": "무기력한, 의욕 없는",
+      "example_en": "Sales remained listless through the holiday season.",
+      "example_ko": "판매는 연휴 시즌 내내 활기가 없었다.",
+      "collocations": [
+        "listless trading",
+        "feel listless"
+      ],
+      "note": "list는 '목록'이 아니라 옛 영어 '바람·욕구(lust와 같은 뿌리)' — 하고 싶은 마음이 없는(-less) 상태. 시장 기사에서 '거래가 부진한(listless trading)'으로 자주 나온다.",
+      "related": [
+        {
+          "word": "restless",
+          "ko": "가만히 있지 못하는",
+          "note": "모양은 비슷하지만 반대쪽 — restless는 에너지가 넘쳐 들썩이고, listless는 에너지가 없어 처진다"
+        }
+      ]
+    },
+    {
+      "headword": "stimulate",
+      "pos": "v.",
+      "ko": "자극하다, 활성화하다",
+      "example_en": "The central bank cut rates to stimulate consumer spending.",
+      "example_ko": "중앙은행은 소비 지출을 활성화하려고 금리를 내렸다.",
+      "collocations": [
+        "stimulate growth",
+        "stimulate demand"
+      ],
+      "note": "라틴어 stimulus는 소를 모는 '뾰족한 막대' — 찔러서 움직이게 한다. 경제 기사의 '경기 부양'도 같은 이미지(stimulate the economy).",
+      "family": [
+        {
+          "word": "stimulation",
+          "pos": "n.",
+          "ko": "자극(하는 행위)"
+        },
+        {
+          "word": "stimulant",
+          "pos": "n.",
+          "ko": "각성제, 흥분제(카페인 등)"
+        },
+        {
+          "word": "stimulating",
+          "pos": "a.",
+          "ko": "자극이 되는, 흥미로운"
+        },
+        {
+          "word": "unstimulated",
+          "pos": "a.",
+          "ko": "자극받지 않은"
+        }
+      ]
+    },
+    {
+      "headword": "attention span",
+      "pos": "n.",
+      "ko": "주의 지속 시간, 집중력",
+      "example_en": "Marketers keep ads short to suit viewers' shrinking attention spans.",
+      "example_ko": "마케터들은 시청자들의 짧아지는 집중력에 맞춰 광고를 짧게 만든다.",
+      "collocations": [
+        "a short attention span",
+        "shrinking attention spans"
+      ],
+      "note": "span은 '한 뼘·걸친 길이' — 주의(attention)가 걸쳐 있는 시간의 길이. life span(수명)·time span(기간)과 같은 span.",
+      "related": [
+        {
+          "word": "concentration",
+          "ko": "집중(력)",
+          "note": "concentration은 집중의 '강도', attention span은 집중이 '얼마나 오래' 가는지"
+        }
+      ]
+    },
+    {
+      "headword": "ponder",
+      "pos": "v.",
+      "ko": "곰곰이 생각하다, 숙고하다",
+      "example_en": "The board is still pondering whether to expand overseas.",
+      "example_ko": "이사회는 해외 진출 여부를 아직 숙고 중이다.",
+      "collocations": [
+        "ponder a question",
+        "ponder whether"
+      ],
+      "note": "어원: 라틴어 pondus(무게) — 생각을 저울에 '달아 본다'. pound(파운드, 무게 단위)·ponderous(무겁고 둔한)와 같은 뿌리.",
+      "family": [
+        {
+          "word": "ponderous",
+          "pos": "a.",
+          "ko": "육중한; (글·말이) 지루하고 장황한 — '생각 깊은'이 아님에 주의"
+        }
+      ],
+      "related": [
+        {
+          "word": "contemplate",
+          "ko": "심사숙고하다; 고려하다",
+          "note": "contemplate는 앞으로 할 일을 '고려하다' 뜻도 강하고, ponder는 결론 없이 곱씹는 뉘앙스"
+        }
+      ]
+    },
+    {
+      "headword": "indulge",
+      "pos": "v.",
+      "ko": "(욕구를) 마음껏 채우다, 탐닉하다; 응석을 받아주다",
+      "example_en": "Many shoppers indulge in small luxuries even when budgets are tight.",
+      "example_ko": "많은 쇼핑객이 예산이 빠듯할 때도 작은 사치를 즐긴다.",
+      "collocations": [
+        "indulge in",
+        "indulge a whim"
+      ],
+      "note": "indulgent(관대한, 응석을 받아주는)와 indulgence(탐닉; 면죄부)로 갈라진다 — self-indulgent는 '자기에게 너그러운 = 제멋대로인'이라는 부정적 뜻.",
+      "family": [
+        {
+          "word": "indulgence",
+          "pos": "n.",
+          "ko": "탐닉, 사치; (역사) 면죄부"
+        },
+        {
+          "word": "indulgent",
+          "pos": "a.",
+          "ko": "관대한, 너그러운"
+        },
+        {
+          "word": "self-indulgent",
+          "pos": "a.",
+          "ko": "제멋대로인, 방종한"
+        }
+      ]
+    },
+    {
+      "headword": "dwell on",
+      "pos": "v.",
+      "ko": "(좋지 않은 일을) 곱씹다, 오래 생각하다",
+      "example_en": "Rather than dwell on last quarter's losses, the CEO focused on next year's plan.",
+      "example_ko": "CEO는 지난 분기 손실을 곱씹기보다 내년 계획에 집중했다.",
+      "collocations": [
+        "dwell on the past",
+        "dwell on mistakes"
+      ],
+      "note": "dwell 자체는 '살다, 거주하다'(dweller 거주자) — 생각이 한곳에 '눌러살다' → 곱씹다. 대개 부정적·과거의 일에 쓴다.",
+      "family": [
+        {
+          "word": "dwelling",
+          "pos": "n.",
+          "ko": "주거지, 주택"
+        },
+        {
+          "word": "dweller",
+          "pos": "n.",
+          "ko": "거주자(city dweller 도시 거주자)"
+        }
+      ]
+    }
+  ]
+}
