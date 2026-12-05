@@ -1,0 +1,322 @@
+{
+  "date": "2026-12-05",
+  "words": [
+    {
+      "headword": "angular",
+      "pos": "a.",
+      "ko": "모난, 각진",
+      "example_en": "Crushed rock produces angular particles that lock together, making concrete much stronger.",
+      "example_ko": "부순 암석은 서로 맞물리는 모난 입자를 만들어 콘크리트를 훨씬 튼튼하게 한다.",
+      "collocations": [
+        "angular grains",
+        "angular features"
+      ],
+      "note": "angle(각)+-ular(형용사) — 각이 살아 있는. 사막 모래는 바람에 닳아 둥글어서(rounded) 못 쓰고, 각진(angular) 알갱이라야 서로 맞물린다는 오늘 문단의 핵심 대비로 기억하라. 사람 얼굴에 쓰면 '각진, 뼈가 도드라진'.",
+      "family": [
+        {
+          "word": "angle",
+          "pos": "n.",
+          "ko": "각도; 관점(시각)"
+        }
+      ]
+    },
+    {
+      "headword": "abrasion",
+      "pos": "n.",
+      "ko": "마모; 찰과상",
+      "example_en": "Centuries of abrasion by windblown sand have worn the statue's face almost smooth.",
+      "example_ko": "수 세기 동안 바람에 날린 모래에 마모되어 그 조각상의 얼굴은 거의 매끈해졌다.",
+      "collocations": [
+        "resistant to abrasion",
+        "minor abrasions"
+      ],
+      "note": "어원: ab-(떨어져)+rade(긁다) — 긁어서 떨어져 나가게 함. erase(e-밖으로+긁다=지우다)와 같은 뿌리. 사람 피부에 쓰면 '찰과상(긁힌 상처)'.",
+      "family": [
+        {
+          "word": "abrade",
+          "pos": "v.",
+          "ko": "마모시키다, 긁어 벗기다"
+        },
+        {
+          "word": "abrasive",
+          "pos": "a.",
+          "ko": "연마성의; (사람·말투가) 거슬리는, 까칠한"
+        }
+      ]
+    },
+    {
+      "headword": "riverbed",
+      "pos": "n.",
+      "ko": "강바닥",
+      "example_en": "Years of illegal dredging have lowered the riverbed by several meters.",
+      "example_ko": "수년간의 불법 준설로 강바닥이 몇 미터나 낮아졌다.",
+      "collocations": [
+        "dry riverbed",
+        "dredge the riverbed"
+      ],
+      "note": "bed는 '침대'뿐 아니라 '맨 밑바닥·바탕' — seabed(해저), riverbed(강바닥), flowerbed(화단), bedrock(기반암)이 모두 같은 bed다.",
+      "related": [
+        {
+          "word": "riverbank",
+          "ko": "강둑",
+          "note": "bank는 강의 '옆'(둑), bed는 강의 '밑'(바닥) — 위치가 다르다"
+        }
+      ]
+    },
+    {
+      "headword": "estuary",
+      "pos": "n.",
+      "ko": "(강의) 하구, 어귀",
+      "example_en": "The estuary where the river meets the sea is a vital nursery for young fish.",
+      "example_ko": "강이 바다와 만나는 하구는 어린 물고기들에게 중요한 산란·성장지다.",
+      "collocations": [
+        "tidal estuary",
+        "estuary ecosystem"
+      ],
+      "note": "어원: 라틴어 aestus(조수, 밀물) — 밀물과 썰물이 드나들며 민물과 바닷물이 섞이는 곳.",
+      "related": [
+        {
+          "word": "delta",
+          "ko": "삼각주",
+          "note": "delta는 강이 실어 온 퇴적물이 쌓여 생긴 '땅'(Δ 모양), estuary는 민물과 바닷물이 섞이는 '물의 공간'"
+        }
+      ]
+    },
+    {
+      "headword": "embankment",
+      "pos": "n.",
+      "ko": "제방, 둑; (도로·철도의) 둑길",
+      "example_en": "Engineers reinforced the embankment after heavy rains threatened to flood the village.",
+      "example_ko": "폭우로 마을이 침수될 위기에 처하자 기술자들은 제방을 보강했다.",
+      "collocations": [
+        "river embankment",
+        "railway embankment"
+      ],
+      "note": "em-(~으로 만들다)+bank(둑)+-ment → 흙을 쌓아 만든 둑. 은행의 bank와 철자는 같지만 '강둑' bank 쪽에서 왔다.",
+      "related": [
+        {
+          "word": "dike",
+          "ko": "(바다) 제방, 방조제",
+          "note": "네덜란드식 바닷물을 막는 둑에 주로 쓴다 — embankment는 강·도로·철도의 둑 전반"
+        }
+      ]
+    },
+    {
+      "headword": "syndicate",
+      "pos": "n.",
+      "ko": "(범죄) 조직; 연합체, 신디케이트",
+      "example_en": "Police dismantled a syndicate that had been smuggling sand across the border.",
+      "example_ko": "경찰은 국경 너머로 모래를 밀반출해 온 조직을 소탕했다.",
+      "collocations": [
+        "crime syndicate",
+        "loan syndicate"
+      ],
+      "note": "두 얼굴의 단어 — 원래는 중립적인 '사업 연합체'(loan syndicate 대출 은행단)인데, 뉴스에서는 crime syndicate(범죄 조직)로 훨씬 자주 나온다. 동사 syndicate는 '기사·방송을 여러 매체에 배급하다'.",
+      "family": [
+        {
+          "word": "syndication",
+          "pos": "n.",
+          "ko": "(기사·방송 콘텐츠의) 배급"
+        }
+      ]
+    },
+    {
+      "headword": "plunder",
+      "pos": "v./n.",
+      "ko": "약탈하다; 약탈(품)",
+      "example_en": "Critics accuse mining companies of plundering the region's natural resources.",
+      "example_ko": "비판론자들은 광산 기업들이 그 지역의 천연자원을 약탈하고 있다고 비난한다.",
+      "collocations": [
+        "plunder natural resources",
+        "plunder the public purse"
+      ],
+      "note": "전쟁 중의 약탈뿐 아니라 시사에서는 자원·공금을 마구 빼먹는 '수탈'의 은유로 자주 쓴다(plunder the public purse 국고를 빼먹다).",
+      "related": [
+        {
+          "word": "ponder",
+          "ko": "숙고하다",
+          "note": "철자가 비슷하지만 뜻은 전혀 무관 — plunder는 빼앗고, ponder는 곰곰이 생각한다"
+        },
+        {
+          "word": "pillage",
+          "ko": "약탈하다",
+          "note": "폭력을 동반한 마을 약탈 장면에 주로 — plunder가 은유로 쓰기에 더 넓다"
+        }
+      ]
+    },
+    {
+      "headword": "voracious",
+      "pos": "a.",
+      "ko": "게걸스러운, 왕성한, 탐욕스러운",
+      "example_en": "China's voracious demand for raw materials drove up global commodity prices.",
+      "example_ko": "중국의 왕성한 원자재 수요가 세계 원자재 가격을 끌어올렸다.",
+      "collocations": [
+        "voracious appetite",
+        "voracious reader"
+      ],
+      "note": "어원: vor-(삼키다) — carnivore(고기를 삼키는 → 육식동물), herbivore(초식동물), devour(게걸스럽게 먹어 치우다)와 같은 뿌리. a voracious reader(책벌레)처럼 긍정적으로도 쓴다.",
+      "family": [
+        {
+          "word": "voracity",
+          "pos": "n.",
+          "ko": "게걸스러움, 탐욕"
+        }
+      ],
+      "related": [
+        {
+          "word": "devour",
+          "ko": "게걸스럽게 먹다, 탐독하다",
+          "note": "같은 vor- 뿌리의 동사 — voracious한 사람이 하는 행동"
+        }
+      ]
+    },
+    {
+      "headword": "unfettered",
+      "pos": "a.",
+      "ko": "구속받지 않는, 규제 없는",
+      "example_en": "Unfettered access to cheap credit fueled the housing bubble.",
+      "example_ko": "값싼 신용에 제한 없이 접근할 수 있었던 것이 주택 거품을 부추겼다.",
+      "collocations": [
+        "unfettered access",
+        "unfettered capitalism"
+      ],
+      "note": "fetter = 족쇄 → un-+fetter+-ed = 족쇄가 풀린. 시사에서는 규제 없는 시장·권력을 비판하는 뉘앙스로 자주 쓴다(unfettered power).",
+      "family": [
+        {
+          "word": "fetter",
+          "pos": "n./v.",
+          "ko": "족쇄; 속박하다"
+        }
+      ],
+      "related": [
+        {
+          "word": "unbridled",
+          "ko": "억제되지 않은",
+          "note": "bridle(말 굴레)이 벗겨진 → 주로 감정·야망에(unbridled ambition), unfettered는 제도·접근·권력에"
+        }
+      ]
+    },
+    {
+      "headword": "contraband",
+      "pos": "n.",
+      "ko": "밀수품, 금지 물품",
+      "example_en": "Customs officers seized trucks loaded with contraband sand at the border.",
+      "example_ko": "세관원들은 국경에서 밀수 모래를 실은 트럭들을 압수했다.",
+      "collocations": [
+        "seize contraband",
+        "contraband goods"
+      ],
+      "note": "contra-(거슬러)+band(포고, 금령 — ban과 같은 뿌리) → 금지령을 거스른 물건. contrary·contradict의 contra-와 같다.",
+      "related": [
+        {
+          "word": "smuggle",
+          "ko": "밀수하다",
+          "note": "smuggle은 '들여오는 행위'(동사), contraband는 그렇게 들여온 '물건'(명사)"
+        }
+      ]
+    },
+    {
+      "headword": "irreparable",
+      "pos": "a.",
+      "ko": "돌이킬 수 없는, 회복 불가능한",
+      "example_en": "Scientists warn that the damage to the river's ecosystem may already be irreparable.",
+      "example_ko": "과학자들은 그 강의 생태계 피해가 이미 돌이킬 수 없는 수준일지 모른다고 경고한다.",
+      "collocations": [
+        "irreparable damage",
+        "irreparable harm"
+      ],
+      "note": "ir-(not)+repar(repair)+-able. 발음 주의: [이레퍼러블] — 강세가 rep에 온다(re-PAIR와 다름). 법률 영어 irreparable harm(회복 불가능한 손해)은 가처분 판결의 단골 표현.",
+      "family": [
+        {
+          "word": "repair",
+          "pos": "v.",
+          "ko": "수리하다"
+        },
+        {
+          "word": "reparation",
+          "pos": "n.",
+          "ko": "배상 — 복수형 reparations는 '전쟁 배상금'"
+        }
+      ]
+    },
+    {
+      "headword": "wreak",
+      "pos": "v.",
+      "ko": "(피해·혼란을) 입히다, 일으키다",
+      "example_en": "Flash floods wreaked havoc on farmland along the river.",
+      "example_ko": "돌발 홍수가 강가의 농지를 쑥대밭으로 만들었다.",
+      "collocations": [
+        "wreak havoc",
+        "wreak damage"
+      ],
+      "note": "거의 항상 wreak havoc/damage/destruction 덩어리로만 쓴다 — 통째로 외울 것. 발음은 [리크]로 wreck[렉]과 다르다.",
+      "related": [
+        {
+          "word": "wreck",
+          "ko": "난파선; 망가뜨리다",
+          "note": "철자·뜻이 비슷해 혼동 — wreck은 목적어를 직접 부수고, wreak은 havoc 같은 '피해'를 목적어로 받는다"
+        }
+      ]
+    },
+    {
+      "headword": "nonrenewable",
+      "pos": "a.",
+      "ko": "재생 불가능한",
+      "example_en": "Fossil fuels are nonrenewable resources that will eventually run out.",
+      "example_ko": "화석 연료는 결국 고갈될 재생 불가능 자원이다.",
+      "collocations": [
+        "nonrenewable resources",
+        "nonrenewable energy"
+      ],
+      "note": "renew(새롭게 하다)+-able에 non-. 같은 renew가 계약·구독에서는 '갱신하다' — renewal fee(갱신 수수료), renew a contract는 토익 빈출이니 함께 묶어 두라.",
+      "family": [
+        {
+          "word": "renew",
+          "pos": "v.",
+          "ko": "갱신하다; 재개하다"
+        },
+        {
+          "word": "renewable",
+          "pos": "a.",
+          "ko": "재생 가능한; 갱신 가능한"
+        },
+        {
+          "word": "renewal",
+          "pos": "n.",
+          "ko": "갱신; (도시) 재개발"
+        }
+      ]
+    },
+    {
+      "headword": "breakneck",
+      "pos": "a.",
+      "ko": "(위험할 만큼) 아찔하게 빠른",
+      "example_en": "The startup expanded at a breakneck pace before suddenly running out of cash.",
+      "example_ko": "그 스타트업은 아찔한 속도로 확장하다가 갑자기 현금이 바닥났다.",
+      "collocations": [
+        "at breakneck speed",
+        "at a breakneck pace"
+      ],
+      "note": "break+neck — 목이 부러질 만큼 빠른. 단순한 '빠름'이 아니라 위태로움·무모함의 뉘앙스가 깔린다. 거의 항상 speed/pace 앞에 붙는다."
+    },
+    {
+      "headword": "consortium",
+      "pos": "n.",
+      "ko": "컨소시엄, (기업) 연합체",
+      "example_en": "A consortium of three construction firms won the contract to build the new port.",
+      "example_ko": "건설사 세 곳으로 구성된 컨소시엄이 새 항만 건설 계약을 따냈다.",
+      "collocations": [
+        "a consortium of banks",
+        "lead a consortium"
+      ],
+      "note": "con-(함께)+sors(몫, 운명) → 몫을 함께 나누는 집단. 복수형은 consortia 또는 consortiums.",
+      "related": [
+        {
+          "word": "syndicate",
+          "ko": "연합체; 범죄 조직",
+          "note": "둘 다 '연합체'지만 consortium은 중립적 사업 연합, syndicate는 뉴스에서 범죄 조직 뜻으로 더 자주 쓰인다"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,338 @@
+{
+  "schema_version": 1,
+  "lang": "en",
+  "date": "2026-12-05",
+  "passage_note": "환경·자원 — 무한해 보이는 모래가 바닥나고 있다? 도시 건설 붐이 부른 강바닥 모래 채취와 범죄 조직의 '모래 마피아', 사막 모래는 왜 쓸 수 없는가(해설 기사)",
+  "sentences": [
+    {
+      "en": "Sand seems like the very definition of an inexhaustible resource, yet it has become one of the most heavily extracted materials on the planet, second only to water.",
+      "ko": "모래는 고갈되지 않는 자원의 전형 그 자체처럼 보이지만, 어느새 물 다음으로 지구상에서 가장 많이 채취되는 물질 중 하나가 되었다.",
+      "structure": "· seem like + 명사 = '~처럼 보이다'. the very + 명사에서 very는 형용사로 '바로 그'를 강조한다.\n· yet: 등위접속사 '그러나' — 앞 절과 대조되는 내용을 잇는다.\n· one of the most + 형용사 + 복수명사(materials) = '가장 ~한 것들 중 하나'.\n· , second only to water: 앞 내용을 보충하는 형용사구 — '물에 이어 두 번째로'.",
+      "vocab_notes": [
+        { "word": "the very definition of", "ko": "~의 전형 그 자체, ~의 대명사" },
+        { "word": "inexhaustible", "ko": "무궁무진한, 고갈되지 않는" },
+        { "word": "resource", "ko": "자원" },
+        { "word": "yet", "ko": "그러나, 그런데도" },
+        { "word": "heavily", "ko": "대량으로, 심하게" },
+        { "word": "extract", "ko": "채취하다, 추출하다" },
+        { "word": "material", "ko": "물질, 원자재" },
+        { "word": "planet", "ko": "행성(여기서는 지구)" },
+        { "word": "second only to", "ko": "~ 다음으로 두 번째인" }
+      ]
+    },
+    {
+      "en": "Every concrete tower, glass window and highway depends on it, and as cities across Asia and Africa expand at a breakneck pace, their voracious appetite for building materials has pushed annual demand to an estimated 50 billion tons.",
+      "ko": "콘크리트 건물, 유리창, 고속도로 하나하나가 모두 모래에 기대고 있으며, 아시아와 아프리카 전역의 도시들이 무서운 속도로 팽창함에 따라 건축 자재를 향한 왕성한 식욕은 연간 수요를 추정치 500억 톤까지 끌어올렸다.",
+      "structure": "· Every + 단수명사(tower, window, highway) → 동사도 단수 depends.\n· as: 접속사 '~함에 따라'(비례·동시 진행).\n· push A to B: A를 B 수준까지 밀어 올리다.\n· an estimated + 수치 = '추정치 ~' (과거분사 estimated가 수치 앞에서 형용사처럼 쓰임).",
+      "vocab_notes": [
+        { "word": "concrete", "ko": "콘크리트(형용사로는 '구체적인')" },
+        { "word": "highway", "ko": "고속도로, 간선도로" },
+        { "word": "depend on", "ko": "~에 의존하다" },
+        { "word": "across", "ko": "~ 전역에 걸쳐" },
+        { "word": "expand", "ko": "팽창하다, 확장되다" },
+        { "word": "at a breakneck pace", "ko": "무서운(아찔한) 속도로" },
+        { "word": "voracious", "ko": "게걸스러운, 왕성한" },
+        { "word": "appetite", "ko": "식욕, 욕구" },
+        { "word": "building materials", "ko": "건축 자재" },
+        { "word": "push ~ to", "ko": "~을 …까지 끌어올리다" },
+        { "word": "annual", "ko": "연간의, 해마다의" },
+        { "word": "demand", "ko": "수요" },
+        { "word": "estimated", "ko": "추정되는, 어림잡은" }
+      ]
+    },
+    {
+      "en": "The irony is that the world's deserts are of little use: grains shaped by wind are too smooth and rounded to bind together, so builders must rely on the angular sand found in riverbeds, lakes and coastlines.",
+      "ko": "아이러니하게도 세계의 사막은 거의 쓸모가 없다. 바람에 깎인 알갱이는 너무 매끄럽고 둥글어서 서로 단단히 결합하지 못하기 때문에, 건설업자들은 강바닥과 호수, 해안에서 나는 모난 모래에 의존할 수밖에 없다.",
+      "structure": "· The irony is that ~: that절이 보어 — '아이러니는 ~라는 것이다'.\n· of + 추상명사 = 형용사: of little use = hardly useful(거의 쓸모없는).\n· 콜론(:) 뒤는 앞 문장의 이유를 구체적으로 풀어 준다.\n· grains shaped by wind / the angular sand found in ~: 과거분사구가 명사를 뒤에서 수식.\n· too ~ to V: '너무 ~해서 …할 수 없다'.",
+      "vocab_notes": [
+        { "word": "irony", "ko": "아이러니, 역설" },
+        { "word": "desert", "ko": "사막" },
+        { "word": "of little use", "ko": "거의 쓸모없는" },
+        { "word": "grain", "ko": "알갱이, 낟알" },
+        { "word": "shape", "ko": "모양을 만들다, 깎아 다듬다" },
+        { "word": "smooth", "ko": "매끄러운" },
+        { "word": "rounded", "ko": "둥글게 된" },
+        { "word": "bind together", "ko": "서로 결합하다, 엉겨 붙다" },
+        { "word": "builder", "ko": "건설업자" },
+        { "word": "rely on", "ko": "~에 의존하다" },
+        { "word": "angular", "ko": "모난, 각진" },
+        { "word": "riverbed", "ko": "강바닥" },
+        { "word": "coastline", "ko": "해안선, 해안" }
+      ]
+    },
+    {
+      "en": "This has fueled a lucrative and unfettered trade in which dredging crews strip riverbeds faster than nature can replenish them, undermining bridges and embankments, eroding farmland and leaving river deltas more exposed to rising seas.",
+      "ko": "이로 인해 돈벌이가 되면서도 아무 규제를 받지 않는 거래가 성행하게 되었는데, 준설 작업반이 자연이 다시 채울 수 있는 속도보다 빠르게 강바닥을 긁어 가면서 다리와 제방의 밑동을 약하게 만들고, 농지를 침식시키며, 강 하구의 삼각주를 해수면 상승에 더 취약한 상태로 내몰고 있다.",
+      "structure": "· This: 앞 문장 내용 전체(강·해안 모래에 의존해야 하는 상황)를 받는 지시대명사.\n· in which: 전치사 + 관계대명사 — trade를 수식('그 거래 안에서 ~').\n· faster than nature can replenish them: 비교급 + than절, them = riverbeds.\n· undermining ~, eroding ~, leaving ~: 결과를 나타내는 분사구문 3개가 병렬.\n· leave + 목적어 + 형용사(more exposed): 5형식 '~을 …한 상태로 두다'.",
+      "vocab_notes": [
+        { "word": "fuel", "ko": "부채질하다, 부추기다" },
+        { "word": "lucrative", "ko": "돈벌이가 되는, 수익성 좋은" },
+        { "word": "unfettered", "ko": "구속받지 않는, 규제 없는" },
+        { "word": "trade", "ko": "거래, 교역" },
+        { "word": "dredge", "ko": "준설하다(물 밑 바닥을 퍼내다)" },
+        { "word": "crew", "ko": "작업반, 승무원" },
+        { "word": "strip", "ko": "벗겨 내다, 싹 털어 가다" },
+        { "word": "replenish", "ko": "다시 채우다, 보충하다" },
+        { "word": "undermine", "ko": "밑을 파서 약화시키다" },
+        { "word": "embankment", "ko": "제방, 둑" },
+        { "word": "erode", "ko": "침식시키다, 깎아 먹다" },
+        { "word": "farmland", "ko": "농지" },
+        { "word": "delta", "ko": "삼각주" },
+        { "word": "exposed to", "ko": "~에 노출된, 무방비인" },
+        { "word": "rising seas", "ko": "해수면 상승" }
+      ]
+    },
+    {
+      "en": "In some countries, criminal syndicates control the trade outright, prompting environmental groups to argue that sand should be treated not as a limitless commodity but as a strategic resource whose extraction must be closely monitored and, wherever possible, replaced with recycled construction waste.",
+      "ko": "일부 국가에서는 이제 범죄 조직이 이 거래를 아예 장악하고 있어서, 환경 단체들은 모래를 무한한 원자재가 아니라 전략 자원으로 다뤄야 하며, 그 채취를 면밀히 감시하고 가능한 곳에서는 재활용 건설 폐기물로 대체해야 한다고 주장하고 나섰다.",
+      "structure": "· prompting ~: 결과를 나타내는 분사구문. prompt + 목적어 + to V = '~가 …하도록 촉발하다'.\n· treat A not as B but as C: 'A를 B가 아니라 C로 다루다' (not A but B 구문).\n· whose: 소유격 관계대명사 — whose extraction = 그 자원의 채취.\n· must be monitored and ~ replaced: 조동사 + 수동태가 and로 병렬. wherever possible은 삽입구(= wherever it is possible, 주어+be동사 생략).",
+      "vocab_notes": [
+        { "word": "criminal", "ko": "범죄의" },
+        { "word": "syndicate", "ko": "(범죄) 조직, 연합체" },
+        { "word": "control", "ko": "장악하다, 지배하다" },
+        { "word": "outright", "ko": "완전히, 노골적으로" },
+        { "word": "prompt", "ko": "촉발하다, ~하게 만들다" },
+        { "word": "environmental group", "ko": "환경 단체" },
+        { "word": "argue", "ko": "주장하다" },
+        { "word": "treat A as B", "ko": "A를 B로 다루다(취급하다)" },
+        { "word": "limitless", "ko": "무한한" },
+        { "word": "commodity", "ko": "원자재, 상품" },
+        { "word": "strategic", "ko": "전략적인" },
+        { "word": "extraction", "ko": "채취, 추출" },
+        { "word": "closely", "ko": "면밀히, 엄밀히" },
+        { "word": "monitor", "ko": "감시하다, 관찰하다" },
+        { "word": "wherever possible", "ko": "가능한 곳(경우)이면 어디서든" },
+        { "word": "replace A with B", "ko": "A를 B로 대체하다" },
+        { "word": "recycled", "ko": "재활용된" },
+        { "word": "construction waste", "ko": "건설 폐기물" }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "headword": "angular",
+      "pos": "a.",
+      "ko": "모난, 각진",
+      "example_en": "Crushed rock produces angular particles that lock together, making concrete much stronger.",
+      "example_ko": "부순 암석은 서로 맞물리는 모난 입자를 만들어 콘크리트를 훨씬 튼튼하게 한다.",
+      "collocations": ["angular grains", "angular features"],
+      "note": "angle(각)+-ular(형용사) — 각이 살아 있는. 사막 모래는 바람에 닳아 둥글어서(rounded) 못 쓰고, 각진(angular) 알갱이라야 서로 맞물린다는 오늘 문단의 핵심 대비로 기억하라. 사람 얼굴에 쓰면 '각진, 뼈가 도드라진'.",
+      "family": [
+        { "word": "angle", "pos": "n.", "ko": "각도; 관점(시각)" }
+      ]
+    },
+    {
+      "headword": "abrasion",
+      "pos": "n.",
+      "ko": "마모; 찰과상",
+      "example_en": "Centuries of abrasion by windblown sand have worn the statue's face almost smooth.",
+      "example_ko": "수 세기 동안 바람에 날린 모래에 마모되어 그 조각상의 얼굴은 거의 매끈해졌다.",
+      "collocations": ["resistant to abrasion", "minor abrasions"],
+      "note": "어원: ab-(떨어져)+rade(긁다) — 긁어서 떨어져 나가게 함. erase(e-밖으로+긁다=지우다)와 같은 뿌리. 사람 피부에 쓰면 '찰과상(긁힌 상처)'.",
+      "family": [
+        { "word": "abrade", "pos": "v.", "ko": "마모시키다, 긁어 벗기다" },
+        { "word": "abrasive", "pos": "a.", "ko": "연마성의; (사람·말투가) 거슬리는, 까칠한" }
+      ]
+    },
+    {
+      "headword": "riverbed",
+      "pos": "n.",
+      "ko": "강바닥",
+      "example_en": "Years of illegal dredging have lowered the riverbed by several meters.",
+      "example_ko": "수년간의 불법 준설로 강바닥이 몇 미터나 낮아졌다.",
+      "collocations": ["dry riverbed", "dredge the riverbed"],
+      "note": "bed는 '침대'뿐 아니라 '맨 밑바닥·바탕' — seabed(해저), riverbed(강바닥), flowerbed(화단), bedrock(기반암)이 모두 같은 bed다.",
+      "related": [
+        { "word": "riverbank", "ko": "강둑", "note": "bank는 강의 '옆'(둑), bed는 강의 '밑'(바닥) — 위치가 다르다" }
+      ]
+    },
+    {
+      "headword": "estuary",
+      "pos": "n.",
+      "ko": "(강의) 하구, 어귀",
+      "example_en": "The estuary where the river meets the sea is a vital nursery for young fish.",
+      "example_ko": "강이 바다와 만나는 하구는 어린 물고기들에게 중요한 산란·성장지다.",
+      "collocations": ["tidal estuary", "estuary ecosystem"],
+      "note": "어원: 라틴어 aestus(조수, 밀물) — 밀물과 썰물이 드나들며 민물과 바닷물이 섞이는 곳.",
+      "related": [
+        { "word": "delta", "ko": "삼각주", "note": "delta는 강이 실어 온 퇴적물이 쌓여 생긴 '땅'(Δ 모양), estuary는 민물과 바닷물이 섞이는 '물의 공간'" }
+      ]
+    },
+    {
+      "headword": "embankment",
+      "pos": "n.",
+      "ko": "제방, 둑; (도로·철도의) 둑길",
+      "example_en": "Engineers reinforced the embankment after heavy rains threatened to flood the village.",
+      "example_ko": "폭우로 마을이 침수될 위기에 처하자 기술자들은 제방을 보강했다.",
+      "collocations": ["river embankment", "railway embankment"],
+      "note": "em-(~으로 만들다)+bank(둑)+-ment → 흙을 쌓아 만든 둑. 은행의 bank와 철자는 같지만 '강둑' bank 쪽에서 왔다.",
+      "related": [
+        { "word": "dike", "ko": "(바다) 제방, 방조제", "note": "네덜란드식 바닷물을 막는 둑에 주로 쓴다 — embankment는 강·도로·철도의 둑 전반" }
+      ]
+    },
+    {
+      "headword": "syndicate",
+      "pos": "n.",
+      "ko": "(범죄) 조직; 연합체, 신디케이트",
+      "example_en": "Police dismantled a syndicate that had been smuggling sand across the border.",
+      "example_ko": "경찰은 국경 너머로 모래를 밀반출해 온 조직을 소탕했다.",
+      "collocations": ["crime syndicate", "loan syndicate"],
+      "note": "두 얼굴의 단어 — 원래는 중립적인 '사업 연합체'(loan syndicate 대출 은행단)인데, 뉴스에서는 crime syndicate(범죄 조직)로 훨씬 자주 나온다. 동사 syndicate는 '기사·방송을 여러 매체에 배급하다'.",
+      "family": [
+        { "word": "syndication", "pos": "n.", "ko": "(기사·방송 콘텐츠의) 배급" }
+      ]
+    },
+    {
+      "headword": "plunder",
+      "pos": "v./n.",
+      "ko": "약탈하다; 약탈(품)",
+      "example_en": "Critics accuse mining companies of plundering the region's natural resources.",
+      "example_ko": "비판론자들은 광산 기업들이 그 지역의 천연자원을 약탈하고 있다고 비난한다.",
+      "collocations": ["plunder natural resources", "plunder the public purse"],
+      "note": "전쟁 중의 약탈뿐 아니라 시사에서는 자원·공금을 마구 빼먹는 '수탈'의 은유로 자주 쓴다(plunder the public purse 국고를 빼먹다).",
+      "related": [
+        { "word": "ponder", "ko": "숙고하다", "note": "철자가 비슷하지만 뜻은 전혀 무관 — plunder는 빼앗고, ponder는 곰곰이 생각한다" },
+        { "word": "pillage", "ko": "약탈하다", "note": "폭력을 동반한 마을 약탈 장면에 주로 — plunder가 은유로 쓰기에 더 넓다" }
+      ]
+    },
+    {
+      "headword": "voracious",
+      "pos": "a.",
+      "ko": "게걸스러운, 왕성한, 탐욕스러운",
+      "example_en": "China's voracious demand for raw materials drove up global commodity prices.",
+      "example_ko": "중국의 왕성한 원자재 수요가 세계 원자재 가격을 끌어올렸다.",
+      "collocations": ["voracious appetite", "voracious reader"],
+      "note": "어원: vor-(삼키다) — carnivore(고기를 삼키는 → 육식동물), herbivore(초식동물), devour(게걸스럽게 먹어 치우다)와 같은 뿌리. a voracious reader(책벌레)처럼 긍정적으로도 쓴다.",
+      "family": [
+        { "word": "voracity", "pos": "n.", "ko": "게걸스러움, 탐욕" }
+      ],
+      "related": [
+        { "word": "devour", "ko": "게걸스럽게 먹다, 탐독하다", "note": "같은 vor- 뿌리의 동사 — voracious한 사람이 하는 행동" }
+      ]
+    },
+    {
+      "headword": "unfettered",
+      "pos": "a.",
+      "ko": "구속받지 않는, 규제 없는",
+      "example_en": "Unfettered access to cheap credit fueled the housing bubble.",
+      "example_ko": "값싼 신용에 제한 없이 접근할 수 있었던 것이 주택 거품을 부추겼다.",
+      "collocations": ["unfettered access", "unfettered capitalism"],
+      "note": "fetter = 족쇄 → un-+fetter+-ed = 족쇄가 풀린. 시사에서는 규제 없는 시장·권력을 비판하는 뉘앙스로 자주 쓴다(unfettered power).",
+      "family": [
+        { "word": "fetter", "pos": "n./v.", "ko": "족쇄; 속박하다" }
+      ],
+      "related": [
+        { "word": "unbridled", "ko": "억제되지 않은", "note": "bridle(말 굴레)이 벗겨진 → 주로 감정·야망에(unbridled ambition), unfettered는 제도·접근·권력에" }
+      ]
+    },
+    {
+      "headword": "contraband",
+      "pos": "n.",
+      "ko": "밀수품, 금지 물품",
+      "example_en": "Customs officers seized trucks loaded with contraband sand at the border.",
+      "example_ko": "세관원들은 국경에서 밀수 모래를 실은 트럭들을 압수했다.",
+      "collocations": ["seize contraband", "contraband goods"],
+      "note": "contra-(거슬러)+band(포고, 금령 — ban과 같은 뿌리) → 금지령을 거스른 물건. contrary·contradict의 contra-와 같다.",
+      "related": [
+        { "word": "smuggle", "ko": "밀수하다", "note": "smuggle은 '들여오는 행위'(동사), contraband는 그렇게 들여온 '물건'(명사)" }
+      ]
+    },
+    {
+      "headword": "irreparable",
+      "pos": "a.",
+      "ko": "돌이킬 수 없는, 회복 불가능한",
+      "example_en": "Scientists warn that the damage to the river's ecosystem may already be irreparable.",
+      "example_ko": "과학자들은 그 강의 생태계 피해가 이미 돌이킬 수 없는 수준일지 모른다고 경고한다.",
+      "collocations": ["irreparable damage", "irreparable harm"],
+      "note": "ir-(not)+repar(repair)+-able. 발음 주의: [이레퍼러블] — 강세가 rep에 온다(re-PAIR와 다름). 법률 영어 irreparable harm(회복 불가능한 손해)은 가처분 판결의 단골 표현.",
+      "family": [
+        { "word": "repair", "pos": "v.", "ko": "수리하다" },
+        { "word": "reparation", "pos": "n.", "ko": "배상 — 복수형 reparations는 '전쟁 배상금'" }
+      ]
+    },
+    {
+      "headword": "wreak",
+      "pos": "v.",
+      "ko": "(피해·혼란을) 입히다, 일으키다",
+      "example_en": "Flash floods wreaked havoc on farmland along the river.",
+      "example_ko": "돌발 홍수가 강가의 농지를 쑥대밭으로 만들었다.",
+      "collocations": ["wreak havoc", "wreak damage"],
+      "note": "거의 항상 wreak havoc/damage/destruction 덩어리로만 쓴다 — 통째로 외울 것. 발음은 [리크]로 wreck[렉]과 다르다.",
+      "related": [
+        { "word": "wreck", "ko": "난파선; 망가뜨리다", "note": "철자·뜻이 비슷해 혼동 — wreck은 목적어를 직접 부수고, wreak은 havoc 같은 '피해'를 목적어로 받는다" }
+      ]
+    },
+    {
+      "headword": "nonrenewable",
+      "pos": "a.",
+      "ko": "재생 불가능한",
+      "example_en": "Fossil fuels are nonrenewable resources that will eventually run out.",
+      "example_ko": "화석 연료는 결국 고갈될 재생 불가능 자원이다.",
+      "collocations": ["nonrenewable resources", "nonrenewable energy"],
+      "note": "renew(새롭게 하다)+-able에 non-. 같은 renew가 계약·구독에서는 '갱신하다' — renewal fee(갱신 수수료), renew a contract는 토익 빈출이니 함께 묶어 두라.",
+      "family": [
+        { "word": "renew", "pos": "v.", "ko": "갱신하다; 재개하다" },
+        { "word": "renewable", "pos": "a.", "ko": "재생 가능한; 갱신 가능한" },
+        { "word": "renewal", "pos": "n.", "ko": "갱신; (도시) 재개발" }
+      ]
+    },
+    {
+      "headword": "breakneck",
+      "pos": "a.",
+      "ko": "(위험할 만큼) 아찔하게 빠른",
+      "example_en": "The startup expanded at a breakneck pace before suddenly running out of cash.",
+      "example_ko": "그 스타트업은 아찔한 속도로 확장하다가 갑자기 현금이 바닥났다.",
+      "collocations": ["at breakneck speed", "at a breakneck pace"],
+      "note": "break+neck — 목이 부러질 만큼 빠른. 단순한 '빠름'이 아니라 위태로움·무모함의 뉘앙스가 깔린다. 거의 항상 speed/pace 앞에 붙는다."
+    },
+    {
+      "headword": "consortium",
+      "pos": "n.",
+      "ko": "컨소시엄, (기업) 연합체",
+      "example_en": "A consortium of three construction firms won the contract to build the new port.",
+      "example_ko": "건설사 세 곳으로 구성된 컨소시엄이 새 항만 건설 계약을 따냈다.",
+      "collocations": ["a consortium of banks", "lead a consortium"],
+      "note": "con-(함께)+sors(몫, 운명) → 몫을 함께 나누는 집단. 복수형은 consortia 또는 consortiums.",
+      "related": [
+        { "word": "syndicate", "ko": "연합체; 범죄 조직", "note": "둘 다 '연합체'지만 consortium은 중립적 사업 연합, syndicate는 뉴스에서 범죄 조직 뜻으로 더 자주 쓰인다" }
+      ]
+    },
+    {
+      "headword": "provision",
+      "pos": "n.",
+      "ko": "(계약·법의) 조항; 공급, 대비",
+      "example_en": "The contract includes a provision allowing either party to terminate the agreement with 30 days' notice.",
+      "example_ko": "그 계약에는 어느 쪽이든 30일 전에 통지하면 계약을 해지할 수 있다는 조항이 있다.",
+      "collocations": ["a provision of the contract", "make provision for"],
+      "note": "pro-(미리)+vis(보다) → 미리 내다보고 준비함 → '대비·공급', 계약서에서는 미리 정해 둔 '조항'. 복수형 provisions는 '(비축) 식량'.",
+      "family": [
+        { "word": "provide", "pos": "v.", "ko": "제공하다; (법·계약이) 규정하다" },
+        { "word": "provided that", "pos": "conj.", "ko": "~라는 조건으로" }
+      ]
+    },
+    {
+      "headword": "superficial",
+      "pos": "a.",
+      "ko": "피상적인, 표면적인",
+      "example_en": "The renovation was merely superficial; the building's structural problems remain.",
+      "example_ko": "그 보수 공사는 겉치레에 불과했고, 건물의 구조적 문제는 그대로 남아 있다.",
+      "collocations": ["superficial changes", "superficial wound"],
+      "note": "super-(위)+fici(face, 얼굴·면) → 표면 위만 건드리는. 상처에 쓰면 '가벼운(깊지 않은)', 사람에 쓰면 '깊이 없는, 얄팍한'.",
+      "family": [
+        { "word": "surface", "pos": "n.", "ko": "표면 — sur(=super)+face, 같은 구조의 단어" }
+      ]
+    },
+    {
+      "headword": "tumultuous",
+      "pos": "a.",
+      "ko": "격동의, 떠들썩한",
+      "example_en": "After a tumultuous year of mergers and layoffs, the company finally returned to profit.",
+      "example_ko": "합병과 감원으로 격동의 한 해를 보낸 뒤, 그 회사는 마침내 흑자로 돌아섰다.",
+      "collocations": ["a tumultuous year", "tumultuous applause"],
+      "note": "부정적 '혼란'만이 아니다 — tumultuous applause(우레 같은 박수)처럼 긍정적 열광에도 쓴다. 핵심은 '시끄럽고 크게 요동치는'.",
+      "family": [
+        { "word": "tumult", "pos": "n.", "ko": "소란, 격동" }
+      ]
+    }
+  ]
+}
