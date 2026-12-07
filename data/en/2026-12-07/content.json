@@ -1,0 +1,357 @@
+{
+  "schema_version": 1,
+  "lang": "en",
+  "date": "2026-12-07",
+  "passage_note": "보건·경제 — 식욕을 줄이는 비만 치료 주사(GLP-1 계열)가 과자 코너를 흔든다? 장바구니가 가벼워진 가구와 제품을 바꾸는 식품 기업, 그리고 비싼 가격·끊으면 돌아오는 체중이라는 회의론(해설 기사)",
+  "sentences": [
+    {
+      "en": "When a class of diabetes drugs that mimic a gut hormone was found to curb appetite, few analysts anticipated that the injections would one day rattle the snack-food aisle.",
+      "ko": "장(腸) 호르몬을 모방하는 한 계열의 당뇨병 치료제가 식욕을 억제한다는 사실이 밝혀졌을 때, 그 주사제가 언젠가 과자 코너를 뒤흔들 것이라고 예상한 분석가는 거의 없었다.",
+      "structure": "· When ~ was found to curb appetite: 시간의 부사절. be found to V = '~하는 것으로 밝혀지다'(수동태 + to부정사).\n· that mimic a gut hormone: 주격 관계대명사절이 drugs를 뒤에서 수식(선행사가 복수라 mimic, 동사는 주어 a class에 맞춰 was).\n· few analysts anticipated ~: few는 '거의 없는'이라는 부정의 의미(a few '몇몇'과 구별).\n· would one day: 과거 시점에서 바라본 미래(시제 일치의 would).",
+      "vocab_notes": [
+        { "word": "a class of", "ko": "한 계열의, 한 부류의" },
+        { "word": "diabetes", "ko": "당뇨병" },
+        { "word": "mimic", "ko": "흉내 내다, 모방하다" },
+        { "word": "gut", "ko": "장(腸), 소화관" },
+        { "word": "hormone", "ko": "호르몬" },
+        { "word": "be found to", "ko": "~하는 것으로 밝혀지다" },
+        { "word": "curb", "ko": "억제하다" },
+        { "word": "appetite", "ko": "식욕" },
+        { "word": "analyst", "ko": "분석가, 애널리스트" },
+        { "word": "anticipate", "ko": "예상하다, 내다보다" },
+        { "word": "injection", "ko": "주사, 주사제" },
+        { "word": "one day", "ko": "(미래의) 언젠가" },
+        { "word": "rattle", "ko": "뒤흔들다, 동요시키다" },
+        { "word": "snack-food aisle", "ko": "(마트의) 과자 진열 통로, 과자 코너" }
+      ]
+    },
+    {
+      "en": "Yet surveys now suggest that households in which someone takes the medication trim their grocery bills noticeably, with sugary snacks, baked goods and alcohol bearing the steepest cuts.",
+      "ko": "그런데 이제 여러 조사에 따르면, 가족 중 누군가가 이 약을 쓰는 가구는 식료품비를 눈에 띄게 줄이며, 그중에서도 단 과자, 제과·제빵류, 술이 가장 큰 폭의 감소를 떠안는다.",
+      "structure": "· in which someone takes the medication: '전치사 + 관계대명사'절이 households를 수식(= households where ~).\n· with + 명사 + -ing: 부대상황의 with 구문 — sugary snacks, baked goods and alcohol bearing ~ = '단 과자·빵·술이 ~을 떠안은 채로'.\n· suggest that ~: 여기서 suggest는 '제안하다'가 아니라 '시사하다'라서 that절에 (should) 동사원형을 쓰지 않는다 → trim은 현재형.",
+      "vocab_notes": [
+        { "word": "yet", "ko": "그런데, 그러나" },
+        { "word": "survey", "ko": "(설문) 조사" },
+        { "word": "suggest", "ko": "시사하다, 보여 주다" },
+        { "word": "household", "ko": "가구, 세대" },
+        { "word": "medication", "ko": "약, 약물(치료)" },
+        { "word": "trim", "ko": "(비용 등을) 줄이다, 다듬다" },
+        { "word": "grocery bill", "ko": "식료품비" },
+        { "word": "noticeably", "ko": "눈에 띄게, 현저히" },
+        { "word": "sugary", "ko": "설탕이 든, 단" },
+        { "word": "baked goods", "ko": "제과·제빵류(빵·과자·케이크)" },
+        { "word": "bear", "ko": "(부담·타격을) 떠안다, 감당하다" },
+        { "word": "steep", "ko": "가파른, (감소 폭이) 큰" },
+        { "word": "cut", "ko": "삭감, 감소" }
+      ]
+    },
+    {
+      "en": "Food giants, sensing a structural shift rather than a passing fad, have begun shrinking portion sizes and touting protein-rich products marketed as \"companions\" to the drugs.",
+      "ko": "거대 식품 기업들은 이것이 일시적인 반짝 유행이 아니라 구조적인 변화라고 감지하고, 1회 제공량을 줄이는 한편 이 약의 '짝꿍'으로 홍보하는 고단백 제품을 내세우기 시작했다.",
+      "structure": "· sensing ~ fad: 주어(Food giants)와 동사(have begun) 사이에 삽입된 분사구문 — 이유·상황 '~을 감지하고'.\n· A rather than B: 'B가 아니라 A'.\n· have begun shrinking ... and touting ...: begin + 동명사 두 개가 and로 병렬.\n· products marketed as ~: 과거분사구가 products를 뒤에서 수식(= products which are marketed as ~).",
+      "vocab_notes": [
+        { "word": "food giant", "ko": "거대 식품 기업" },
+        { "word": "sense", "ko": "감지하다, 눈치채다" },
+        { "word": "structural", "ko": "구조적인" },
+        { "word": "shift", "ko": "변화, 전환" },
+        { "word": "rather than", "ko": "~이 아니라, ~보다는" },
+        { "word": "passing", "ko": "일시적인, 지나가는" },
+        { "word": "fad", "ko": "(반짝) 유행" },
+        { "word": "shrink", "ko": "줄이다, 축소하다" },
+        { "word": "portion size", "ko": "1회 제공량" },
+        { "word": "tout", "ko": "(장점을) 내세우다, 선전하다" },
+        { "word": "protein-rich", "ko": "단백질이 풍부한" },
+        { "word": "market as", "ko": "~로 홍보·판매하다" },
+        { "word": "companion", "ko": "동반자, 짝" }
+      ]
+    },
+    {
+      "en": "Skeptics caution, however, that the trend may prove less durable than investors fear: the injections remain expensive, insurers are reluctant to cover them for weight loss alone, and many patients regain much of the lost weight once they stop.",
+      "ko": "그러나 회의론자들은 이 흐름이 투자자들이 우려하는 것만큼 오래가지 않을 수도 있다고 경고한다. 주사제는 여전히 비싸고, 보험사들은 체중 감량만을 위한 처방은 보장해 주기를 꺼리며, 많은 환자가 투약을 멈추면 뺐던 살의 상당 부분이 다시 찐다는 것이다.",
+      "structure": "· Skeptics caution, however, that ~: however가 동사와 목적어(that절) 사이에 삽입.\n· prove + 형용사(less durable) = '~로 판명되다'(2형식 동사로 쓰인 prove).\n· less durable than investors fear: 열등비교 'less + 형용사 + than' = '~만큼 ~하지 않은'.\n· 콜론(:) 뒤에 A, B, and C 세 절이 병렬 — 앞 주장(오래가지 않을 수 있다)의 근거를 나열.\n· once they stop: 접속사 once = '일단 ~하면'.",
+      "vocab_notes": [
+        { "word": "skeptic", "ko": "회의론자" },
+        { "word": "caution", "ko": "경고하다, 주의를 주다" },
+        { "word": "trend", "ko": "흐름, 추세" },
+        { "word": "prove", "ko": "~로 드러나다, 판명되다" },
+        { "word": "durable", "ko": "오래가는, 내구성 있는" },
+        { "word": "investor", "ko": "투자자" },
+        { "word": "fear", "ko": "우려하다, 두려워하다" },
+        { "word": "remain", "ko": "여전히 ~이다" },
+        { "word": "insurer", "ko": "보험사" },
+        { "word": "reluctant", "ko": "꺼리는, 마지못해 하는" },
+        { "word": "cover", "ko": "(보험으로) 보장하다" },
+        { "word": "weight loss", "ko": "체중 감량" },
+        { "word": "alone", "ko": "~만으로, ~ 하나만" },
+        { "word": "regain", "ko": "되찾다, (살이) 다시 찌다" },
+        { "word": "once", "ko": "일단 ~하면" }
+      ]
+    },
+    {
+      "en": "Whether the medicines reshape the way an entire society eats or remain a costly treatment for the affluent few will depend less on pharmacology than on price.",
+      "ko": "이 약들이 한 사회 전체의 식습관을 바꿔 놓을지, 아니면 부유한 소수를 위한 값비싼 치료제로 남을지는 약리학보다는 가격에 달려 있을 것이다.",
+      "structure": "· Whether A or B: 명사절이 문장 전체의 주어 — 명사절 주어는 단수 취급(will depend).\n· the way + S + V: '~하는 방식'(the way how는 쓰지 않는다).\n· depend less on A than on B: 'A보다는 B에 달려 있다'(전치사 on을 양쪽에 반복해 병렬).\n· the affluent few: the + 형용사 + few = '~한 소수의 사람들'.",
+      "vocab_notes": [
+        { "word": "whether A or B", "ko": "A인지 B인지" },
+        { "word": "medicine", "ko": "약" },
+        { "word": "reshape", "ko": "재편하다, 모양을 바꾸다" },
+        { "word": "the way", "ko": "~하는 방식" },
+        { "word": "entire", "ko": "전체의" },
+        { "word": "costly", "ko": "값비싼, 대가가 큰" },
+        { "word": "treatment", "ko": "치료(법)" },
+        { "word": "the affluent few", "ko": "부유한 소수" },
+        { "word": "depend on", "ko": "~에 달려 있다" },
+        { "word": "pharmacology", "ko": "약리학" },
+        { "word": "price", "ko": "가격" }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "headword": "appetite",
+      "pos": "n.",
+      "ko": "식욕; (~에 대한) 욕구",
+      "example_en": "Investors have shown little appetite for risky assets since the rate hike.",
+      "example_ko": "금리 인상 이후 투자자들은 위험 자산에 대한 욕구를 거의 보이지 않았다.",
+      "collocations": ["suppress appetite", "appetite for risk", "lose one's appetite"],
+      "note": "어원: ap-(~을 향해) + pet(추구하다) — '무언가를 향해 쫓아가는 마음'. compete(함께 쫓다=경쟁)·petition(구하다=청원)과 같은 뿌리라 시사 영어에선 '식욕'보다 '(투자·위험) 욕구'로 더 자주 나온다.",
+      "family": [
+        { "word": "appetizer", "pos": "n.", "ko": "애피타이저, 전채 요리" },
+        { "word": "appetizing", "pos": "a.", "ko": "식욕을 돋우는, 먹음직스러운" }
+      ]
+    },
+    {
+      "headword": "satiety",
+      "pos": "n.",
+      "ko": "포만감",
+      "example_en": "Foods high in fiber and protein tend to produce a stronger sense of satiety.",
+      "example_ko": "섬유질과 단백질이 많은 음식은 더 강한 포만감을 주는 경향이 있다.",
+      "collocations": ["a sense of satiety", "promote satiety"],
+      "note": "어원: sat-(충분한) — satisfy(충분히 해 주다=만족시키다)·saturate(가득 채우다=포화시키다)와 같은 뿌리. 발음은 [서타이어티].",
+      "family": [
+        { "word": "satiate", "pos": "v.", "ko": "실컷 만족시키다" },
+        { "word": "satiated", "pos": "a.", "ko": "배부른, 물린" },
+        { "word": "insatiable", "pos": "a.", "ko": "만족할 줄 모르는, 끝없는 — in(부정)이 붙은 형태" }
+      ]
+    },
+    {
+      "headword": "craving",
+      "pos": "n.",
+      "ko": "갈망, (특정 음식이) 몹시 당김",
+      "example_en": "Many patients report that their cravings for sweets disappear within weeks.",
+      "example_ko": "많은 환자가 몇 주 안에 단것이 당기는 증상이 사라진다고 말한다.",
+      "collocations": ["a craving for sugar", "satisfy a craving"],
+      "note": "동사 crave(갈망하다)는 '머리로 원함'(want)보다 훨씬 강하게 '몸이 당기는' 느낌 — 음식·니코틴·관심처럼 끊기 어려운 대상에 붙는다.",
+      "family": [
+        { "word": "crave", "pos": "v.", "ko": "갈망하다, 몹시 원하다" }
+      ],
+      "related": [
+        { "word": "yearn", "ko": "동경하다", "note": "yearn은 그리움·동경(정서적), crave는 몸의 강한 욕구(생리적)에 가깝다" }
+      ]
+    },
+    {
+      "headword": "obesity",
+      "pos": "n.",
+      "ko": "비만",
+      "example_en": "Rising obesity rates are putting enormous pressure on public health budgets.",
+      "example_ko": "높아지는 비만율이 공공 의료 예산에 막대한 압박을 주고 있다.",
+      "collocations": ["obesity rate", "childhood obesity", "obesity epidemic"],
+      "note": "overweight(과체중)보다 한 단계 위의 의학 용어(BMI 30 이상). 형용사 obese는 직설적이라 일상 대화에선 실례가 될 수 있어 기사·의학 문맥에서 주로 쓴다.",
+      "family": [
+        { "word": "obese", "pos": "a.", "ko": "비만인" }
+      ],
+      "related": [
+        { "word": "overweight", "ko": "과체중의", "note": "obese보다 정도가 약하고 표현도 덜 직설적" }
+      ]
+    },
+    {
+      "headword": "hormone",
+      "pos": "n.",
+      "ko": "호르몬",
+      "example_en": "The drug mimics a hormone that signals fullness to the brain.",
+      "example_ko": "그 약은 뇌에 배부름을 알리는 호르몬을 모방한다.",
+      "collocations": ["hormone levels", "stress hormone", "hormone therapy"],
+      "note": "어원: 그리스어 hormaein(자극하다, 움직이게 하다) — 몸의 다른 기관을 '움직이게 하는' 전령 물질. 발음은 [호어몬]으로 '호르몬'처럼 r을 굴려 읽지 않는다.",
+      "family": [
+        { "word": "hormonal", "pos": "a.", "ko": "호르몬의" }
+      ]
+    },
+    {
+      "headword": "injection",
+      "pos": "n.",
+      "ko": "주사; (자금 등의) 투입",
+      "example_en": "The struggling airline received a cash injection from its largest shareholder.",
+      "example_ko": "어려움을 겪던 그 항공사는 최대 주주로부터 현금을 투입받았다.",
+      "collocations": ["weekly injection", "cash injection", "capital injection"],
+      "note": "어원: in(안으로) + ject(던지다) — '안으로 던져 넣기'. reject(되던지다=거절), eject(밖으로 던지다=튀어나오게 하다), project(앞으로 던지다=계획·투사)가 같은 뿌리. 경제 기사에선 '자금 투입' 뜻이 자주 나온다.",
+      "family": [
+        { "word": "inject", "pos": "v.", "ko": "주사하다; (자금·활기를) 불어넣다" },
+        { "word": "injectable", "pos": "a./n.", "ko": "주사 가능한; 주사제" }
+      ]
+    },
+    {
+      "headword": "nausea",
+      "pos": "n.",
+      "ko": "메스꺼움, 구역질",
+      "example_en": "Nausea is the most common side effect reported in the first month of treatment.",
+      "example_ko": "메스꺼움은 치료 첫 달에 가장 흔히 보고되는 부작용이다.",
+      "collocations": ["feel nausea", "a wave of nausea"],
+      "note": "어원: 그리스어 naus(배) — 원래 '뱃멀미'. navy(해군)·nautical(항해의)과 같은 뿌리.",
+      "family": [
+        { "word": "nauseous", "pos": "a.", "ko": "메스꺼운(I feel nauseous)" },
+        { "word": "nauseating", "pos": "a.", "ko": "구역질 나게 하는(대상이 원인)" }
+      ],
+      "related": [
+        { "word": "nauseous vs nauseating", "note": "-ous는 내가 메스꺼운 상태, -ating은 그 대상이 메스꺼움을 일으킴 — bored/boring의 차이와 같은 구도" }
+      ]
+    },
+    {
+      "headword": "regain",
+      "pos": "v.",
+      "ko": "되찾다, 회복하다",
+      "example_en": "The brand is struggling to regain the trust of consumers after the recall.",
+      "example_ko": "그 브랜드는 리콜 이후 소비자의 신뢰를 되찾으려 애쓰고 있다.",
+      "collocations": ["regain weight", "regain control", "regain confidence"],
+      "note": "re-(다시) + gain(얻다) — '잃었던 것을 다시 얻다'. 체중에 쓰면 '요요로 다시 찌다', 시장에 쓰면 '점유율을 탈환하다'로, 문맥에 따라 좋은 일도 나쁜 일도 된다.",
+      "related": [
+        { "word": "recover", "ko": "회복하다", "note": "recover는 건강·경기 등 '원래 상태로 돌아옴', regain은 '잃은 특정한 것을 다시 손에 넣음'에 초점" }
+      ]
+    },
+    {
+      "headword": "fad",
+      "pos": "n.",
+      "ko": "(반짝) 유행",
+      "example_en": "Analysts dismissed the diet as a fad that would fade within a year.",
+      "example_ko": "분석가들은 그 다이어트를 1년 안에 시들 반짝 유행으로 치부했다.",
+      "collocations": ["passing fad", "fad diet", "the latest fad"],
+      "note": "trend가 중립적인 '추세'라면 fad는 '금방 꺼질 유행'이라는 깎아내리는 뉘앙스가 붙는다 — passing fad처럼 '일시적'을 강조하는 말과 짝을 이룬다.",
+      "related": [
+        { "word": "trend", "ko": "추세, 경향", "note": "중립적이고 장기적일 수 있음 — fad는 짧고 가벼운 유행" }
+      ]
+    },
+    {
+      "headword": "portion",
+      "pos": "n.",
+      "ko": "(음식의) 1인분; 부분, 몫",
+      "example_en": "Restaurants have been urged to offer smaller portions at lower prices.",
+      "example_ko": "식당들은 더 적은 양을 더 싼 값에 내놓으라는 요구를 받아 왔다.",
+      "collocations": ["portion size", "portion control", "a large portion of"],
+      "note": "proportion(비율)은 pro(~에 따라) + portion(몫) — '각자의 몫에 따른' 비율. portion은 '나눠진 한 덩어리', proportion은 '전체에 대한 비율'이라는 차이로 기억하면 헷갈리지 않는다.",
+      "related": [
+        { "word": "proportion", "ko": "비율, 균형", "note": "portion은 나눠진 '양', proportion은 전체 대비 '비율'" }
+      ]
+    },
+    {
+      "headword": "blockbuster",
+      "pos": "n./a.",
+      "ko": "대히트작; 블록버스터 신약(대형 매출 의약품)",
+      "example_en": "The weight-loss drug has become a blockbuster, earning billions in its first year.",
+      "example_ko": "그 체중 감량 약은 첫해에 수십억 달러를 벌어들이며 블록버스터 신약이 되었다.",
+      "collocations": ["blockbuster drug", "blockbuster deal"],
+      "note": "원래 2차대전 때 '한 블록(구역)을 통째로 날려 버리는(bust) 대형 폭탄'. 제약업계에선 연 매출 10억 달러 이상의 약을 가리키는 업계 용어로 쓰인다."
+    },
+    {
+      "headword": "anticipate",
+      "pos": "v.",
+      "ko": "예상하다; 미리 대비하다",
+      "example_en": "The company failed to anticipate how quickly demand would collapse.",
+      "example_ko": "그 회사는 수요가 얼마나 빨리 무너질지 예상하지 못했다.",
+      "collocations": ["anticipate demand", "widely anticipated", "than anticipated"],
+      "note": "어원: anti(=ante, 앞서) + cip(잡다) — '미리 붙잡다'. 단순히 예측(expect)하는 데 그치지 않고 '예상해서 미리 대비한다'는 뉘앙스까지 담는다. 뒤에 to부정사가 아니라 동명사·that절이 온다.",
+      "family": [
+        { "word": "anticipation", "pos": "n.", "ko": "예상, 기대" },
+        { "word": "unanticipated", "pos": "a.", "ko": "예상치 못한" }
+      ],
+      "related": [
+        { "word": "expect", "ko": "기대하다, 예상하다", "note": "expect는 to부정사 가능(expect to win), anticipate는 동명사(anticipate winning)" }
+      ]
+    },
+    {
+      "headword": "rattle",
+      "pos": "v.",
+      "ko": "뒤흔들다, 동요시키다; 덜거덕거리다",
+      "example_en": "The unexpected job figures rattled financial markets.",
+      "example_ko": "예상 밖의 고용 지표가 금융 시장을 뒤흔들었다.",
+      "collocations": ["rattle markets", "rattle investors", "visibly rattled"],
+      "note": "원래 '덜거덕거리는 소리'(아기 딸랑이도 rattle)를 흉내 낸 의성어 — 소리가 나도록 흔드는 데서 '(사람·시장을) 불안하게 흔들다'로 넓어졌다. 수동형 rattled는 '당황한, 흔들린'.",
+      "related": [
+        { "word": "unsettle", "ko": "불안하게 하다", "note": "비슷한 뜻이지만 rattle이 더 갑작스럽고 요란한 충격의 느낌" }
+      ]
+    },
+    {
+      "headword": "aisle",
+      "pos": "n.",
+      "ko": "(마트·비행기·극장의) 통로",
+      "example_en": "Would you prefer a window seat or an aisle seat?",
+      "example_ko": "창가 좌석을 원하세요, 아니면 통로 쪽 좌석을 원하세요?",
+      "collocations": ["aisle seat", "the snack aisle", "across the aisle"],
+      "note": "s가 묵음이라 [아일] — isle(섬), I'll과 발음이 같다. 정치 기사의 across the aisle은 의회 통로 건너편, 즉 '상대 정당과 초당적으로'라는 뜻.",
+      "related": [
+        { "word": "isle", "ko": "(작은) 섬", "note": "발음 동일 [아일], 철자·뜻 전혀 다름" }
+      ]
+    },
+    {
+      "headword": "structural",
+      "pos": "a.",
+      "ko": "구조적인",
+      "example_en": "Economists argue that the labor shortage is structural, not temporary.",
+      "example_ko": "경제학자들은 인력 부족이 일시적인 것이 아니라 구조적인 것이라고 주장한다.",
+      "collocations": ["structural change", "structural reform", "structural damage"],
+      "note": "경제 기사의 단골 대비: structural(구조적 — 근본이 바뀌어 저절로 돌아오지 않음) vs cyclical(경기순환적 — 경기가 풀리면 회복됨). structural unemployment·cyclical unemployment처럼 짝으로 외우자.",
+      "family": [
+        { "word": "structure", "pos": "n./v.", "ko": "구조; 구조화하다" },
+        { "word": "structurally", "pos": "ad.", "ko": "구조적으로" }
+      ],
+      "related": [
+        { "word": "cyclical", "ko": "경기순환적인, 주기적인", "note": "structural의 반대 개념 — 일시적·순환적 변동" }
+      ]
+    },
+    {
+      "headword": "insurer",
+      "pos": "n.",
+      "ko": "보험사",
+      "example_en": "Some insurers refuse to cover the drug unless the patient also has diabetes.",
+      "example_ko": "일부 보험사는 환자가 당뇨병도 함께 앓지 않는 한 그 약을 보장하지 않는다.",
+      "collocations": ["health insurer", "private insurer"],
+      "note": "insure(보험에 들다/보장하다) vs ensure(확실하게 하다) — 발음이 거의 같아 혼동하기 쉽다. 돈·보험이 오가면 insure, '반드시 ~되도록 하다'면 ensure.",
+      "family": [
+        { "word": "insure", "pos": "v.", "ko": "보험에 들다, 보험으로 보장하다" },
+        { "word": "insurance", "pos": "n.", "ko": "보험" },
+        { "word": "the insured", "pos": "n.", "ko": "피보험자" }
+      ],
+      "related": [
+        { "word": "ensure", "ko": "보장하다, 확실히 하다", "note": "보험과 무관한 '확실히 하다' — insure와 철자 하나 차이" }
+      ]
+    },
+    {
+      "headword": "pharmacology",
+      "pos": "n.",
+      "ko": "약리학",
+      "example_en": "Advances in pharmacology have made once-fatal diseases manageable.",
+      "example_ko": "약리학의 발전으로 한때 치명적이던 질병들이 관리 가능해졌다.",
+      "collocations": ["clinical pharmacology"],
+      "note": "그리스어 pharmakon(약) + -logy(학문). pharmacy(약국)·pharmacist(약사)가 같은 뿌리이고, '-logy=학문'은 biology·psychology처럼 그대로 적용된다.",
+      "family": [
+        { "word": "pharmacy", "pos": "n.", "ko": "약국" },
+        { "word": "pharmacist", "pos": "n.", "ko": "약사" },
+        { "word": "pharmacological", "pos": "a.", "ko": "약리학의, 약물의" }
+      ]
+    },
+    {
+      "headword": "noticeably",
+      "pos": "ad.",
+      "ko": "눈에 띄게, 현저히",
+      "example_en": "Foot traffic in the mall has dropped noticeably since the new outlet opened.",
+      "example_ko": "새 아울렛이 문을 연 뒤로 그 쇼핑몰의 유동 인구가 눈에 띄게 줄었다.",
+      "collocations": ["noticeably different", "noticeably absent"],
+      "note": "noticeable(눈에 띄는 — 변화가 '보이는')과 notable(주목할 만한 — '중요한')은 다르다. a noticeable change는 '알아챌 수 있는 변화', a notable change는 '의미 있는 변화'.",
+      "family": [
+        { "word": "notice", "pos": "v./n.", "ko": "알아차리다; 통지" },
+        { "word": "noticeable", "pos": "a.", "ko": "눈에 띄는" }
+      ],
+      "related": [
+        { "word": "notably", "ko": "특히, 두드러지게", "note": "notably는 '특히(especially)'의 뜻으로도 쓰여 noticeably와 쓰임이 다르다" }
+      ]
+    }
+  ]
+}
