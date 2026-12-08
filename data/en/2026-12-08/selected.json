@@ -1,0 +1,382 @@
+{
+  "date": "2026-12-08",
+  "words": [
+    {
+      "headword": "dearth",
+      "pos": "n.",
+      "ko": "결핍, 부족",
+      "example_en": "The region suffers from a dearth of qualified nurses.",
+      "example_ko": "그 지역은 자격을 갖춘 간호사가 부족해 고통받고 있다.",
+      "collocations": [
+        "a dearth of",
+        "a dearth of evidence"
+      ],
+      "note": "dear(귀한)+-th(명사형) — 귀해졌다는 건 곧 '없다'는 뜻. 거의 항상 'a dearth of + 명사' 형태로 쓰이며, shortage보다 격식 있고 '있어야 할 것이 거의 없다'는 뉘앙스가 강하다.",
+      "related": [
+        {
+          "word": "shortage",
+          "ko": "부족",
+          "note": "일상·토익에서 더 흔함 — 물자·인력 공급 부족(labor shortage)에 주로 쓴다"
+        },
+        {
+          "word": "scarcity",
+          "ko": "희소성",
+          "note": "경제학 용어로 '자원이 본래 드물다'는 상태 자체를 가리킨다"
+        }
+      ]
+    },
+    {
+      "headword": "shutter",
+      "pos": "v.",
+      "ko": "(가게·회사를) 폐업하다, 문을 닫다",
+      "example_en": "The factory was shuttered after its biggest client went bankrupt.",
+      "example_ko": "그 공장은 최대 고객사가 파산한 뒤 폐쇄되었다.",
+      "collocations": [
+        "shutter a store",
+        "be shuttered"
+      ],
+      "note": "명사 shutter(덧문·셔터)가 동사로 바뀐 것 — 가게 셔터를 '내린다'는 그림 그대로 '영구 폐업'을 뜻한다. close보다 '아예 접었다'는 느낌이 강해 기사 제목에 자주 나온다.",
+      "related": [
+        {
+          "word": "shudder",
+          "ko": "몸서리치다",
+          "note": "철자·발음이 비슷한 혼동어 — t가 아니라 d, 뜻도 전혀 다르다"
+        }
+      ]
+    },
+    {
+      "headword": "civic",
+      "pos": "a.",
+      "ko": "시민의, 시의",
+      "example_en": "Volunteering is often seen as a basic civic duty.",
+      "example_ko": "자원봉사는 흔히 기본적인 시민의 의무로 여겨진다.",
+      "collocations": [
+        "civic engagement",
+        "civic duty",
+        "civic center"
+      ],
+      "note": "civic은 '시민으로서의 참여·의무', civil은 '군·종교가 아닌 민간의(civil war 내전, civil servant 공무원)', civilian은 '군인이 아닌 민간인' — 셋 다 라틴어 civis(시민)에서 왔지만 쓰임이 갈라진다.",
+      "family": [
+        {
+          "word": "citizen",
+          "pos": "n.",
+          "ko": "시민"
+        },
+        {
+          "word": "civil",
+          "pos": "a.",
+          "ko": "민간의; 정중한"
+        },
+        {
+          "word": "civilian",
+          "pos": "n.",
+          "ko": "민간인 — 군인과 대비"
+        },
+        {
+          "word": "civilization",
+          "pos": "n.",
+          "ko": "문명"
+        }
+      ]
+    },
+    {
+      "headword": "polarization",
+      "pos": "n.",
+      "ko": "양극화",
+      "example_en": "Political polarization has made it harder for lawmakers to reach a compromise.",
+      "example_ko": "정치적 양극화로 의원들이 타협에 이르기가 더 어려워졌다.",
+      "collocations": [
+        "political polarization",
+        "income polarization"
+      ],
+      "note": "pole(극, 막대 끝)+-ar+-ize+-ation — 자석의 N극·S극처럼 '양 끝으로 갈라진다'. polar bear(북극곰)의 polar와 같은 뿌리라는 걸 떠올리면 잊지 않는다.",
+      "family": [
+        {
+          "word": "pole",
+          "pos": "n.",
+          "ko": "극; 막대"
+        },
+        {
+          "word": "polar",
+          "pos": "a.",
+          "ko": "극지의; 정반대의"
+        },
+        {
+          "word": "polarize",
+          "pos": "v.",
+          "ko": "양극화시키다"
+        },
+        {
+          "word": "polarizing",
+          "pos": "a.",
+          "ko": "의견을 극단으로 갈라놓는(a polarizing figure)"
+        }
+      ]
+    },
+    {
+      "headword": "disinformation",
+      "pos": "n.",
+      "ko": "(의도적인) 허위 정보",
+      "example_en": "The agency launched a campaign to counter online disinformation ahead of the election.",
+      "example_ko": "그 기관은 선거를 앞두고 온라인 허위 정보에 대응하는 캠페인을 시작했다.",
+      "collocations": [
+        "spread disinformation",
+        "a disinformation campaign"
+      ],
+      "note": "dis-(반대·제거)는 '일부러 뒤집은' 정보, mis-(잘못)는 '실수로 틀린' 정보 — 핵심 차이는 '의도'의 유무다.",
+      "related": [
+        {
+          "word": "misinformation",
+          "ko": "잘못된 정보",
+          "note": "고의 없이 퍼진 오정보 — 모르고 공유한 가짜 뉴스는 misinformation"
+        },
+        {
+          "word": "propaganda",
+          "ko": "선전",
+          "note": "특정 정치적 목적을 위한 조직적 정보 유포 — 꼭 거짓일 필요는 없다"
+        }
+      ]
+    },
+    {
+      "headword": "readership",
+      "pos": "n.",
+      "ko": "독자층, 독자 수",
+      "example_en": "The magazine's readership has doubled since it launched a mobile app.",
+      "example_ko": "그 잡지는 모바일 앱을 출시한 뒤 독자 수가 두 배로 늘었다.",
+      "collocations": [
+        "a loyal readership",
+        "readership figures"
+      ],
+      "note": "-ship은 '집단·상태'를 만드는 접미사 — reader+ship=독자 집단. viewership(시청자층)·membership(회원)·ridership(승객 수)과 같은 공식으로 묶어 외운다.",
+      "family": [
+        {
+          "word": "viewership",
+          "pos": "n.",
+          "ko": "시청자층"
+        },
+        {
+          "word": "listenership",
+          "pos": "n.",
+          "ko": "청취자층"
+        },
+        {
+          "word": "membership",
+          "pos": "n.",
+          "ko": "회원(자격); 회원 수"
+        }
+      ]
+    },
+    {
+      "headword": "vacuum",
+      "pos": "n.",
+      "ko": "공백; 진공",
+      "example_en": "The CEO's sudden resignation left a leadership vacuum at the company.",
+      "example_ko": "CEO의 갑작스러운 사임으로 회사에 리더십 공백이 생겼다.",
+      "collocations": [
+        "power vacuum",
+        "leadership vacuum",
+        "in a vacuum"
+      ],
+      "note": "vac-(비다) 계열 — vacant(빈)·vacation(일에서 비운 시간)·evacuate(밖으로 비우다=대피시키다)와 한 뿌리. 'in a vacuum'은 '외부와 단절된 채로(맥락 없이)'라는 관용 표현이다.",
+      "family": [
+        {
+          "word": "vacant",
+          "pos": "a.",
+          "ko": "비어 있는"
+        },
+        {
+          "word": "vacancy",
+          "pos": "n.",
+          "ko": "빈자리, 공석"
+        },
+        {
+          "word": "evacuate",
+          "pos": "v.",
+          "ko": "대피시키다"
+        }
+      ]
+    },
+    {
+      "headword": "cronyism",
+      "pos": "n.",
+      "ko": "정실주의, 측근 챙기기",
+      "example_en": "The mayor was accused of cronyism after awarding contracts to his former business partners.",
+      "example_ko": "시장은 옛 사업 파트너들에게 계약을 몰아준 뒤 정실주의라는 비난을 받았다.",
+      "collocations": [
+        "accusations of cronyism",
+        "crony capitalism"
+      ],
+      "note": "crony(오랜 친구, 패거리 — 그리스어 chronos '오래된 시간'에서)+-ism. 친구에게 자리·계약을 주는 것은 cronyism, 가족·친척에게 주는 것은 nepotism으로 구분한다.",
+      "related": [
+        {
+          "word": "nepotism",
+          "ko": "족벌주의",
+          "note": "대상이 친척일 때 — nephew(조카)와 같은 뿌리"
+        },
+        {
+          "word": "favoritism",
+          "ko": "편애, 정실",
+          "note": "특정인을 편드는 일반적 표현 — 관계의 종류를 따지지 않는다"
+        }
+      ]
+    },
+    {
+      "headword": "underreport",
+      "pos": "v.",
+      "ko": "축소 보고하다, 실제보다 적게 보고하다",
+      "example_en": "Workplace injuries are often underreported because employees fear losing their jobs.",
+      "example_ko": "직원들이 일자리를 잃을까 두려워해 산업재해는 흔히 축소 보고된다.",
+      "collocations": [
+        "be widely underreported",
+        "underreport income"
+      ],
+      "note": "under-(기준보다 덜)+report. 같은 공식으로 underestimate(과소평가하다)·underpay(덜 지급하다)·underfund(예산을 덜 주다)가 줄줄이 나온다. 반대는 over-(overreport, overestimate).",
+      "family": [
+        {
+          "word": "underreporting",
+          "pos": "n.",
+          "ko": "축소 보고"
+        },
+        {
+          "word": "overreport",
+          "pos": "v.",
+          "ko": "과다 보고하다"
+        }
+      ]
+    },
+    {
+      "headword": "hyperlocal",
+      "pos": "a.",
+      "ko": "초지역적인(동네 단위의)",
+      "example_en": "The app delivers hyperlocal weather forecasts down to a single neighborhood.",
+      "example_ko": "그 앱은 동네 단위까지 세분화한 초지역 날씨 예보를 제공한다.",
+      "collocations": [
+        "hyperlocal news",
+        "hyperlocal marketing"
+      ],
+      "note": "hyper-(초과, 지나치게)+local. hyper-는 '정상보다 넘치는', hypo-는 '정상보다 모자라는' — hypertension(고혈압) vs hypotension(저혈압)처럼 한 글자 차이로 뜻이 정반대다.",
+      "related": [
+        {
+          "word": "hypo-",
+          "ko": "~ 아래의, 부족한",
+          "note": "hyper-의 반대 접두사 — hypothermia(저체온증) vs hyperthermia(고체온증)"
+        }
+      ]
+    },
+    {
+      "headword": "decry",
+      "pos": "v.",
+      "ko": "(공개적으로) 강하게 비난하다",
+      "example_en": "Environmental groups decried the decision to reopen the coal mine.",
+      "example_ko": "환경 단체들은 탄광을 재개하기로 한 결정을 강하게 비난했다.",
+      "collocations": [
+        "decry the decision",
+        "widely decried"
+      ],
+      "note": "de-(아래로)+cry(외치다) — 소리 높여 '깎아내린다'. 철자가 비슷한 descry(멀리서 발견하다)와 혼동하기 쉽다.",
+      "related": [
+        {
+          "word": "condemn",
+          "ko": "규탄하다",
+          "note": "도덕적 비난의 무게가 가장 무겁다"
+        },
+        {
+          "word": "descry",
+          "ko": "멀리서 알아보다",
+          "note": "s 하나 차이의 혼동어 — 비난과 무관하다"
+        }
+      ]
+    },
+    {
+      "headword": "echo chamber",
+      "pos": "n.",
+      "ko": "반향실, 끼리끼리 같은 의견만 메아리치는 환경",
+      "example_en": "Social media algorithms can trap users in an echo chamber of like-minded opinions.",
+      "example_ko": "소셜 미디어 알고리즘은 사용자를 생각이 비슷한 의견만 울리는 반향실에 가둘 수 있다.",
+      "collocations": [
+        "live in an echo chamber",
+        "online echo chamber"
+      ],
+      "note": "원래는 소리를 울려 메아리를 만드는 방(녹음실 설비). 내 목소리가 되돌아오기만 하는 방처럼 '같은 의견만 강화되는 공간'을 비유한다. 알고리즘이 걸러 주는 filter bubble과 짝으로 쓰인다.",
+      "related": [
+        {
+          "word": "filter bubble",
+          "ko": "필터 버블",
+          "note": "알고리즘이 정보를 걸러 생기는 고립 — echo chamber는 사용자 스스로 만든 무리에도 쓴다"
+        }
+      ]
+    },
+    {
+      "headword": "shoestring",
+      "pos": "n.",
+      "ko": "아주 적은 돈, 쥐꼬리만 한 예산",
+      "example_en": "They started the business on a shoestring, working out of a garage.",
+      "example_ko": "그들은 차고에서 일하며 아주 적은 돈으로 사업을 시작했다.",
+      "collocations": [
+        "on a shoestring",
+        "a shoestring budget"
+      ],
+      "note": "원뜻은 '구두끈' — 구두끈만큼 가늘고 값싼 것. 'on a shoestring(최소 자본으로)'과 'shoestring budget'이 거의 전부이니 덩어리째 외운다.",
+      "related": [
+        {
+          "word": "bootstrap",
+          "ko": "자력으로 해내다",
+          "note": "같은 신발 비유 — 외부 투자 없이 스스로 창업할 때(bootstrapped startup)"
+        }
+      ]
+    },
+    {
+      "headword": "ascribe",
+      "pos": "v.",
+      "ko": "(원인·특성을) ~의 탓으로 돌리다, ~에 있다고 보다",
+      "example_en": "Analysts ascribe the drop in sales to weak consumer confidence.",
+      "example_ko": "분석가들은 매출 감소를 소비자 심리 위축 탓으로 본다.",
+      "collocations": [
+        "ascribe A to B",
+        "be ascribed to"
+      ],
+      "note": "a(d)-(~에)+scribe(쓰다) — 원인을 B에게 '적어 넣다'. describe(묘사하다)·prescribe(처방하다)·subscribe(구독하다)와 같은 scribe 가족이다. 'ascribe A to B' 구조는 attribute A to B와 같다.",
+      "related": [
+        {
+          "word": "attribute",
+          "ko": "~의 탓으로 돌리다",
+          "note": "거의 동의어 — attribute가 훨씬 흔하고, ascribe는 다소 문어적"
+        },
+        {
+          "word": "subscribe",
+          "ko": "구독하다; 동의하다",
+          "note": "같은 scribe 계열이지만 'subscribe to a view(견해에 동의하다)'와 헷갈리지 말 것"
+        }
+      ]
+    },
+    {
+      "headword": "verbose",
+      "pos": "a.",
+      "ko": "장황한, 말이 많은",
+      "example_en": "The manager asked him to cut his verbose report down to a single page.",
+      "example_ko": "관리자는 그에게 장황한 보고서를 한 페이지로 줄이라고 했다.",
+      "collocations": [
+        "verbose explanation",
+        "overly verbose"
+      ],
+      "note": "verb(말, 단어)+-ose(가득한) — '말이 가득한'. 반대말은 concise·succinct(간결한). -ose는 '~이 많은'(grandiose 거창한, bellicose 호전적인)이라는 접미사다.",
+      "family": [
+        {
+          "word": "verbal",
+          "pos": "a.",
+          "ko": "말의, 구두의"
+        },
+        {
+          "word": "verbatim",
+          "pos": "ad.",
+          "ko": "한 마디도 다르지 않게"
+        },
+        {
+          "word": "verbosity",
+          "pos": "n.",
+          "ko": "장황함"
+        }
+      ]
+    }
+  ]
+}
