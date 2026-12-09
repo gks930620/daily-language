@@ -1,0 +1,365 @@
+{
+  "date": "2026-12-09",
+  "words": [
+    {
+      "headword": "nodule",
+      "pos": "n.",
+      "ko": "단괴, 작은 혹(덩어리)",
+      "example_en": "Doctors found a small nodule on her thyroid but said it was almost certainly harmless.",
+      "example_ko": "의사들은 그녀의 갑상선에서 작은 결절을 발견했지만 거의 확실히 무해하다고 말했다.",
+      "collocations": [
+        "manganese nodules",
+        "a lung nodule"
+      ],
+      "note": "어원: node(마디·매듭) + -ule(작은) = '작은 매듭'. 광물에선 '단괴', 의학에선 '결절'로 번역될 뿐 같은 단어다. -ule은 capsule·molecule·granule처럼 '작은 것'을 만드는 접미사.",
+      "family": [
+        {
+          "word": "node",
+          "pos": "n.",
+          "ko": "마디, 결절; (네트워크의) 접속점"
+        },
+        {
+          "word": "nodular",
+          "pos": "a.",
+          "ko": "결절성의, 덩어리 모양의"
+        }
+      ]
+    },
+    {
+      "headword": "abyssal",
+      "pos": "a.",
+      "ko": "심해의; 끝없이 깊은",
+      "example_en": "Very few submersibles are capable of reaching the abyssal zone.",
+      "example_ko": "심해대에 도달할 수 있는 잠수정은 극소수다.",
+      "collocations": [
+        "abyssal plain",
+        "abyssal zone"
+      ],
+      "note": "abyss(심연)의 형용사. 어원: a-(없음) + byssos(바닥) = '바닥이 없는 곳'. 비유로 abysmal(형편없는, 바닥을 치는)도 같은 뿌리 — abysmal performance는 '심해'가 아니라 '최악의 성적'.",
+      "family": [
+        {
+          "word": "abyss",
+          "pos": "n.",
+          "ko": "심연, 나락"
+        },
+        {
+          "word": "abysmal",
+          "pos": "a.",
+          "ko": "최악의, 형편없는 — '깊은'이 아니라 '바닥 수준'이라는 비유"
+        }
+      ]
+    },
+    {
+      "headword": "ore",
+      "pos": "n.",
+      "ko": "광석",
+      "example_en": "Iron ore prices fell sharply as steel demand in China weakened.",
+      "example_ko": "중국의 철강 수요가 약해지면서 철광석 가격이 급락했다.",
+      "collocations": [
+        "iron ore",
+        "copper ore",
+        "ore deposit"
+      ],
+      "note": "ore는 '금속을 뽑아낼 가치가 있는 돌'. mineral(광물)은 자연에서 나는 고체 전반, ore는 그중 '캐서 돈이 되는' 것 — 그래서 시사 기사에서 iron ore는 원자재 시세 단어로 자주 나온다.",
+      "related": [
+        {
+          "word": "mineral",
+          "ko": "광물",
+          "note": "더 넓은 개념 — 모든 ore는 mineral을 품지만, 모든 mineral이 ore는 아니다"
+        },
+        {
+          "word": "oar",
+          "ko": "노(배 젓는)",
+          "note": "발음이 같은 동음이의어 — 철자로 구분"
+        }
+      ]
+    },
+    {
+      "headword": "excavate",
+      "pos": "v.",
+      "ko": "파다, 굴착하다; 발굴하다",
+      "example_en": "Construction was halted after workers excavating the site uncovered Roman ruins.",
+      "example_ko": "부지를 굴착하던 인부들이 로마 유적을 발견하면서 공사가 중단되었다.",
+      "collocations": [
+        "excavate a site",
+        "excavate soil"
+      ],
+      "note": "어원: ex-(밖으로) + cavare(속을 비우다) = '파내서 구멍을 만들다'. cave(동굴)·cavity(충치 구멍)와 같은 뿌리라 '구멍'을 떠올리면 외워진다.",
+      "family": [
+        {
+          "word": "excavation",
+          "pos": "n.",
+          "ko": "굴착; (유적) 발굴"
+        },
+        {
+          "word": "excavator",
+          "pos": "n.",
+          "ko": "굴착기(포클레인)"
+        },
+        {
+          "word": "cavity",
+          "pos": "n.",
+          "ko": "구멍; 충치"
+        }
+      ]
+    },
+    {
+      "headword": "raze",
+      "pos": "v.",
+      "ko": "(건물·마을을) 완전히 밀어 버리다",
+      "example_en": "The old factory was razed to make way for a riverside park.",
+      "example_ko": "강변 공원을 만들기 위해 옛 공장은 완전히 철거되었다.",
+      "collocations": [
+        "raze to the ground",
+        "be razed by fire"
+      ],
+      "note": "raise(올리다)와 발음이 똑같은데 뜻은 정반대 — raze는 '깎아서 평평하게 만들다'. razor(면도칼)와 같은 뿌리라 '면도하듯 싹 밀어 버린다'로 외우면 혼동이 없다.",
+      "related": [
+        {
+          "word": "raise",
+          "ko": "올리다, 세우다",
+          "note": "동음이의어지만 뜻이 반대 — raise a building(짓다) vs raze a building(허물다)"
+        },
+        {
+          "word": "razor",
+          "ko": "면도칼",
+          "note": "같은 어원(radere, 긁다·깎다)"
+        }
+      ]
+    },
+    {
+      "headword": "tailings",
+      "pos": "n.",
+      "ko": "광미(선광 후 남은 찌꺼기)",
+      "example_en": "A dam holding mine tailings collapsed, sending toxic sludge into the valley.",
+      "example_ko": "광산 광미를 가둬 둔 댐이 무너져 유독성 슬러지가 계곡으로 흘러들었다.",
+      "collocations": [
+        "mine tailings",
+        "tailings dam",
+        "tailings pond"
+      ],
+      "note": "tail(꼬리)에서 나온 말 — 광석을 골라내고 '꼬리 쪽에 남은 것'. 거의 항상 복수형 tailings로 쓰이며, 광산 환경 사고 기사의 단골 단어다.",
+      "related": [
+        {
+          "word": "slag",
+          "ko": "슬래그(제련 찌꺼기)",
+          "note": "tailings는 광석을 고르는 단계의 찌꺼기, slag는 녹여서 금속을 뽑은 뒤의 찌꺼기"
+        }
+      ]
+    },
+    {
+      "headword": "smelt",
+      "pos": "v.",
+      "ko": "(광석을) 제련하다",
+      "example_en": "Most of the world's nickel is now smelted in Indonesia.",
+      "example_ko": "세계 니켈의 대부분은 이제 인도네시아에서 제련된다.",
+      "collocations": [
+        "smelt ore",
+        "a copper smelter"
+      ],
+      "note": "melt(녹이다) 앞에 s가 붙은 꼴이라 '녹여서 금속을 뽑다'로 외우면 된다. 영국식에선 smell의 과거형도 smelt라 문맥으로 구분해야 한다.",
+      "family": [
+        {
+          "word": "smelter",
+          "pos": "n.",
+          "ko": "제련소"
+        },
+        {
+          "word": "smelting",
+          "pos": "n.",
+          "ko": "제련"
+        }
+      ],
+      "related": [
+        {
+          "word": "refine",
+          "ko": "정제하다",
+          "note": "smelt는 광석을 녹여 금속을 뽑는 1차 공정, refine은 그 금속·원유의 순도를 높이는 공정"
+        }
+      ]
+    },
+    {
+      "headword": "stir up",
+      "pos": "phr. v.",
+      "ko": "휘저어 일으키다; (문제·감정을) 불러일으키다",
+      "example_en": "The CEO's remarks stirred up anger among employees who had just accepted pay cuts.",
+      "example_ko": "CEO의 발언은 막 임금 삭감을 받아들인 직원들 사이에 분노를 불러일으켰다.",
+      "collocations": [
+        "stir up trouble",
+        "stir up controversy",
+        "stir up sediment"
+      ],
+      "note": "물리적 의미(바닥의 진흙을 휘저어 띄움)가 그대로 비유로 확장 — 가라앉아 있던 감정·갈등을 '휘저어 떠오르게' 한다. 그래서 목적어는 주로 부정적인 것(trouble, resentment)이다.",
+      "related": [
+        {
+          "word": "stir",
+          "ko": "젓다; 동요시키다",
+          "note": "stir 단독은 '젓다', stir up은 '숨어 있던 것을 끌어올리다'에 초점"
+        }
+      ]
+    },
+    {
+      "headword": "bloc",
+      "pos": "n.",
+      "ko": "(국가·정당의) 연합, 블록",
+      "example_en": "The trade bloc agreed to remove tariffs on agricultural goods by 2030.",
+      "example_ko": "그 무역 블록은 2030년까지 농산물 관세를 철폐하기로 합의했다.",
+      "collocations": [
+        "trade bloc",
+        "voting bloc",
+        "Eastern Bloc"
+      ],
+      "note": "block(덩어리·막다)과 발음이 같지만 bloc은 '같은 이해관계로 뭉친 나라·세력'만 뜻한다(프랑스어에서 옴). 기사에서 voting bloc은 '표를 몰아 주는 유권자 집단'.",
+      "related": [
+        {
+          "word": "block",
+          "ko": "덩어리; 막다",
+          "note": "철자 하나 차이 — 정치·외교의 연합은 반드시 c로 끝나는 bloc"
+        }
+      ]
+    },
+    {
+      "headword": "lest",
+      "pos": "conj.",
+      "ko": "~하지 않도록, ~할까 봐",
+      "example_en": "Investors were told to diversify lest a single bad bet wipe out their savings.",
+      "example_ko": "투자자들은 한 번의 잘못된 베팅이 저축을 날려 버리지 않도록 분산 투자하라는 말을 들었다.",
+      "collocations": [
+        "lest we forget"
+      ],
+      "note": "lest 자체에 부정(not)이 들어 있어 뒤에 not을 또 쓰면 틀린다. 뒤 동사는 (should) + 동사원형 — 그래서 3인칭 단수여도 -s가 없다. 수능·토익 문법 문제 단골.",
+      "related": [
+        {
+          "word": "for fear that",
+          "ko": "~할까 봐",
+          "note": "같은 의미의 다른 표현 — 회화체에선 so that ~ won't가 더 흔하다"
+        }
+      ]
+    },
+    {
+      "headword": "hold off",
+      "pos": "phr. v.",
+      "ko": "미루다, 보류하다; (적을) 막아내다",
+      "example_en": "Many buyers are holding off on purchases until interest rates come down.",
+      "example_ko": "많은 구매자가 금리가 내려갈 때까지 구매를 미루고 있다.",
+      "collocations": [
+        "hold off on a decision",
+        "hold off buying"
+      ],
+      "note": "'떨어진(off) 상태로 붙잡아 둔다(hold)' — 결정을 손에서 떼어 놓고 기다리는 그림. 목적어가 명사면 hold off on + 명사, 동명사면 hold off (on) -ing. 경제 기사에서 소비·투자 관망세를 말할 때 자주 쓴다.",
+      "related": [
+        {
+          "word": "put off",
+          "ko": "미루다",
+          "note": "put off는 일정을 뒤로 '옮기는' 것, hold off는 상황을 보며 '아직 안 하는' 것에 가깝다"
+        },
+        {
+          "word": "holdout",
+          "ko": "끝까지 버티는 사람",
+          "note": "hold out(버티다)에서 온 명사 — hold off와 다른 말"
+        }
+      ]
+    },
+    {
+      "headword": "trawl",
+      "pos": "v./n.",
+      "ko": "저인망으로 훑다; 샅샅이 뒤지다",
+      "example_en": "Analysts trawled through thousands of filings to find evidence of the fraud.",
+      "example_ko": "분석가들은 사기의 증거를 찾기 위해 수천 건의 서류를 샅샅이 뒤졌다.",
+      "collocations": [
+        "bottom trawling",
+        "trawl through records"
+      ],
+      "note": "원래 그물을 바닥까지 끌고 다니며 물고기를 싹 잡는 어업. 그래서 비유로 trawl through(자료를 샅샅이 뒤지다)가 된다. bottom trawling은 해저 생태계 파괴 논쟁에서 심해 채굴과 함께 자주 등장한다.",
+      "family": [
+        {
+          "word": "trawler",
+          "pos": "n.",
+          "ko": "저인망 어선"
+        }
+      ],
+      "related": [
+        {
+          "word": "troll",
+          "ko": "(인터넷에서) 도발하다",
+          "note": "발음이 비슷해 혼동 — troll은 원래 '미끼를 끌며 낚시하다'에서 '도발 글로 낚다'가 됨"
+        }
+      ]
+    },
+    {
+      "headword": "unearth",
+      "pos": "v.",
+      "ko": "발굴하다; (숨겨진 사실을) 밝혀내다",
+      "example_en": "Auditors unearthed millions of dollars in undisclosed payments.",
+      "example_ko": "감사관들은 공개되지 않은 수백만 달러의 지급 내역을 밝혀냈다.",
+      "collocations": [
+        "unearth evidence",
+        "unearth fossils"
+      ],
+      "note": "un-(밖으로 꺼냄) + earth(흙) = '흙 속에서 꺼내다'. 여기서 un-은 '부정'이 아니라 '제거·해제'(unlock, unpack과 같은 쓰임). 비유로 비리·자료를 '찾아내다'로 기사에 자주 나온다.",
+      "related": [
+        {
+          "word": "excavate",
+          "ko": "굴착하다",
+          "note": "excavate는 땅을 파는 행위 자체, unearth는 파서 무언가를 '찾아내는' 결과에 초점"
+        }
+      ]
+    },
+    {
+      "headword": "dissent",
+      "pos": "n./v.",
+      "ko": "반대(하다), 이견",
+      "example_en": "Two board members voiced dissent over the proposed merger.",
+      "example_ko": "이사회 멤버 두 명이 제안된 합병에 반대 의견을 표명했다.",
+      "collocations": [
+        "voice dissent",
+        "political dissent",
+        "dissenting opinion"
+      ],
+      "note": "어원: dis-(따로) + sentire(느끼다) = '다르게 느끼다'. consent(동의, con-=함께 느끼다)의 정반대. 법원 판결 기사의 dissenting opinion은 '소수 반대 의견'.",
+      "family": [
+        {
+          "word": "dissenter",
+          "pos": "n.",
+          "ko": "반대자"
+        },
+        {
+          "word": "dissenting",
+          "pos": "a.",
+          "ko": "반대하는"
+        }
+      ],
+      "related": [
+        {
+          "word": "descent",
+          "ko": "하강; 혈통",
+          "note": "발음이 비슷한 혼동어 — descent는 '내려옴'"
+        }
+      ]
+    },
+    {
+      "headword": "embark",
+      "pos": "v.",
+      "ko": "착수하다(on); 승선하다",
+      "example_en": "The company embarked on an ambitious plan to double its overseas sales.",
+      "example_ko": "그 회사는 해외 매출을 두 배로 늘리려는 야심 찬 계획에 착수했다.",
+      "collocations": [
+        "embark on a career",
+        "embark on a journey"
+      ],
+      "note": "어원: em-(안으로) + bark(배) = '배에 오르다'. 배에 올라 출항하는 그림이 '새 일에 착수하다'로 확장. 반대말 disembark는 '하선하다'.",
+      "family": [
+        {
+          "word": "disembark",
+          "pos": "v.",
+          "ko": "(배·비행기에서) 내리다"
+        },
+        {
+          "word": "embarkation",
+          "pos": "n.",
+          "ko": "승선, 탑승"
+        }
+      ]
+    }
+  ]
+}

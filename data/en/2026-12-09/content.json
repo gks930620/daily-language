@@ -1,0 +1,357 @@
+{
+  "schema_version": 1,
+  "lang": "en",
+  "date": "2026-12-09",
+  "passage_note": "환경·과학 — 심해 광물 채굴을 둘러싼 찬반 논쟁(기사)",
+  "sentences": [
+    {
+      "en": "On the abyssal plains of the Pacific, more than four kilometers below the surface, lie trillions of potato-sized lumps known as polymetallic nodules, which formed over millions of years as metals slowly settled out of seawater.",
+      "ko": "태평양의 심해 평원, 수면 아래 4킬로미터가 넘는 곳에는 다금속 단괴라고 알려진 감자만 한 덩어리 수조 개가 놓여 있는데, 이것들은 수백만 년에 걸쳐 금속이 바닷물에서 천천히 가라앉아 분리되면서 형성되었다.",
+      "structure": "· 장소 부사구(On the abyssal plains ... surface)가 문두에 나오면서 주어·동사가 도치됨: lie(동사) + trillions of ... lumps(주어).\n· known as ~ : 과거분사구가 lumps를 뒤에서 수식('~로 알려진').\n· , which ~ : 계속적 용법의 관계대명사 — polymetallic nodules를 보충 설명.\n· as ~ : 시간·비례의 접속사 '~하면서, ~함에 따라'.",
+      "vocab_notes": [
+        { "word": "abyssal plain", "ko": "심해 평원" },
+        { "word": "the Pacific", "ko": "태평양" },
+        { "word": "below the surface", "ko": "수면 아래" },
+        { "word": "lie", "ko": "놓여 있다, 있다" },
+        { "word": "trillions of", "ko": "수조 개의" },
+        { "word": "potato-sized", "ko": "감자만 한" },
+        { "word": "lump", "ko": "덩어리" },
+        { "word": "known as", "ko": "~로 알려진" },
+        { "word": "polymetallic", "ko": "다금속의(여러 금속을 포함한)" },
+        { "word": "nodule", "ko": "단괴(광물이 뭉친 작은 덩어리)" },
+        { "word": "form", "ko": "형성되다" },
+        { "word": "settle out of", "ko": "~에서 가라앉아 분리되다" },
+        { "word": "seawater", "ko": "바닷물" }
+      ]
+    },
+    {
+      "en": "Because these nodules are rich in cobalt, nickel, and manganese — key ingredients in electric-vehicle batteries — several companies are eager to embark on harvesting them on an industrial scale.",
+      "ko": "이 단괴들에는 전기차 배터리의 핵심 재료인 코발트·니켈·망간이 풍부하기 때문에, 여러 기업이 이것들을 산업적 규모로 채취하는 일에 착수하기를 갈망하고 있다.",
+      "structure": "· Because 부사절(주어 these nodules) + 주절(주어 several companies) — 두 절의 주어가 다르다는 점에 주의.\n· 대시(— ~ —) 사이 삽입구: 앞의 cobalt, nickel, manganese와 동격으로 그것이 무엇인지 설명.\n· be eager to-V : '~하기를 몹시 바라다'.\n· embark on + 동명사(harvesting): on이 전치사이므로 뒤에 동명사가 온다.",
+      "vocab_notes": [
+        { "word": "rich in", "ko": "~이 풍부한" },
+        { "word": "cobalt", "ko": "코발트" },
+        { "word": "nickel", "ko": "니켈" },
+        { "word": "manganese", "ko": "망간" },
+        { "word": "key ingredient", "ko": "핵심 재료(성분)" },
+        { "word": "electric-vehicle battery", "ko": "전기차 배터리" },
+        { "word": "eager to", "ko": "~하기를 갈망하는" },
+        { "word": "embark on", "ko": "~에 착수하다" },
+        { "word": "harvest", "ko": "채취하다, 수확하다" },
+        { "word": "on an industrial scale", "ko": "산업적 규모로" }
+      ]
+    },
+    {
+      "en": "Proponents argue that collecting ore from the seafloor would be far less destructive than razing rainforests or excavating vast open-pit mines on land, where toxic tailings have poisoned rivers for decades.",
+      "ko": "지지자들은 해저에서 광석을 채집하는 것이 열대우림을 밀어 버리거나 육지에 거대한 노천 광산을 파는 것보다 훨씬 덜 파괴적이라고 주장하는데, 육지에서는 유독한 광미가 수십 년 동안 강을 오염시켜 왔다.",
+      "structure": "· argue that + 명사절: that절 안의 주어는 동명사구 collecting ore from the seafloor, 동사는 would be.\n· far + 비교급(less destructive): far가 비교급을 강조 '훨씬'.\n· than 뒤 비교 대상도 동명사(razing ... or excavating ...)로 맞춰 병렬.\n· , where ~ : 계속적 용법의 관계부사 — on land(육지)를 받아 '그런데 거기서는'.\n· have poisoned ... for decades : 현재완료 계속 '수십 년째 ~해 왔다'.",
+      "vocab_notes": [
+        { "word": "proponent", "ko": "지지자, 옹호자" },
+        { "word": "argue", "ko": "주장하다" },
+        { "word": "collect", "ko": "채집하다, 모으다" },
+        { "word": "ore", "ko": "광석" },
+        { "word": "seafloor", "ko": "해저" },
+        { "word": "far less", "ko": "훨씬 덜" },
+        { "word": "destructive", "ko": "파괴적인" },
+        { "word": "raze", "ko": "완전히 밀어 버리다, 파괴하다" },
+        { "word": "rainforest", "ko": "열대우림" },
+        { "word": "excavate", "ko": "파다, 굴착하다" },
+        { "word": "vast", "ko": "거대한, 광대한" },
+        { "word": "open-pit mine", "ko": "노천 광산" },
+        { "word": "toxic", "ko": "유독한" },
+        { "word": "tailings", "ko": "광미(광석을 고르고 남은 찌꺼기)" },
+        { "word": "poison", "ko": "오염시키다, 독을 퍼뜨리다" },
+        { "word": "for decades", "ko": "수십 년 동안" }
+      ]
+    },
+    {
+      "en": "Marine biologists, however, warn that the robotic collectors would stir up enormous clouds of sediment capable of smothering filter-feeding animals far beyond the mining zone, and that the nodules themselves serve as a habitat for species that science has yet to name.",
+      "ko": "그러나 해양생물학자들은 로봇 채집기가 채굴 구역 훨씬 너머의 여과 섭식 동물까지 뒤덮어 질식시킬 수 있는 거대한 퇴적물 구름을 일으킬 것이며, 단괴 자체가 과학이 아직 이름조차 붙이지 못한 생물 종들의 서식지 역할을 한다고 경고한다.",
+      "structure": "· warn that A, and that B : that절 두 개가 and로 병렬되어 warn의 목적어가 된다.\n· capable of ~ : 형용사구가 clouds of sediment를 뒤에서 수식(which are capable of ~에서 관계사+be 생략과 같은 효과).\n· the nodules themselves : 강조 용법의 재귀대명사 '단괴 그 자체가'.\n· species that science has yet to name : 목적격 관계대명사 that — name의 목적어 자리가 비어 있다.\n· have yet to-V = '아직 ~하지 않았다'(부정어 없이 부정의 의미).",
+      "vocab_notes": [
+        { "word": "marine biologist", "ko": "해양생물학자" },
+        { "word": "however", "ko": "그러나" },
+        { "word": "warn", "ko": "경고하다" },
+        { "word": "robotic collector", "ko": "로봇 채집기" },
+        { "word": "stir up", "ko": "휘저어 일으키다" },
+        { "word": "enormous", "ko": "거대한" },
+        { "word": "cloud of sediment", "ko": "퇴적물 구름(흙탕물 덩어리)" },
+        { "word": "capable of", "ko": "~할 수 있는" },
+        { "word": "smother", "ko": "뒤덮어 질식시키다" },
+        { "word": "filter-feeding", "ko": "여과 섭식하는(물을 걸러 먹이를 먹는)" },
+        { "word": "far beyond", "ko": "~훨씬 너머까지" },
+        { "word": "mining zone", "ko": "채굴 구역" },
+        { "word": "serve as", "ko": "~의 역할을 하다" },
+        { "word": "habitat", "ko": "서식지" },
+        { "word": "species", "ko": "(생물의) 종" },
+        { "word": "have yet to", "ko": "아직 ~하지 않았다" },
+        { "word": "name", "ko": "이름을 붙이다" }
+      ]
+    },
+    {
+      "en": "Given how little is known about these ecosystems, a growing bloc of nations is urging regulators to hold off on issuing permits lest the race for clean energy inflict damage that can never be undone.",
+      "ko": "이 생태계에 대해 알려진 것이 얼마나 적은지를 고려해, 점점 늘어나는 국가 연합은 청정에너지 경쟁이 결코 되돌릴 수 없는 피해를 입히지 않도록 규제 당국에 허가 발급을 보류하라고 촉구하고 있다.",
+      "structure": "· Given + 명사(절) : '~을 고려하면'(전치사처럼 굳어진 분사).\n· how little is known ~ : 간접의문문 — little이 주어, is known이 동사.\n· urge A to-V : 'A에게 ~하라고 촉구하다'.\n· lest + 주어 + (should) 동사원형 : '~하지 않도록' — should가 생략되어 inflict가 원형(3인칭 단수인데 -s 없음).\n· damage that can never be undone : 주격 관계대명사 that + 조동사 수동태(can be p.p.).",
+      "vocab_notes": [
+        { "word": "given", "ko": "~을 고려하면" },
+        { "word": "how little is known", "ko": "알려진 것이 얼마나 적은지" },
+        { "word": "ecosystem", "ko": "생태계" },
+        { "word": "growing", "ko": "점점 커지는(늘어나는)" },
+        { "word": "bloc", "ko": "(정치·경제적) 연합, 블록" },
+        { "word": "urge", "ko": "촉구하다" },
+        { "word": "regulator", "ko": "규제 당국" },
+        { "word": "hold off on", "ko": "~을 미루다, 보류하다" },
+        { "word": "issue", "ko": "발급하다" },
+        { "word": "permit", "ko": "허가(증)" },
+        { "word": "lest", "ko": "~하지 않도록" },
+        { "word": "race", "ko": "경쟁" },
+        { "word": "clean energy", "ko": "청정에너지" },
+        { "word": "inflict", "ko": "(피해를) 입히다" },
+        { "word": "damage", "ko": "피해, 손상" },
+        { "word": "undo", "ko": "되돌리다, 원상태로 하다" }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "headword": "nodule",
+      "pos": "n.",
+      "ko": "단괴, 작은 혹(덩어리)",
+      "example_en": "Doctors found a small nodule on her thyroid but said it was almost certainly harmless.",
+      "example_ko": "의사들은 그녀의 갑상선에서 작은 결절을 발견했지만 거의 확실히 무해하다고 말했다.",
+      "collocations": ["manganese nodules", "a lung nodule"],
+      "note": "어원: node(마디·매듭) + -ule(작은) = '작은 매듭'. 광물에선 '단괴', 의학에선 '결절'로 번역될 뿐 같은 단어다. -ule은 capsule·molecule·granule처럼 '작은 것'을 만드는 접미사.",
+      "family": [
+        { "word": "node", "pos": "n.", "ko": "마디, 결절; (네트워크의) 접속점" },
+        { "word": "nodular", "pos": "a.", "ko": "결절성의, 덩어리 모양의" }
+      ]
+    },
+    {
+      "headword": "abyssal",
+      "pos": "a.",
+      "ko": "심해의; 끝없이 깊은",
+      "example_en": "Very few submersibles are capable of reaching the abyssal zone.",
+      "example_ko": "심해대에 도달할 수 있는 잠수정은 극소수다.",
+      "collocations": ["abyssal plain", "abyssal zone"],
+      "note": "abyss(심연)의 형용사. 어원: a-(없음) + byssos(바닥) = '바닥이 없는 곳'. 비유로 abysmal(형편없는, 바닥을 치는)도 같은 뿌리 — abysmal performance는 '심해'가 아니라 '최악의 성적'.",
+      "family": [
+        { "word": "abyss", "pos": "n.", "ko": "심연, 나락" },
+        { "word": "abysmal", "pos": "a.", "ko": "최악의, 형편없는 — '깊은'이 아니라 '바닥 수준'이라는 비유" }
+      ]
+    },
+    {
+      "headword": "ore",
+      "pos": "n.",
+      "ko": "광석",
+      "example_en": "Iron ore prices fell sharply as steel demand in China weakened.",
+      "example_ko": "중국의 철강 수요가 약해지면서 철광석 가격이 급락했다.",
+      "collocations": ["iron ore", "copper ore", "ore deposit"],
+      "note": "ore는 '금속을 뽑아낼 가치가 있는 돌'. mineral(광물)은 자연에서 나는 고체 전반, ore는 그중 '캐서 돈이 되는' 것 — 그래서 시사 기사에서 iron ore는 원자재 시세 단어로 자주 나온다.",
+      "related": [
+        { "word": "mineral", "ko": "광물", "note": "더 넓은 개념 — 모든 ore는 mineral을 품지만, 모든 mineral이 ore는 아니다" },
+        { "word": "oar", "ko": "노(배 젓는)", "note": "발음이 같은 동음이의어 — 철자로 구분" }
+      ]
+    },
+    {
+      "headword": "excavate",
+      "pos": "v.",
+      "ko": "파다, 굴착하다; 발굴하다",
+      "example_en": "Construction was halted after workers excavating the site uncovered Roman ruins.",
+      "example_ko": "부지를 굴착하던 인부들이 로마 유적을 발견하면서 공사가 중단되었다.",
+      "collocations": ["excavate a site", "excavate soil"],
+      "note": "어원: ex-(밖으로) + cavare(속을 비우다) = '파내서 구멍을 만들다'. cave(동굴)·cavity(충치 구멍)와 같은 뿌리라 '구멍'을 떠올리면 외워진다.",
+      "family": [
+        { "word": "excavation", "pos": "n.", "ko": "굴착; (유적) 발굴" },
+        { "word": "excavator", "pos": "n.", "ko": "굴착기(포클레인)" },
+        { "word": "cavity", "pos": "n.", "ko": "구멍; 충치" }
+      ]
+    },
+    {
+      "headword": "raze",
+      "pos": "v.",
+      "ko": "(건물·마을을) 완전히 밀어 버리다",
+      "example_en": "The old factory was razed to make way for a riverside park.",
+      "example_ko": "강변 공원을 만들기 위해 옛 공장은 완전히 철거되었다.",
+      "collocations": ["raze to the ground", "be razed by fire"],
+      "note": "raise(올리다)와 발음이 똑같은데 뜻은 정반대 — raze는 '깎아서 평평하게 만들다'. razor(면도칼)와 같은 뿌리라 '면도하듯 싹 밀어 버린다'로 외우면 혼동이 없다.",
+      "related": [
+        { "word": "raise", "ko": "올리다, 세우다", "note": "동음이의어지만 뜻이 반대 — raise a building(짓다) vs raze a building(허물다)" },
+        { "word": "razor", "ko": "면도칼", "note": "같은 어원(radere, 긁다·깎다)" }
+      ]
+    },
+    {
+      "headword": "tailings",
+      "pos": "n.",
+      "ko": "광미(선광 후 남은 찌꺼기)",
+      "example_en": "A dam holding mine tailings collapsed, sending toxic sludge into the valley.",
+      "example_ko": "광산 광미를 가둬 둔 댐이 무너져 유독성 슬러지가 계곡으로 흘러들었다.",
+      "collocations": ["mine tailings", "tailings dam", "tailings pond"],
+      "note": "tail(꼬리)에서 나온 말 — 광석을 골라내고 '꼬리 쪽에 남은 것'. 거의 항상 복수형 tailings로 쓰이며, 광산 환경 사고 기사의 단골 단어다.",
+      "related": [
+        { "word": "slag", "ko": "슬래그(제련 찌꺼기)", "note": "tailings는 광석을 고르는 단계의 찌꺼기, slag는 녹여서 금속을 뽑은 뒤의 찌꺼기" }
+      ]
+    },
+    {
+      "headword": "smelt",
+      "pos": "v.",
+      "ko": "(광석을) 제련하다",
+      "example_en": "Most of the world's nickel is now smelted in Indonesia.",
+      "example_ko": "세계 니켈의 대부분은 이제 인도네시아에서 제련된다.",
+      "collocations": ["smelt ore", "a copper smelter"],
+      "note": "melt(녹이다) 앞에 s가 붙은 꼴이라 '녹여서 금속을 뽑다'로 외우면 된다. 영국식에선 smell의 과거형도 smelt라 문맥으로 구분해야 한다.",
+      "family": [
+        { "word": "smelter", "pos": "n.", "ko": "제련소" },
+        { "word": "smelting", "pos": "n.", "ko": "제련" }
+      ],
+      "related": [
+        { "word": "refine", "ko": "정제하다", "note": "smelt는 광석을 녹여 금속을 뽑는 1차 공정, refine은 그 금속·원유의 순도를 높이는 공정" }
+      ]
+    },
+    {
+      "headword": "stir up",
+      "pos": "phr. v.",
+      "ko": "휘저어 일으키다; (문제·감정을) 불러일으키다",
+      "example_en": "The CEO's remarks stirred up anger among employees who had just accepted pay cuts.",
+      "example_ko": "CEO의 발언은 막 임금 삭감을 받아들인 직원들 사이에 분노를 불러일으켰다.",
+      "collocations": ["stir up trouble", "stir up controversy", "stir up sediment"],
+      "note": "물리적 의미(바닥의 진흙을 휘저어 띄움)가 그대로 비유로 확장 — 가라앉아 있던 감정·갈등을 '휘저어 떠오르게' 한다. 그래서 목적어는 주로 부정적인 것(trouble, resentment)이다.",
+      "related": [
+        { "word": "stir", "ko": "젓다; 동요시키다", "note": "stir 단독은 '젓다', stir up은 '숨어 있던 것을 끌어올리다'에 초점" }
+      ]
+    },
+    {
+      "headword": "bloc",
+      "pos": "n.",
+      "ko": "(국가·정당의) 연합, 블록",
+      "example_en": "The trade bloc agreed to remove tariffs on agricultural goods by 2030.",
+      "example_ko": "그 무역 블록은 2030년까지 농산물 관세를 철폐하기로 합의했다.",
+      "collocations": ["trade bloc", "voting bloc", "Eastern Bloc"],
+      "note": "block(덩어리·막다)과 발음이 같지만 bloc은 '같은 이해관계로 뭉친 나라·세력'만 뜻한다(프랑스어에서 옴). 기사에서 voting bloc은 '표를 몰아 주는 유권자 집단'.",
+      "related": [
+        { "word": "block", "ko": "덩어리; 막다", "note": "철자 하나 차이 — 정치·외교의 연합은 반드시 c로 끝나는 bloc" }
+      ]
+    },
+    {
+      "headword": "lest",
+      "pos": "conj.",
+      "ko": "~하지 않도록, ~할까 봐",
+      "example_en": "Investors were told to diversify lest a single bad bet wipe out their savings.",
+      "example_ko": "투자자들은 한 번의 잘못된 베팅이 저축을 날려 버리지 않도록 분산 투자하라는 말을 들었다.",
+      "collocations": ["lest we forget"],
+      "note": "lest 자체에 부정(not)이 들어 있어 뒤에 not을 또 쓰면 틀린다. 뒤 동사는 (should) + 동사원형 — 그래서 3인칭 단수여도 -s가 없다. 수능·토익 문법 문제 단골.",
+      "related": [
+        { "word": "for fear that", "ko": "~할까 봐", "note": "같은 의미의 다른 표현 — 회화체에선 so that ~ won't가 더 흔하다" }
+      ]
+    },
+    {
+      "headword": "hold off",
+      "pos": "phr. v.",
+      "ko": "미루다, 보류하다; (적을) 막아내다",
+      "example_en": "Many buyers are holding off on purchases until interest rates come down.",
+      "example_ko": "많은 구매자가 금리가 내려갈 때까지 구매를 미루고 있다.",
+      "collocations": ["hold off on a decision", "hold off buying"],
+      "note": "'떨어진(off) 상태로 붙잡아 둔다(hold)' — 결정을 손에서 떼어 놓고 기다리는 그림. 목적어가 명사면 hold off on + 명사, 동명사면 hold off (on) -ing. 경제 기사에서 소비·투자 관망세를 말할 때 자주 쓴다.",
+      "related": [
+        { "word": "put off", "ko": "미루다", "note": "put off는 일정을 뒤로 '옮기는' 것, hold off는 상황을 보며 '아직 안 하는' 것에 가깝다" },
+        { "word": "holdout", "ko": "끝까지 버티는 사람", "note": "hold out(버티다)에서 온 명사 — hold off와 다른 말" }
+      ]
+    },
+    {
+      "headword": "trawl",
+      "pos": "v./n.",
+      "ko": "저인망으로 훑다; 샅샅이 뒤지다",
+      "example_en": "Analysts trawled through thousands of filings to find evidence of the fraud.",
+      "example_ko": "분석가들은 사기의 증거를 찾기 위해 수천 건의 서류를 샅샅이 뒤졌다.",
+      "collocations": ["bottom trawling", "trawl through records"],
+      "note": "원래 그물을 바닥까지 끌고 다니며 물고기를 싹 잡는 어업. 그래서 비유로 trawl through(자료를 샅샅이 뒤지다)가 된다. bottom trawling은 해저 생태계 파괴 논쟁에서 심해 채굴과 함께 자주 등장한다.",
+      "family": [
+        { "word": "trawler", "pos": "n.", "ko": "저인망 어선" }
+      ],
+      "related": [
+        { "word": "troll", "ko": "(인터넷에서) 도발하다", "note": "발음이 비슷해 혼동 — troll은 원래 '미끼를 끌며 낚시하다'에서 '도발 글로 낚다'가 됨" }
+      ]
+    },
+    {
+      "headword": "unearth",
+      "pos": "v.",
+      "ko": "발굴하다; (숨겨진 사실을) 밝혀내다",
+      "example_en": "Auditors unearthed millions of dollars in undisclosed payments.",
+      "example_ko": "감사관들은 공개되지 않은 수백만 달러의 지급 내역을 밝혀냈다.",
+      "collocations": ["unearth evidence", "unearth fossils"],
+      "note": "un-(밖으로 꺼냄) + earth(흙) = '흙 속에서 꺼내다'. 여기서 un-은 '부정'이 아니라 '제거·해제'(unlock, unpack과 같은 쓰임). 비유로 비리·자료를 '찾아내다'로 기사에 자주 나온다.",
+      "related": [
+        { "word": "excavate", "ko": "굴착하다", "note": "excavate는 땅을 파는 행위 자체, unearth는 파서 무언가를 '찾아내는' 결과에 초점" }
+      ]
+    },
+    {
+      "headword": "dissent",
+      "pos": "n./v.",
+      "ko": "반대(하다), 이견",
+      "example_en": "Two board members voiced dissent over the proposed merger.",
+      "example_ko": "이사회 멤버 두 명이 제안된 합병에 반대 의견을 표명했다.",
+      "collocations": ["voice dissent", "political dissent", "dissenting opinion"],
+      "note": "어원: dis-(따로) + sentire(느끼다) = '다르게 느끼다'. consent(동의, con-=함께 느끼다)의 정반대. 법원 판결 기사의 dissenting opinion은 '소수 반대 의견'.",
+      "family": [
+        { "word": "dissenter", "pos": "n.", "ko": "반대자" },
+        { "word": "dissenting", "pos": "a.", "ko": "반대하는" }
+      ],
+      "related": [
+        { "word": "descent", "ko": "하강; 혈통", "note": "발음이 비슷한 혼동어 — descent는 '내려옴'" }
+      ]
+    },
+    {
+      "headword": "embark",
+      "pos": "v.",
+      "ko": "착수하다(on); 승선하다",
+      "example_en": "The company embarked on an ambitious plan to double its overseas sales.",
+      "example_ko": "그 회사는 해외 매출을 두 배로 늘리려는 야심 찬 계획에 착수했다.",
+      "collocations": ["embark on a career", "embark on a journey"],
+      "note": "어원: em-(안으로) + bark(배) = '배에 오르다'. 배에 올라 출항하는 그림이 '새 일에 착수하다'로 확장. 반대말 disembark는 '하선하다'.",
+      "family": [
+        { "word": "disembark", "pos": "v.", "ko": "(배·비행기에서) 내리다" },
+        { "word": "embarkation", "pos": "n.", "ko": "승선, 탑승" }
+      ]
+    },
+    {
+      "headword": "vacillate",
+      "pos": "v.",
+      "ko": "(결정을 못 하고) 오락가락하다",
+      "example_en": "The government vacillated for months between raising taxes and cutting spending.",
+      "example_ko": "정부는 증세와 지출 삭감 사이에서 몇 달째 오락가락했다.",
+      "collocations": ["vacillate between A and B"],
+      "note": "어원: 라틴어 vacillare(흔들리다). 거의 항상 between A and B와 함께 쓴다. 단순히 '망설이다(hesitate)'가 아니라 '이쪽저쪽으로 왔다 갔다 하는' 그림.",
+      "family": [
+        { "word": "vacillation", "pos": "n.", "ko": "동요, 우유부단" }
+      ],
+      "related": [
+        { "word": "hesitate", "ko": "망설이다", "note": "hesitate는 행동 직전에 멈칫, vacillate는 두 선택지 사이를 반복적으로 오감" },
+        { "word": "oscillate", "ko": "진동하다", "note": "물리적 왕복 운동에 주로 쓰인다 — 철자 모양이 비슷해 혼동" }
+      ]
+    },
+    {
+      "headword": "exacting",
+      "pos": "a.",
+      "ko": "까다로운, 엄격한",
+      "example_en": "Suppliers must meet the automaker's exacting quality standards.",
+      "example_ko": "납품업체는 그 자동차 회사의 까다로운 품질 기준을 충족해야 한다.",
+      "collocations": ["exacting standards", "exacting demands"],
+      "note": "exact는 형용사(정확한) 외에 동사로 '(강하게) 요구하다·받아내다'가 있다. exacting은 이 동사의 -ing형이라 '많은 걸 요구하는 = 까다로운'. '정확한'으로 해석하면 틀린다.",
+      "family": [
+        { "word": "exact", "pos": "v.", "ko": "(복종·대가를) 요구하다, 받아내다" },
+        { "word": "exactly", "pos": "ad.", "ko": "정확히 — '정확한' 계열" }
+      ]
+    },
+    {
+      "headword": "turnaround",
+      "pos": "n.",
+      "ko": "(실적) 호전, 회생; 처리 시간",
+      "example_en": "The new CEO engineered a remarkable turnaround, returning the firm to profit within two years.",
+      "example_ko": "새 CEO는 놀라운 회생을 이끌어 2년 만에 회사를 흑자로 돌려놓았다.",
+      "collocations": ["a dramatic turnaround", "turnaround time", "turnaround plan"],
+      "note": "뜻이 두 갈래: ① 경영 기사에서 '적자 → 흑자 반전' ② 토익 업무 문맥에서 turnaround time = '주문·요청을 받아 처리 완료까지 걸리는 시간'. 동사구 turn around(방향을 돌리다)가 한 단어 명사가 된 것.",
+      "related": [
+        { "word": "turnover", "ko": "이직률; 매출액", "note": "turn이 붙은 다른 경영 명사 — 뜻이 전혀 다르니 구분" }
+      ]
+    }
+  ]
+}

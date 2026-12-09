@@ -5715,6 +5715,51 @@
     },
     "verbose": {
       "added_on": "2026-12-08"
+    },
+    "nodule": {
+      "added_on": "2026-12-09"
+    },
+    "abyssal": {
+      "added_on": "2026-12-09"
+    },
+    "ore": {
+      "added_on": "2026-12-09"
+    },
+    "excavate": {
+      "added_on": "2026-12-09"
+    },
+    "raze": {
+      "added_on": "2026-12-09"
+    },
+    "tailings": {
+      "added_on": "2026-12-09"
+    },
+    "smelt": {
+      "added_on": "2026-12-09"
+    },
+    "stir up": {
+      "added_on": "2026-12-09"
+    },
+    "bloc": {
+      "added_on": "2026-12-09"
+    },
+    "lest": {
+      "added_on": "2026-12-09"
+    },
+    "hold off": {
+      "added_on": "2026-12-09"
+    },
+    "trawl": {
+      "added_on": "2026-12-09"
+    },
+    "unearth": {
+      "added_on": "2026-12-09"
+    },
+    "dissent": {
+      "added_on": "2026-12-09"
+    },
+    "embark": {
+      "added_on": "2026-12-09"
     }
   }
 }
