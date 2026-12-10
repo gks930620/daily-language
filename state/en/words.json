@@ -5760,6 +5760,51 @@
     },
     "embark": {
       "added_on": "2026-12-09"
+    },
+    "meteorologist": {
+      "added_on": "2026-12-10"
+    },
+    "turbulence": {
+      "added_on": "2026-12-10"
+    },
+    "deterministic": {
+      "added_on": "2026-12-10"
+    },
+    "probabilistic": {
+      "added_on": "2026-12-10"
+    },
+    "granular": {
+      "added_on": "2026-12-10"
+    },
+    "foresight": {
+      "added_on": "2026-12-10"
+    },
+    "lead time": {
+      "added_on": "2026-12-10"
+    },
+    "sparse": {
+      "added_on": "2026-12-10"
+    },
+    "parasitic": {
+      "added_on": "2026-12-10"
+    },
+    "harbinger": {
+      "added_on": "2026-12-10"
+    },
+    "leapfrog": {
+      "added_on": "2026-12-10"
+    },
+    "obviate": {
+      "added_on": "2026-12-10"
+    },
+    "glean": {
+      "added_on": "2026-12-10"
+    },
+    "wither": {
+      "added_on": "2026-12-10"
+    },
+    "usurp": {
+      "added_on": "2026-12-10"
     }
   }
 }

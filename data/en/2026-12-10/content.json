@@ -1,0 +1,348 @@
+{
+  "schema_version": 1,
+  "lang": "en",
+  "date": "2026-12-10",
+  "passage_note": "과학·기술 — 슈퍼컴퓨터 대신 칩 하나로 1분 만에? AI 날씨 예보의 약진과, 그 AI가 기대는 물리 모델·관측망을 줄여도 되느냐는 경고(해설 기사)",
+  "sentences": [
+    {
+      "en": "For decades, weather forecasting rested on a deterministic premise: if meteorologists could measure the atmosphere precisely enough, the laws of physics, run on ever-larger supercomputers, would reveal what tomorrow held.",
+      "ko": "수십 년 동안 일기 예보는 결정론적 전제에 기대 왔다. 즉, 기상학자들이 대기를 충분히 정밀하게 측정할 수만 있다면, 점점 더 거대해지는 슈퍼컴퓨터에서 돌아가는 물리 법칙이 내일 무슨 일이 벌어질지를 드러내 줄 것이라는 전제였다.",
+      "structure": "· 콜론(:) 뒤의 if절 문장 전체가 a deterministic premise의 내용을 풀어 설명한다.\n· if ~ could measure, ... would reveal: 과거 시점에서 본 조건 — 주절 시제(rested)에 맞춰 can→could, will→would로 시제 일치.\n· run on ever-larger supercomputers: 과거분사구 삽입, 앞의 the laws of physics를 수식(= which were run on ~).\n· what tomorrow held: 의문사 what이 이끄는 간접의문문(명사절)으로 reveal의 목적어.",
+      "vocab_notes": [
+        { "word": "for decades", "ko": "수십 년 동안" },
+        { "word": "weather forecasting", "ko": "일기 예보" },
+        { "word": "rest on", "ko": "~에 기초하다, ~에 기대다" },
+        { "word": "deterministic", "ko": "결정론적인" },
+        { "word": "premise", "ko": "전제" },
+        { "word": "meteorologist", "ko": "기상학자" },
+        { "word": "measure", "ko": "측정하다" },
+        { "word": "atmosphere", "ko": "대기" },
+        { "word": "precisely", "ko": "정밀하게, 정확하게" },
+        { "word": "the laws of physics", "ko": "물리 법칙" },
+        { "word": "run", "ko": "(프로그램을) 돌리다, 실행하다" },
+        { "word": "ever-larger", "ko": "점점 더 커지는" },
+        { "word": "supercomputer", "ko": "슈퍼컴퓨터" },
+        { "word": "reveal", "ko": "드러내다, 밝히다" },
+        { "word": "what tomorrow held", "ko": "내일 무슨 일이 벌어질지 (hold: (미래가) ~을 품고 있다)" }
+      ]
+    },
+    {
+      "en": "That premise is now being challenged by machine-learning models that, having gleaned patterns from forty years of past weather, can produce a ten-day forecast in under a minute on a single chip, rivaling systems that consume hours of supercomputer time.",
+      "ko": "그 전제가 지금 기계학습 모델들의 도전을 받고 있다. 이 모델들은 지난 40년간의 날씨에서 패턴을 뽑아낸 덕분에 칩 하나로 1분도 안 되어 10일 예보를 내놓으며, 슈퍼컴퓨터 시간을 몇 시간씩 잡아먹는 시스템에 맞먹는다.",
+      "structure": "· is now being challenged: 현재진행 수동태(be being p.p.) — '지금 도전받고 있는 중'.\n· models that ~ can produce: 주격 관계대명사 that절, 그 사이에 having gleaned ~ 완료분사구문이 끼어 있다(produce보다 먼저 일어난 일·이유).\n· rivaling ~: 분사구문(부대상황·결과) = and they rival ~.\n· systems that consume ~: 주격 관계대명사절이 systems를 수식.",
+      "vocab_notes": [
+        { "word": "challenge", "ko": "이의를 제기하다, 도전하다" },
+        { "word": "machine-learning model", "ko": "기계학습 모델" },
+        { "word": "glean", "ko": "(정보를) 조금씩 모으다, 뽑아내다" },
+        { "word": "pattern", "ko": "패턴, 규칙성" },
+        { "word": "past weather", "ko": "과거의 날씨" },
+        { "word": "produce", "ko": "만들어 내다" },
+        { "word": "ten-day forecast", "ko": "10일 예보" },
+        { "word": "in under a minute", "ko": "1분도 안 되어" },
+        { "word": "a single chip", "ko": "칩 하나" },
+        { "word": "rival", "ko": "~에 필적하다, 맞먹다" },
+        { "word": "consume", "ko": "소모하다, 잡아먹다" },
+        { "word": "supercomputer time", "ko": "슈퍼컴퓨터 사용 시간" }
+      ]
+    },
+    {
+      "en": "Enthusiasts claim the new tools will leapfrog traditional methods and eventually obviate the need for costly physics-based simulations altogether.",
+      "ko": "열성 지지자들은 이 새로운 도구가 전통적인 방법을 단숨에 뛰어넘고, 결국에는 비용이 많이 드는 물리 기반 시뮬레이션의 필요 자체를 아예 없애 줄 것이라고 주장한다.",
+      "structure": "· claim 뒤에 명사절 접속사 that이 생략됨(claim (that) the new tools will ~).\n· will leapfrog ~ and (will) eventually obviate ~: 조동사 will을 공유하는 동사 병렬.\n· obviate the need for ~: '~의 필요를 없애다' — 덩어리로 외울 것.\n· altogether: 문장 끝 부사로 '완전히, 아예'(all together '모두 함께'와 구별).",
+      "vocab_notes": [
+        { "word": "enthusiast", "ko": "열성 지지자, 애호가" },
+        { "word": "claim", "ko": "주장하다" },
+        { "word": "leapfrog", "ko": "단숨에 앞지르다, 건너뛰다" },
+        { "word": "traditional", "ko": "전통적인, 기존의" },
+        { "word": "method", "ko": "방법" },
+        { "word": "eventually", "ko": "결국, 마침내" },
+        { "word": "obviate", "ko": "(필요를) 미리 없애다" },
+        { "word": "the need for", "ko": "~의 필요" },
+        { "word": "costly", "ko": "비용이 많이 드는" },
+        { "word": "physics-based", "ko": "물리 기반의" },
+        { "word": "simulation", "ko": "시뮬레이션, 모의 실험" },
+        { "word": "altogether", "ko": "완전히, 아예" }
+      ]
+    },
+    {
+      "en": "Yet the models are, in a sense, parasitic: the historical record they learn from was itself reconstructed by the very physics models they are supposed to replace, and they remain least reliable for the record-breaking extremes that matter most.",
+      "ko": "그러나 이 모델들은 어떤 의미에서 기생적이다. 이들이 학습하는 과거 기록 자체가 바로 이들이 대체하기로 되어 있는 그 물리 모델들로 재구성된 것이며, 게다가 이들은 가장 중요한 기록적 극한 현상에서 여전히 신뢰도가 가장 낮다.",
+      "structure": "· in a sense: 삽입구 — '어떤 의미에서는'.\n· 콜론(:) 뒤가 왜 parasitic인지 이유를 설명한다.\n· the historical record (that) they learn from: 목적격 관계대명사 생략, 전치사 from이 문장 끝에 남음. the very physics models (that) they are supposed to replace도 같은 구조.\n· itself: 강조 용법의 재귀대명사 — '기록 그 자체가'.\n· the very + 명사: '바로 그 ~'(강조).\n· remain least reliable: 열등 최상급(least + 형용사) — '가장 덜 믿을 만한'.",
+      "vocab_notes": [
+        { "word": "yet", "ko": "그러나" },
+        { "word": "in a sense", "ko": "어떤 의미에서" },
+        { "word": "parasitic", "ko": "기생하는, 기생적인" },
+        { "word": "historical record", "ko": "과거 기록" },
+        { "word": "learn from", "ko": "~에서 배우다" },
+        { "word": "reconstruct", "ko": "재구성하다, 복원하다" },
+        { "word": "the very", "ko": "바로 그" },
+        { "word": "be supposed to", "ko": "~하기로 되어 있다" },
+        { "word": "replace", "ko": "대체하다" },
+        { "word": "remain", "ko": "여전히 ~이다" },
+        { "word": "reliable", "ko": "신뢰할 수 있는" },
+        { "word": "record-breaking", "ko": "기록적인, 기록을 깨는" },
+        { "word": "extreme", "ko": "극단적 현상, 극한 기상" },
+        { "word": "matter", "ko": "중요하다" }
+      ]
+    },
+    {
+      "en": "Should governments let their observation networks wither on the assumption that algorithms can fill the gaps, they may find that faster forecasts are not the same as better foresight.",
+      "ko": "만약 정부가 알고리즘이 공백을 메워 줄 것이라는 가정 아래 관측망이 시들어 가도록 내버려 둔다면, 더 빠른 예보가 더 나은 선견지명과 같지 않다는 사실을 깨닫게 될지도 모른다.",
+      "structure": "· Should governments let ~ = If governments should let ~: if를 생략하고 should를 앞으로 낸 가정법 도치(일어날 가능성이 낮거나 불확실한 미래 가정).\n· let + 목적어 + 동사원형: 사역동사 — 관측망이 시들도록(wither) 내버려 두다.\n· the assumption that ~: 동격의 that절 — assumption의 내용을 설명.\n· find that ~: '~임을 깨닫다'.\n· faster forecasts vs. better foresight: 비교급을 대구로 놓아 '속도'와 '내다보는 힘'을 대비.",
+      "vocab_notes": [
+        { "word": "should (도치)", "ko": "만약 ~한다면 (가정법 도치)" },
+        { "word": "let", "ko": "~하게 내버려 두다" },
+        { "word": "observation network", "ko": "관측망" },
+        { "word": "wither", "ko": "시들다, 쇠퇴하다" },
+        { "word": "on the assumption that", "ko": "~라는 가정 아래" },
+        { "word": "algorithm", "ko": "알고리즘" },
+        { "word": "fill the gaps", "ko": "공백을 메우다" },
+        { "word": "find", "ko": "깨닫다, 알게 되다" },
+        { "word": "not the same as", "ko": "~와 같지 않은" },
+        { "word": "foresight", "ko": "선견지명, 앞을 내다보는 힘" }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "headword": "meteorologist",
+      "pos": "n.",
+      "ko": "기상학자, 기상 예보관",
+      "example_en": "The meteorologist warned that the storm could intensify overnight.",
+      "example_ko": "기상학자는 폭풍이 밤사이 더 강해질 수 있다고 경고했다.",
+      "collocations": ["chief meteorologist", "TV meteorologist"],
+      "note": "어원: 그리스어 meteōros '하늘 높이 떠 있는 것' — 옛사람들에겐 비·바람·유성(meteor)이 모두 '하늘의 현상'이었기에 meteorology가 '유성학'이 아니라 '기상학'이 됐다.",
+      "family": [
+        { "word": "meteorology", "pos": "n.", "ko": "기상학" },
+        { "word": "meteorological", "pos": "a.", "ko": "기상의, 기상학의" },
+        { "word": "meteor", "pos": "n.", "ko": "유성, 별똥별 — 같은 뿌리지만 뜻이 갈라짐" }
+      ]
+    },
+    {
+      "headword": "turbulence",
+      "pos": "n.",
+      "ko": "난기류; (사회·시장의) 격동, 혼란",
+      "example_en": "Investors are bracing for further turbulence in global markets.",
+      "example_ko": "투자자들은 세계 시장의 추가 격동에 대비하고 있다.",
+      "collocations": ["severe turbulence", "market turbulence", "political turbulence"],
+      "note": "어원: turb-(휘젓다) — disturb(완전히 휘젓다=방해하다)·turbine(빙빙 도는 기계)과 같은 뿌리. 비행기 흔들림뿐 아니라 '시장·정치의 격동'이라는 비유로 시사에 자주 나온다.",
+      "family": [
+        { "word": "turbulent", "pos": "a.", "ko": "격동의, 요동치는" },
+        { "word": "disturb", "pos": "v.", "ko": "방해하다, 어지럽히다" }
+      ]
+    },
+    {
+      "headword": "deterministic",
+      "pos": "a.",
+      "ko": "결정론적인 (같은 입력이면 늘 같은 결과가 나오는)",
+      "example_en": "Traditional forecasts were deterministic, offering a single prediction of tomorrow's temperature.",
+      "example_ko": "기존 예보는 결정론적이어서 내일 기온에 대해 단 하나의 예측만 내놓았다.",
+      "collocations": ["deterministic model", "deterministic forecast"],
+      "note": "determine(결정하다)+-istic. 과학·IT에서 '결과가 하나로 정해진'이라는 뜻으로, '가능성의 분포'를 내는 probabilistic(확률적인)과 늘 짝으로 쓰인다.",
+      "family": [
+        { "word": "determine", "pos": "v.", "ko": "결정하다; 알아내다" },
+        { "word": "determinism", "pos": "n.", "ko": "결정론" },
+        { "word": "determination", "pos": "n.", "ko": "결심, 투지 — '결정론'과 뜻이 갈라짐에 주의" }
+      ],
+      "related": [
+        { "word": "probabilistic", "ko": "확률적인", "note": "반대 개념 — 하나의 답 대신 '비 올 확률 70%'처럼 가능성을 제시" }
+      ]
+    },
+    {
+      "headword": "probabilistic",
+      "pos": "a.",
+      "ko": "확률적인, 확률에 근거한",
+      "example_en": "A probabilistic forecast tells you not just what may happen but how confident the model is.",
+      "example_ko": "확률 예보는 무슨 일이 일어날지뿐 아니라 모델이 얼마나 확신하는지도 알려 준다.",
+      "collocations": ["probabilistic forecast", "probabilistic model"],
+      "note": "probable(그럴 법한) → probability(확률) → probabilistic(확률적인)으로 이어지는 파생 사슬로 외운다.",
+      "family": [
+        { "word": "probable", "pos": "a.", "ko": "그럴 듯한, 있을 법한" },
+        { "word": "probability", "pos": "n.", "ko": "확률; 개연성" }
+      ],
+      "related": [
+        { "word": "possible", "ko": "가능한", "note": "possible은 '가능은 한'(낮은 확률 포함), probable은 '그럴 가능성이 높은' — 확신의 정도가 다르다" }
+      ]
+    },
+    {
+      "headword": "granular",
+      "pos": "a.",
+      "ko": "세분화된, 세밀한",
+      "example_en": "The new system provides granular data on energy use in each building.",
+      "example_ko": "새 시스템은 건물별 에너지 사용에 관한 세분화된 데이터를 제공한다.",
+      "collocations": ["granular data", "granular detail", "get granular"],
+      "note": "grain(낟알)에서 왔다 — '알갱이 단위까지 쪼갠' → 데이터·분석이 세밀한. 회의 영어 \"Let's get granular\"(세부까지 파고들자)로 자주 쓰인다.",
+      "family": [
+        { "word": "grain", "pos": "n.", "ko": "낟알, 곡물; 결" },
+        { "word": "granule", "pos": "n.", "ko": "작은 알갱이" },
+        { "word": "granularity", "pos": "n.", "ko": "세분성, 세밀도" }
+      ]
+    },
+    {
+      "headword": "foresight",
+      "pos": "n.",
+      "ko": "선견지명, 앞을 내다보는 힘",
+      "example_en": "The city showed remarkable foresight in building flood defenses decades ago.",
+      "example_ko": "그 도시는 수십 년 전에 홍수 방어 시설을 지으며 놀라운 선견지명을 보여 주었다.",
+      "collocations": ["have the foresight to", "lack foresight"],
+      "note": "fore-(앞)+sight(봄). 반대편의 hindsight(뒤늦은 깨달음)와 한 문장으로 외우면 둘 다 남는다: \"In hindsight, they lacked foresight.\"(돌이켜 보니 그들은 선견지명이 없었다)",
+      "related": [
+        { "word": "hindsight", "ko": "뒤늦은 깨달음", "note": "hind-(뒤) — 일이 끝난 뒤에야 보이는 것" },
+        { "word": "forecast", "ko": "예보, 예측", "note": "같은 fore-(앞) 계열 — forecast는 구체적 예측, foresight는 내다보는 능력" }
+      ]
+    },
+    {
+      "headword": "lead time",
+      "pos": "n.",
+      "ko": "준비 기간, (주문~납품까지의) 소요 시간",
+      "example_en": "Better forecasts give emergency services more lead time to evacuate residents.",
+      "example_ko": "더 나은 예보는 비상 대응 기관에 주민을 대피시킬 시간을 더 벌어 준다.",
+      "collocations": ["longer lead time", "reduce lead times"],
+      "note": "lead[li:d]는 '앞서다' — 일이 닥치기 '앞서' 주어진 시간. 제조·물류(토익)에선 '주문부터 납품까지 걸리는 시간'. 금속 lead[led](납)와 발음이 다르니 주의.",
+      "related": [
+        { "word": "turnaround time", "ko": "처리 소요 시간", "note": "요청을 받아 처리·반환하기까지의 시간 — 토익에서 lead time과 함께 자주 나온다" }
+      ]
+    },
+    {
+      "headword": "sparse",
+      "pos": "a.",
+      "ko": "드문드문한, 희박한",
+      "example_en": "Weather stations are sparse across much of Africa, leaving large gaps in the data.",
+      "example_ko": "아프리카 상당 지역에는 기상 관측소가 드물어 데이터에 큰 공백이 생긴다.",
+      "collocations": ["sparse population", "sparse data", "sparsely populated"],
+      "note": "라틴어 spargere(흩뿌리다)에서 — '흩뿌린 듯 듬성듬성한'. disperse(흩어지다)와 같은 뿌리.",
+      "related": [
+        { "word": "scarce", "ko": "부족한, 드문", "note": "sparse는 '분포가 듬성듬성', scarce는 '양 자체가 모자라는' — 인구는 sparse, 자원은 scarce" }
+      ]
+    },
+    {
+      "headword": "parasitic",
+      "pos": "a.",
+      "ko": "기생하는; (남에게) 기생적인",
+      "example_en": "Critics called the platform parasitic, profiting from news it never paid to produce.",
+      "example_ko": "비평가들은 그 플랫폼이 제작비를 한 푼도 내지 않은 뉴스로 돈을 번다며 기생적이라고 했다.",
+      "collocations": ["parasitic relationship", "parasitic infection"],
+      "note": "어원: para-(옆)+sitos(음식) — '남의 식탁 옆에서 얻어먹는 자'가 parasite. 생물학을 넘어 '남의 노력에 빌붙어 이득을 보는'이라는 비판적 비유로 시사에 자주 쓰인다.",
+      "family": [
+        { "word": "parasite", "pos": "n.", "ko": "기생충, 기생 생물; 남에게 빌붙어 사는 사람" }
+      ],
+      "related": [
+        { "word": "symbiotic", "ko": "공생하는", "note": "반대 관계 — 서로 이득(symbiotic) vs 한쪽만 이득(parasitic)" }
+      ]
+    },
+    {
+      "headword": "harbinger",
+      "pos": "n.",
+      "ko": "전조, 조짐; 선구자",
+      "example_en": "Economists see the slump in factory orders as a harbinger of recession.",
+      "example_ko": "경제학자들은 공장 주문 급감을 경기 침체의 전조로 본다.",
+      "collocations": ["a harbinger of", "harbinger of doom"],
+      "note": "원래 '군대·왕족보다 먼저 가서 숙소(harbor)를 잡던 사람' — 앞서 와서 뒤에 올 것을 알리니 '전조'가 됐다. 나쁜 일의 조짐에 자주 쓴다.",
+      "related": [
+        { "word": "herald", "ko": "전조; 예고하다", "note": "herald는 명사·동사 모두 쓰이고, harbinger는 주로 명사 'a harbinger of ~' 형태" },
+        { "word": "omen", "ko": "징조", "note": "omen은 미신적·운명적 뉘앙스, harbinger는 실제 다가오는 변화의 신호" }
+      ]
+    },
+    {
+      "headword": "leapfrog",
+      "pos": "v.",
+      "ko": "단숨에 앞지르다, (단계를) 건너뛰다",
+      "example_en": "Many developing countries leapfrogged landlines and went straight to mobile phones.",
+      "example_ko": "많은 개발도상국이 유선 전화 단계를 건너뛰고 곧장 휴대전화로 넘어갔다.",
+      "collocations": ["leapfrog the competition", "leapfrog over"],
+      "note": "원래 앞사람 등을 짚고 개구리(frog)처럼 뛰어(leap) 넘는 놀이. 시사·경제에선 '중간 단계를 건너뛰고 앞선 자를 단숨에 추월하다'라는 뜻으로 쓰인다.",
+      "related": [
+        { "word": "overtake", "ko": "추월하다", "note": "overtake는 단순히 따라잡아 앞서는 것, leapfrog는 '단계를 건너뛰어' 앞서는 것" }
+      ]
+    },
+    {
+      "headword": "obviate",
+      "pos": "v.",
+      "ko": "(필요·문제를) 미리 없애다, 불필요하게 하다",
+      "example_en": "Online check-in obviates the need to queue at the airport counter.",
+      "example_ko": "온라인 체크인 덕분에 공항 카운터에 줄을 설 필요가 없어진다.",
+      "collocations": ["obviate the need for", "obviate the need to"],
+      "note": "obvious와 같은 뿌리(ob-(앞에)+via(길)) — obvious는 '길 앞에 놓여 눈에 띄는', obviate는 '길 앞의 장애물을 미리 치우다'. 거의 늘 obviate the need for/to 형태로 나온다.",
+      "related": [
+        { "word": "eliminate", "ko": "제거하다", "note": "eliminate는 이미 있는 것을 없애고, obviate는 생기기 전에 필요 자체를 없앤다" }
+      ]
+    },
+    {
+      "headword": "glean",
+      "pos": "v.",
+      "ko": "(정보를) 조금씩 모으다, 알아내다",
+      "example_en": "Investors tried to glean clues about future rate cuts from the central bank's statement.",
+      "example_ko": "투자자들은 중앙은행 성명에서 향후 금리 인하에 관한 단서를 찾아내려 애썼다.",
+      "collocations": ["glean information from", "glean insights"],
+      "note": "원래 추수 뒤 밭에 떨어진 이삭을 줍는 일(밀레의 그림 '이삭 줍는 사람들' The Gleaners). 그 이미지대로 '여기저기서 정보를 조금씩 주워 모으다' — glean A from B.",
+      "related": [
+        { "word": "gather", "ko": "모으다", "note": "gather는 일반적으로 모으는 것, glean은 흩어진 것을 힘들여 조금씩 모으는 것" }
+      ]
+    },
+    {
+      "headword": "wither",
+      "pos": "v.",
+      "ko": "시들다; (세력·관심이) 쇠퇴하다",
+      "example_en": "Without public funding, the rural bus network has slowly withered.",
+      "example_ko": "공공 재정 지원이 끊기자 농촌 버스망은 서서히 쇠퇴했다.",
+      "collocations": ["wither away", "withering criticism"],
+      "note": "weather(날씨)와 같은 뿌리 — 비바람에 노출돼 말라 간다. 식물뿐 아니라 산업·지원·희망이 시들 때도 쓴다. 단, withering criticism은 '시든 비판'이 아니라 '상대를 시들게 할 만큼 통렬한 비판'.",
+      "family": [
+        { "word": "withering", "pos": "a.", "ko": "통렬한, 위축시키는 — '시드는'이 아니라 '시들게 만드는'" }
+      ],
+      "related": [
+        { "word": "whither", "ko": "어디로(고어)", "note": "철자 혼동 주의 — 'Whither Europe?'(유럽은 어디로 가는가) 같은 칼럼 제목에 나온다" }
+      ]
+    },
+    {
+      "headword": "usurp",
+      "pos": "v.",
+      "ko": "(권력·자리를) 찬탈하다, 부당하게 빼앗다",
+      "example_en": "Some lawmakers fear that unelected regulators are usurping the role of parliament.",
+      "example_ko": "일부 의원들은 선출되지 않은 규제 당국이 의회의 역할을 빼앗고 있다고 우려한다.",
+      "collocations": ["usurp power", "usurp the role of"],
+      "note": "정당한 권리 없이 남의 자리·권한을 차지하는 것 — 단순히 take보다 '불법·부당'의 비난이 담긴다. 철자가 닮은 usury(고리대금)와 혼동 주의.",
+      "family": [
+        { "word": "usurper", "pos": "n.", "ko": "찬탈자" },
+        { "word": "usurpation", "pos": "n.", "ko": "찬탈, 강탈" }
+      ]
+    },
+    {
+      "headword": "hallmark",
+      "pos": "n.",
+      "ko": "특징, 전형적인 특질",
+      "example_en": "The cyberattack bore all the hallmarks of an organized criminal group.",
+      "example_ko": "그 사이버 공격은 조직적 범죄 집단의 특징을 고스란히 지니고 있었다.",
+      "collocations": ["bear the hallmarks of", "a hallmark of"],
+      "note": "원래 런던 금세공 조합 회관(Goldsmiths' Hall)이 귀금속 순도를 보증하며 찍던 각인 → '진짜임을 보여 주는 표시' → '대표적 특징'. bear the hallmarks of ~ 형태로 시사에 자주 나온다.",
+      "related": [
+        { "word": "trademark", "ko": "상표; 트레이드마크", "note": "trademark는 '그 사람 특유의 습관·스타일', hallmark는 '어떤 유형을 알아보게 하는 특징'" }
+      ]
+    },
+    {
+      "headword": "prognosis",
+      "pos": "n.",
+      "ko": "예후; (향후) 전망",
+      "example_en": "Analysts offered a gloomy prognosis for the housing market.",
+      "example_ko": "애널리스트들은 주택 시장에 대해 암울한 전망을 내놓았다.",
+      "collocations": ["a poor prognosis", "a gloomy prognosis"],
+      "note": "pro-(미리)+gnosis(앎) = '미리 앎'. diagnosis(dia-(꿰뚫어)+앎 = 진단)와 짝으로 외운다 — 진단은 '지금 무슨 병인지', 예후는 '앞으로 어떻게 될지'. 경제 전망에도 비유로 쓴다.",
+      "related": [
+        { "word": "diagnosis", "ko": "진단", "note": "현재 상태를 판정 vs prognosis는 앞날을 예측" }
+      ]
+    },
+    {
+      "headword": "foolproof",
+      "pos": "a.",
+      "ko": "실패할 염려가 없는, 누구나 쓸 수 있는",
+      "example_en": "No security system is foolproof, so regular audits are essential.",
+      "example_ko": "완벽한 보안 시스템은 없으므로 정기 점검이 필수적이다.",
+      "collocations": ["a foolproof plan", "foolproof method"],
+      "note": "-proof는 '~을 막는, ~에 견디는': waterproof(방수), bulletproof(방탄) → foolproof는 '바보(fool)가 써도 틀릴 수 없는'. 이 패턴만 알면 soundproof(방음)·childproof(아이가 못 여는)도 바로 읽힌다.",
+      "related": [
+        { "word": "waterproof", "ko": "방수의", "note": "같은 -proof(~에 견디는) 패턴" },
+        { "word": "childproof", "ko": "어린이가 열 수 없는", "note": "약병 뚜껑 등에 쓰는 같은 -proof 패턴" }
+      ]
+    }
+  ]
+}
