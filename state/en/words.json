@@ -5805,6 +5805,51 @@
     },
     "usurp": {
       "added_on": "2026-12-10"
+    },
+    "taboo": {
+      "added_on": "2026-12-11"
+    },
+    "bracket": {
+      "added_on": "2026-12-11"
+    },
+    "counteroffer": {
+      "added_on": "2026-12-11"
+    },
+    "headhunter": {
+      "added_on": "2026-12-11"
+    },
+    "egalitarian": {
+      "added_on": "2026-12-11"
+    },
+    "discriminatory": {
+      "added_on": "2026-12-11"
+    },
+    "retroactive": {
+      "added_on": "2026-12-11"
+    },
+    "rancor": {
+      "added_on": "2026-12-11"
+    },
+    "obfuscate": {
+      "added_on": "2026-12-11"
+    },
+    "inequity": {
+      "added_on": "2026-12-11"
+    },
+    "simmer": {
+      "added_on": "2026-12-11"
+    },
+    "mollify": {
+      "added_on": "2026-12-11"
+    },
+    "deduce": {
+      "added_on": "2026-12-11"
+    },
+    "unfold": {
+      "added_on": "2026-12-11"
+    },
+    "proclivity": {
+      "added_on": "2026-12-11"
     }
   }
 }
