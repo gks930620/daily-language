@@ -1,0 +1,333 @@
+{
+  "schema_version": 1,
+  "lang": "en",
+  "date": "2026-12-12",
+  "passage_note": "보건·과학 — '땅콩은 최대한 늦게'라던 육아 지침의 180도 전환, 늦출수록 오히려 알레르기가 늘었다는 역설과 조기 노출 권고의 단서(해설 기사)",
+  "sentences": [
+    {
+      "en": "For decades, pediatricians advised parents to keep peanuts away from infants entirely, reasoning that the later a child encountered a potential allergen, the less likely the immune system was to react against it.",
+      "ko": "수십 년 동안 소아과 의사들은 부모들에게 영아가 땅콩을 아예 접하지 못하게 하라고 권고했는데, 아이가 잠재적 알레르기 유발 물질을 늦게 접할수록 면역 체계가 그것에 거부 반응을 보일 가능성이 낮아진다고 판단했기 때문이다.",
+      "structure": "· advise + 목적어 + to부정사 = '~에게 …하라고 권고하다'.\n· keep A away from B = 'A를 B에게서 멀리 두다'.\n· reasoning that ~ : 분사구문(= and they reasoned that ~). 앞 절의 이유·근거를 덧붙인다.\n· the 비교급 ~, the 비교급 … : '~할수록 더 …하다'. the later a child encountered ~, the less likely the immune system was to ~.\n· be likely to부정사 = '~할 가능성이 있다' → the less likely ~ was to react.",
+      "vocab_notes": [
+        { "word": "for decades", "ko": "수십 년 동안" },
+        { "word": "pediatrician", "ko": "소아과 의사" },
+        { "word": "advise", "ko": "조언하다, 권고하다" },
+        { "word": "keep A away from B", "ko": "A를 B에게서 멀리 두다" },
+        { "word": "infant", "ko": "영아, 젖먹이" },
+        { "word": "entirely", "ko": "완전히, 전적으로" },
+        { "word": "reason", "ko": "추론하다, ~라고 판단하다" },
+        { "word": "encounter", "ko": "마주치다, 접하다" },
+        { "word": "potential", "ko": "잠재적인" },
+        { "word": "allergen", "ko": "알레르기 유발 물질" },
+        { "word": "immune system", "ko": "면역 체계" },
+        { "word": "react against", "ko": "~에 거부 반응을 보이다" }
+      ]
+    },
+    {
+      "en": "Yet over the same period, rates of peanut allergy in many Western countries roughly doubled, suggesting that the cautious advice may have been not merely ineffective but counterproductive.",
+      "ko": "그러나 같은 기간 동안 많은 서구 국가에서 땅콩 알레르기 발생률은 대략 두 배로 뛰었고, 이는 그 조심스러운 조언이 단지 효과가 없었던 것이 아니라 오히려 역효과를 낳았을 수 있음을 시사한다.",
+      "structure": "· suggesting that ~ : 앞 절 전체를 의미상 주어로 하는 분사구문(= which suggests that ~).\n· may have p.p. = '~했을지도 모른다'(과거에 대한 추측).\n· not merely A but B = 'A일 뿐 아니라 B'(= not only A but (also) B). 여기선 B(counterproductive)에 무게가 실린다.",
+      "vocab_notes": [
+        { "word": "yet", "ko": "그러나, 그런데도" },
+        { "word": "over the same period", "ko": "같은 기간에 걸쳐" },
+        { "word": "rate", "ko": "비율, 발생률" },
+        { "word": "peanut allergy", "ko": "땅콩 알레르기" },
+        { "word": "Western", "ko": "서구의" },
+        { "word": "roughly", "ko": "대략" },
+        { "word": "double", "ko": "두 배가 되다" },
+        { "word": "suggest", "ko": "시사하다, 암시하다" },
+        { "word": "cautious", "ko": "신중한, 조심스러운" },
+        { "word": "not merely", "ko": "단지 ~만이 아닌" },
+        { "word": "ineffective", "ko": "효과 없는" },
+        { "word": "counterproductive", "ko": "역효과를 낳는" }
+      ]
+    },
+    {
+      "en": "The turning point came in 2015, when a landmark trial that randomly assigned high-risk babies either to eat peanut products regularly or to avoid them altogether found that early exposure cut the incidence of allergy by more than 80 percent.",
+      "ko": "전환점은 2015년에 찾아왔다. 그해 고위험 아기들을 땅콩 식품을 정기적으로 먹는 집단과 아예 피하는 집단에 무작위로 배정한 획기적인 임상시험이, 조기 노출이 알레르기 발생률을 80퍼센트 넘게 줄인다는 사실을 밝혀낸 것이다.",
+      "structure": "· , when ~ : 관계부사 when의 계속적 용법(= and in that year ~).\n· 주어 a landmark trial을 관계대명사절 that randomly assigned ~ altogether가 길게 수식하고, 동사는 found이다 — 주어와 동사 사이가 멀다.\n· assign A to부정사 : 'A를 ~하도록 배정하다'. either to ~ or to ~ = '~하거나 혹은 ~하도록'(상관접속사로 병렬).\n· cut ~ by 수치 = '~만큼 줄이다'(by는 차이·증감 폭).",
+      "vocab_notes": [
+        { "word": "turning point", "ko": "전환점" },
+        { "word": "landmark", "ko": "획기적인, 기념비적인" },
+        { "word": "trial", "ko": "(임상)시험" },
+        { "word": "randomly", "ko": "무작위로" },
+        { "word": "assign", "ko": "배정하다, 할당하다" },
+        { "word": "high-risk", "ko": "고위험의" },
+        { "word": "regularly", "ko": "정기적으로, 규칙적으로" },
+        { "word": "avoid", "ko": "피하다" },
+        { "word": "altogether", "ko": "완전히, 아예" },
+        { "word": "early exposure", "ko": "조기 노출" },
+        { "word": "cut", "ko": "줄이다, 삭감하다" },
+        { "word": "incidence", "ko": "발생률, 발병률" }
+      ]
+    },
+    {
+      "en": "Health authorities swiftly performed an about-face, now recommending that most infants be introduced to peanut-containing foods as early as four to six months of age.",
+      "ko": "보건 당국은 재빨리 입장을 180도 바꿔, 이제는 대부분의 영아에게 이르면 생후 4~6개월부터 땅콩이 든 음식을 접하게 하라고 권고한다.",
+      "structure": "· now recommending that ~ : 분사구문(= and they now recommend that ~).\n· recommend that + 주어 + (should) 동사원형 : 요구·제안·권고 동사 뒤 that절의 당위의 should 생략 → most infants be introduced(동사원형 be).\n· introduce A to B = 'A에게 B를 처음 접하게 하다' → 수동태 A be introduced to B.\n· as early as + 시점 = '이르면 ~부터, 일찍이 ~에'.",
+      "vocab_notes": [
+        { "word": "health authorities", "ko": "보건 당국" },
+        { "word": "swiftly", "ko": "신속하게" },
+        { "word": "perform an about-face", "ko": "(입장을) 180도 바꾸다" },
+        { "word": "recommend", "ko": "권고하다, 추천하다" },
+        { "word": "introduce A to B", "ko": "A에게 B를 처음 접하게 하다" },
+        { "word": "peanut-containing", "ko": "땅콩이 들어간" },
+        { "word": "as early as", "ko": "이르면 ~부터" },
+        { "word": "months of age", "ko": "생후 ~개월" }
+      ]
+    },
+    {
+      "en": "Still, researchers caution that the new guidance is no license for improvisation: babies with severe eczema should be assessed by a doctor first, and whole nuts remain a choking hazard for toddlers.",
+      "ko": "그렇다고 해도 연구자들은 새 지침이 제멋대로 해도 된다는 허가는 아니라고 경고한다. 심한 습진이 있는 아기는 먼저 의사의 진찰을 받아야 하고, 통땅콩은 걸음마기 아이에게 여전히 질식 위험이 있다.",
+      "structure": "· caution that ~ : caution이 동사로 쓰여 '~라고 경고하다'.\n· be no license for ~ : no가 명사 앞에서 '결코 ~이 아니다'라는 강한 부정(= is not a license at all).\n· 콜론(:) 뒤는 앞 문장의 구체적 내용·예시를 풀어 준다.\n· should be p.p. = 조동사 + 수동태('~되어야 한다').\n· remain + 명사 보어 = '여전히 ~이다'(2형식).",
+      "vocab_notes": [
+        { "word": "still", "ko": "그렇더라도, 그럼에도" },
+        { "word": "caution", "ko": "경고하다, 주의를 주다" },
+        { "word": "guidance", "ko": "지침, 안내" },
+        { "word": "license", "ko": "허가, 면허; (제멋대로 해도 되는) 자유" },
+        { "word": "improvisation", "ko": "즉흥적으로 하기, 임기응변" },
+        { "word": "severe", "ko": "심한, 극심한" },
+        { "word": "eczema", "ko": "습진" },
+        { "word": "assess", "ko": "평가하다, 진단하다" },
+        { "word": "whole nut", "ko": "(갈지 않은) 통견과" },
+        { "word": "remain", "ko": "여전히 ~이다" },
+        { "word": "choking hazard", "ko": "질식 위험" },
+        { "word": "toddler", "ko": "걸음마기 아이(1~3세)" }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "headword": "allergen",
+      "pos": "n.",
+      "ko": "알레르기 유발 물질",
+      "example_en": "The label must clearly list every major allergen, including milk, eggs, and tree nuts.",
+      "example_ko": "라벨에는 우유, 달걀, 견과류를 포함한 모든 주요 알레르기 유발 물질을 명확히 표시해야 한다.",
+      "collocations": ["common allergen", "food allergen"],
+      "note": "-gen은 '만들어 내는 것' — allergen(알레르기를 만드는 것), pathogen(병을 만드는 것=병원체), carcinogen(암을 만드는 것=발암물질). 접미사 하나로 세 단어가 풀린다.",
+      "family": [
+        { "word": "allergy", "pos": "n.", "ko": "알레르기" },
+        { "word": "allergic", "pos": "a.", "ko": "알레르기가 있는 — allergic to ~" }
+      ],
+      "related": [
+        { "word": "carcinogen", "ko": "발암물질", "note": "같은 -gen 계열 — '암(carcino)을 만드는 것'" }
+      ]
+    },
+    {
+      "headword": "anaphylaxis",
+      "pos": "n.",
+      "ko": "아나필락시스(급성 중증 알레르기 반응)",
+      "example_en": "Restaurant staff were trained to recognize the signs of anaphylaxis and use an epinephrine injector.",
+      "example_ko": "식당 직원들은 아나필락시스 징후를 알아보고 에피네프린 주사기를 사용하도록 교육받았다.",
+      "collocations": ["go into anaphylaxis", "anaphylactic shock"],
+      "note": "어원: ana-(거꾸로)+phylaxis(보호) — 몸을 '보호'해야 할 면역이 '거꾸로' 몸을 공격하는 반응. 기사에서는 형용사형 anaphylactic shock(아나필락시스 쇼크)으로 많이 보인다.",
+      "family": [
+        { "word": "anaphylactic", "pos": "a.", "ko": "아나필락시스의" }
+      ]
+    },
+    {
+      "headword": "infancy",
+      "pos": "n.",
+      "ko": "유아기; (기술·산업의) 초창기",
+      "example_en": "The market for lab-grown meat is still in its infancy.",
+      "example_ko": "배양육 시장은 아직 초기 단계에 있다.",
+      "collocations": ["in its infancy", "from infancy"],
+      "note": "어원: in-(못 하는)+fant(말하다) — '아직 말을 못 하는 시기'. 시사 글에서는 아기보다 'in its infancy(아직 걸음마 단계)'처럼 기술·산업의 초창기를 가리키는 비유로 더 자주 쓴다.",
+      "family": [
+        { "word": "infant", "pos": "n.", "ko": "영아, 젖먹이" },
+        { "word": "infantile", "pos": "a.", "ko": "유치한 — '아기 같은'이 비하로 바뀜" }
+      ]
+    },
+    {
+      "headword": "wean",
+      "pos": "v.",
+      "ko": "젖을 떼다; (의존하던 것을) 서서히 끊게 하다",
+      "example_en": "The government hopes to wean the economy off cheap imported energy within a decade.",
+      "example_ko": "정부는 10년 안에 경제가 값싼 수입 에너지에 의존하는 것을 서서히 끊게 하기를 바란다.",
+      "collocations": ["wean A off B", "be weaned on"],
+      "note": "전치사 하나로 뜻이 정반대: wean off(서서히 끊다) vs be weaned on(~을 먹고 자라다=어릴 때부터 익숙하다). 'a generation weaned on smartphones'는 '스마트폰을 끊은 세대'가 아니라 '스마트폰과 함께 자란 세대'."
+    },
+    {
+      "headword": "pediatrician",
+      "pos": "n.",
+      "ko": "소아과 의사",
+      "example_en": "Parents should consult a pediatrician before giving any medication to a newborn.",
+      "example_ko": "부모는 신생아에게 약을 먹이기 전에 소아과 의사와 상담해야 한다.",
+      "collocations": ["see a pediatrician", "consult a pediatrician"],
+      "note": "어원: ped-(아이)+iatr(치료)+-ician(전문가). psychiatrist(정신+치료)·geriatric(노인+치료)과 같은 -iatr- 뿌리. 단 pedestrian의 ped-는 '발'이라 전혀 다른 뿌리다.",
+      "family": [
+        { "word": "pediatrics", "pos": "n.", "ko": "소아과(학)" },
+        { "word": "pediatric", "pos": "a.", "ko": "소아과의" }
+      ],
+      "related": [
+        { "word": "geriatric", "ko": "노인 의학의", "note": "같은 -iatr(치료) 계열 — 대상만 아이 ↔ 노인" }
+      ]
+    },
+    {
+      "headword": "hygiene",
+      "pos": "n.",
+      "ko": "위생",
+      "example_en": "Poor hygiene in the kitchen led to a food poisoning outbreak at the hotel.",
+      "example_ko": "주방의 열악한 위생 상태가 그 호텔의 식중독 집단 발생으로 이어졌다.",
+      "collocations": ["personal hygiene", "sleep hygiene", "hygiene hypothesis"],
+      "note": "그리스 건강의 여신 Hygieia에서 온 말. '위생 가설(hygiene hypothesis)' = 너무 깨끗한 환경이 면역계의 '훈련'을 막아 알레르기를 늘린다는 이론 — 오늘 문단의 배경 지식이다.",
+      "family": [
+        { "word": "hygienic", "pos": "a.", "ko": "위생적인" },
+        { "word": "unhygienic", "pos": "a.", "ko": "비위생적인" }
+      ]
+    },
+    {
+      "headword": "counterproductive",
+      "pos": "a.",
+      "ko": "역효과를 낳는",
+      "example_en": "Cutting the training budget proved counterproductive, as error rates soared.",
+      "example_ko": "교육 예산 삭감은 오류율이 치솟으면서 역효과를 낳은 것으로 드러났다.",
+      "collocations": ["prove counterproductive", "be counterproductive to"],
+      "note": "counter-(반대로)+productive(결과를 내는) — 원하는 결과의 '반대'를 만들어 낸다. 같은 counter-가 붙은 counterintuitive(직관에 반하는)와 헷갈리기 쉽다.",
+      "related": [
+        { "word": "counterintuitive", "ko": "직관에 반하는", "note": "결과가 아니라 '예상·상식'과 반대라는 뜻 — 역효과와는 다르다" },
+        { "word": "backfire", "ko": "역효과를 내다", "note": "같은 뜻의 동사 — The plan backfired = The plan proved counterproductive" }
+      ]
+    },
+    {
+      "headword": "about-face",
+      "pos": "n.",
+      "ko": "(태도·정책의) 180도 전환",
+      "example_en": "The company's sudden about-face on remote work angered many employees.",
+      "example_ko": "재택근무에 대한 회사의 갑작스러운 입장 번복은 많은 직원들을 화나게 했다.",
+      "collocations": ["do an about-face", "a complete about-face"],
+      "note": "원래 군대 구령 '뒤로 돌아!(About face!)' — 몸을 정반대로 돌리듯 입장을 뒤집는 것. 같은 뜻으로 U-turn, 격식체 volte-face.",
+      "related": [
+        { "word": "U-turn", "ko": "유턴; 정책 번복", "note": "거의 동의어, 정치 기사에서 흔함" },
+        { "word": "flip-flop", "ko": "오락가락하다", "note": "줏대 없이 입장을 자꾸 바꾼다는 비난조 — about-face는 한 번의 큰 전환" }
+      ]
+    },
+    {
+      "headword": "conventional wisdom",
+      "pos": "n.",
+      "ko": "통념, 일반적인 믿음",
+      "example_en": "Contrary to conventional wisdom, renting can be cheaper than buying in many cities.",
+      "example_ko": "통념과 달리, 많은 도시에서는 집을 사는 것보다 빌리는 것이 더 쌀 수 있다.",
+      "collocations": ["challenge conventional wisdom", "contrary to conventional wisdom"],
+      "note": "wisdom이 들어가도 칭찬이 아니다 — 시사 글에서 이 표현이 나오면 대개 바로 뒤에서 '그런데 사실은…'으로 뒤집힌다. 반박이 온다는 신호어로 읽어라.",
+      "family": [
+        { "word": "convention", "pos": "n.", "ko": "관습; 협약; 대회" },
+        { "word": "conventional", "pos": "a.", "ko": "관습적인, 재래식의" }
+      ]
+    },
+    {
+      "headword": "randomize",
+      "pos": "v.",
+      "ko": "무작위로 배정하다",
+      "example_en": "Participants were randomized into two groups, one receiving the drug and the other a placebo.",
+      "example_ko": "참가자들은 무작위로 두 집단에 배정되어 한쪽은 약을, 다른 쪽은 위약을 받았다.",
+      "collocations": ["randomized controlled trial", "be randomized to"],
+      "note": "randomized controlled trial(RCT, 무작위 대조 시험)은 의학 연구에서 가장 강한 근거로 친다. 기사에 이 말이 나오면 근거가 탄탄하다는 뜻이고, observational study(관찰 연구)는 한 단계 약하다.",
+      "family": [
+        { "word": "random", "pos": "a.", "ko": "무작위의" },
+        { "word": "randomly", "pos": "ad.", "ko": "무작위로" }
+      ]
+    },
+    {
+      "headword": "overprotective",
+      "pos": "a.",
+      "ko": "과잉보호하는",
+      "example_en": "Some experts argue that overprotective parenting leaves children less able to cope with setbacks.",
+      "example_ko": "일부 전문가들은 과잉보호 양육이 아이들을 좌절에 덜 대처할 수 있게 만든다고 주장한다.",
+      "collocations": ["overprotective parents", "overprotective parenting"],
+      "note": "over-는 '지나치게' — overcautious·overconfident·overreact처럼 좋은 성질도 over-가 붙으면 비판이 된다.",
+      "family": [
+        { "word": "protect", "pos": "v.", "ko": "보호하다" },
+        { "word": "protective", "pos": "a.", "ko": "보호하는; 감싸는" }
+      ]
+    },
+    {
+      "headword": "heighten",
+      "pos": "v.",
+      "ko": "높이다, 고조시키다",
+      "example_en": "The recall has heightened concerns about the safety of imported baby food.",
+      "example_ko": "이번 리콜로 수입 이유식의 안전성에 대한 우려가 커졌다.",
+      "collocations": ["heighten awareness", "heighten tensions", "heightened risk"],
+      "note": "height(높이)+-en(~하게 만들다). 물리적 높이보다 긴장·우려·위험의 '강도'를 키운다는 추상적 의미로 주로 쓴다. 같은 -en 동사: widen, deepen, strengthen.",
+      "related": [
+        { "word": "elevate", "ko": "높이다, 승격시키다", "note": "elevate는 지위·수준을 올리고, heighten은 감정·긴장의 강도를 키운다" }
+      ]
+    },
+    {
+      "headword": "resurgence",
+      "pos": "n.",
+      "ko": "부활, 재유행, 재기",
+      "example_en": "Health officials are worried about a resurgence of measles in areas with low vaccination rates.",
+      "example_ko": "보건 당국자들은 백신 접종률이 낮은 지역에서 홍역이 다시 유행할까 우려하고 있다.",
+      "collocations": ["a resurgence of", "enjoy a resurgence"],
+      "note": "re-(다시)+surge(솟구치다) — 한동안 잠잠하던 것이 다시 솟는 것. 이미 아는 surge(급증)에 re-만 붙이면 된다.",
+      "family": [
+        { "word": "resurgent", "pos": "a.", "ko": "다시 일어나는, 재기하는" }
+      ],
+      "related": [
+        { "word": "revival", "ko": "부활, 재상연", "note": "문화·유행의 부활에 중립적으로 쓰이고, resurgence는 질병·폭력 등 반갑지 않은 것의 재발에도 잘 쓴다" }
+      ]
+    },
+    {
+      "headword": "jettison",
+      "pos": "v.",
+      "ko": "(불필요한 것을) 버리다, 폐기하다",
+      "example_en": "The new CEO jettisoned several unprofitable product lines.",
+      "example_ko": "새 최고경영자는 수익이 나지 않는 제품군 여러 개를 정리했다.",
+      "collocations": ["jettison a plan", "jettison cargo"],
+      "note": "원래 배·비행기가 무게를 줄이려 화물을 밖으로 '던져 버리는' 것(jet = 던지다·분출하다). 비유로 계획·원칙·사업부를 과감히 내버릴 때 쓴다.",
+      "related": [
+        { "word": "discard", "ko": "버리다", "note": "일반적인 '버리다' — jettison은 짐을 덜기 위해 과감히 내던지는 뉘앙스" }
+      ]
+    },
+    {
+      "headword": "uncharted",
+      "pos": "a.",
+      "ko": "미지의, 지도에 없는",
+      "example_en": "With interest rates at record lows, central banks entered uncharted territory.",
+      "example_ko": "금리가 사상 최저 수준이 되면서 중앙은행들은 미지의 영역에 들어섰다.",
+      "collocations": ["uncharted territory", "uncharted waters"],
+      "note": "chart는 '해도(바다 지도)' — 아직 해도에 그려지지 않은 바다. 'uncharted territory/waters'가 거의 세트로 '전례 없는 상황'을 뜻한다.",
+      "related": [
+        { "word": "unprecedented", "ko": "전례 없는", "note": "같은 상황을 형용하지만 uncharted는 '앞길을 모른다'는 불확실성에 초점" }
+      ]
+    },
+    {
+      "headword": "recant",
+      "pos": "v.",
+      "ko": "(주장·증언을) 철회하다",
+      "example_en": "The key witness later recanted, claiming he had been pressured by police.",
+      "example_ko": "핵심 증인은 나중에 경찰의 압박을 받았다며 증언을 철회했다.",
+      "collocations": ["recant testimony", "recant a confession"],
+      "note": "re-(거꾸로)+cant(노래하다, chant와 같은 뿌리) — 했던 말을 '거꾸로 노래한다' = 공개적으로 취소. 신념·증언·자백을 뒤집을 때 쓴다.",
+      "related": [
+        { "word": "retract", "ko": "철회하다", "note": "retract는 기사·발언·제안 철회에 두루, recant는 신념·증언 철회에 특화" }
+      ]
+    },
+    {
+      "headword": "proviso",
+      "pos": "n.",
+      "ko": "단서, 조건",
+      "example_en": "The loan was approved with the proviso that the company cut its debt within two years.",
+      "example_ko": "대출은 회사가 2년 안에 부채를 줄인다는 단서 조건으로 승인되었다.",
+      "collocations": ["with the proviso that"],
+      "note": "provide와 같은 뿌리 — 'provided that(~라는 조건으로)'와 묶어 외우면 쉽다. proviso = 계약서 속 'provided that' 조항. 뒤의 that절에는 원형(cut)이나 should가 오기도 한다.",
+      "related": [
+        { "word": "provision", "ko": "공급; (법·계약의) 조항", "note": "provision은 조항 일반, proviso는 '조건을 거는' 단서 조항" },
+        { "word": "caveat", "ko": "단서, 경고", "note": "caveat는 '주의할 점', proviso는 '지켜야 할 조건'" }
+      ]
+    },
+    {
+      "headword": "mainstream",
+      "pos": "n./a.",
+      "ko": "주류(의)",
+      "example_en": "Remote work has moved from a niche perk into the mainstream.",
+      "example_ko": "재택근무는 일부만 누리던 혜택에서 주류로 자리 잡았다.",
+      "collocations": ["mainstream media", "go mainstream"],
+      "note": "main(주된)+stream(물줄기) — 큰 강의 본류. 'go mainstream(대중화되다)'은 IT·문화 기사 단골 표현이고, 반대말은 fringe(비주류, 변두리).",
+      "related": [
+        { "word": "fringe", "ko": "비주류(의), 주변부", "note": "mainstream의 반대 — fringe group(비주류 집단)" }
+      ]
+    }
+  ]
+}
