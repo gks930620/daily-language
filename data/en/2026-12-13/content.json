@@ -1,0 +1,349 @@
+{
+  "schema_version": 1,
+  "lang": "en",
+  "date": "2026-12-13",
+  "passage_note": "환경·생태 — 옥상마다 벌통을 놓는 '도시 양봉' 붐, 꿀벌을 살린다는 선의가 오히려 야생벌의 먹이를 빼앗는다는 역설과 '벌통 대신 꽃을 심으라'는 제안(해설 기사)",
+  "sentences": [
+    {
+      "en": "Rooftop hives have become a fashionable emblem of urban sustainability, with corporate headquarters and luxury hotels alike installing colonies of honeybees to burnish their green credentials.",
+      "ko": "옥상 벌통은 도시 지속가능성의 유행하는 상징이 되었고, 기업 본사와 고급 호텔 할 것 없이 친환경 이미지를 빛내려고 꿀벌 군집을 들여놓고 있다.",
+      "structure": "· with + 목적어(corporate headquarters and luxury hotels) + 현재분사(installing) : 부대상황 'with 구문' — '~가 ~하면서/~하는 가운데'.\n· A and B alike : 'A든 B든 똑같이' — alike가 앞의 명사 둘을 묶어 강조한다.\n· to burnish ~ : to부정사의 부사적 용법(목적) — '~을 빛내기 위해'.",
+      "vocab_notes": [
+        { "word": "rooftop", "ko": "옥상" },
+        { "word": "hive", "ko": "벌통, 벌집" },
+        { "word": "fashionable", "ko": "유행하는" },
+        { "word": "emblem", "ko": "상징, 표상" },
+        { "word": "urban", "ko": "도시의" },
+        { "word": "sustainability", "ko": "지속가능성" },
+        { "word": "corporate headquarters", "ko": "기업 본사" },
+        { "word": "luxury", "ko": "고급의, 호화로운" },
+        { "word": "alike", "ko": "똑같이, 둘 다" },
+        { "word": "install", "ko": "설치하다" },
+        { "word": "colony", "ko": "(벌·개미 등의) 군집, 집단" },
+        { "word": "honeybee", "ko": "꿀벌" },
+        { "word": "burnish", "ko": "(평판·이미지를) 빛내다, 윤을 내다" },
+        { "word": "green credentials", "ko": "친환경 이미지(자격·실적)" }
+      ]
+    },
+    {
+      "en": "Yet ecologists warn that this well-meaning trend may be quietly harming the very insects it purports to help, because the honeybee is, in effect, a domesticated farm animal rather than an endangered wild species.",
+      "ko": "그러나 생태학자들은 이 선의의 유행이 바로 그것이 돕는다고 내세우는 곤충들을 조용히 해치고 있을지도 모른다고 경고한다. 꿀벌은 사실상 멸종 위기의 야생종이 아니라 사람이 길들인 가축이기 때문이다.",
+      "structure": "· may be quietly harming : 조동사 + 진행형(be -ing) — '지금 ~하고 있을지도 모른다'(현재 진행 중인 일에 대한 추측).\n· the very insects (that) it purports to help : 목적격 관계대명사 생략. help의 목적어가 선행사 the very insects. the very = '바로 그'(강조).\n· is, in effect, a ~ : 삽입구 in effect가 be동사와 보어 사이에 끼어 있다.\n· A rather than B : 'B라기보다 A' — 꿀벌의 정체를 대조로 정의.",
+      "vocab_notes": [
+        { "word": "ecologist", "ko": "생태학자" },
+        { "word": "warn", "ko": "경고하다" },
+        { "word": "well-meaning", "ko": "선의의, 좋은 뜻에서 나온" },
+        { "word": "trend", "ko": "유행, 추세" },
+        { "word": "quietly", "ko": "조용히, 소리 없이" },
+        { "word": "harm", "ko": "해치다" },
+        { "word": "the very", "ko": "바로 그" },
+        { "word": "insect", "ko": "곤충" },
+        { "word": "purport", "ko": "(사실이 아닐 수도 있는 것을) ~한다고 주장하다, 내세우다" },
+        { "word": "in effect", "ko": "사실상, 실질적으로" },
+        { "word": "domesticate", "ko": "(동물을) 길들이다, 가축화하다" },
+        { "word": "farm animal", "ko": "가축" },
+        { "word": "endangered", "ko": "멸종 위기에 처한" },
+        { "word": "wild species", "ko": "야생종" }
+      ]
+    },
+    {
+      "en": "A single hive can contain tens of thousands of workers, which fan out across the city and hoover up nectar and pollen that hundreds of species of solitary wild bees depend on to survive.",
+      "ko": "벌통 하나에는 일벌이 수만 마리 들어 있을 수 있는데, 이들은 도시 곳곳으로 흩어져 수백 종의 단독성 야생벌이 살아남기 위해 의존하는 꿀과 꽃가루를 싹쓸이한다.",
+      "structure": "· , which fan out ~ : 계속적 용법의 관계대명사 which — 선행사 workers를 받아 '그리고 그들은 ~'으로 풀어 읽는다.\n· nectar and pollen that ~ depend on : 목적격 관계대명사 that. 전치사 on의 목적어가 선행사(nectar and pollen)이므로 depend on 뒤가 비어 있다.\n· to survive : to부정사의 부사적 용법(목적) — '살아남기 위해'.",
+      "vocab_notes": [
+        { "word": "single", "ko": "단 하나의" },
+        { "word": "contain", "ko": "담다, 포함하다" },
+        { "word": "tens of thousands of", "ko": "수만의" },
+        { "word": "worker", "ko": "일벌(일하는 벌)" },
+        { "word": "fan out", "ko": "부채꼴로 흩어지다, 사방으로 퍼지다" },
+        { "word": "hoover up", "ko": "(진공청소기처럼) 싹 쓸어 담다, 독차지하다" },
+        { "word": "nectar", "ko": "(꽃의) 꿀, 화밀" },
+        { "word": "pollen", "ko": "꽃가루" },
+        { "word": "species", "ko": "(생물의) 종" },
+        { "word": "solitary", "ko": "단독 생활을 하는, 혼자의" },
+        { "word": "depend on", "ko": "~에 의존하다" },
+        { "word": "survive", "ko": "살아남다" }
+      ]
+    },
+    {
+      "en": "In some European capitals, researchers have found that hive density now exceeds what local flowers can sustain, and that wild pollinators tend to dwindle in neighborhoods where hives are most concentrated.",
+      "ko": "유럽의 일부 수도에서 연구자들은 벌통 밀도가 이제 그 지역 꽃들이 감당할 수 있는 수준을 넘어섰으며, 벌통이 가장 밀집한 동네일수록 야생 꽃가루 매개 곤충이 줄어드는 경향이 있다는 사실을 발견했다.",
+      "structure": "· have found that A, and that B : 명사절 that절 두 개가 and로 병렬 — 두 번째 that을 생략하지 않아 '발견한 내용이 둘'임이 분명해진다.\n· what local flowers can sustain : 선행사를 포함한 관계대명사 what — '지역 꽃들이 감당할 수 있는 것(수준)'. exceeds의 목적어.\n· neighborhoods where ~ : 관계부사 where가 장소 선행사 neighborhoods를 수식.",
+      "vocab_notes": [
+        { "word": "capital", "ko": "수도" },
+        { "word": "researcher", "ko": "연구자" },
+        { "word": "density", "ko": "밀도" },
+        { "word": "exceed", "ko": "넘어서다, 초과하다" },
+        { "word": "local", "ko": "그 지역의" },
+        { "word": "sustain", "ko": "(생명·활동을) 지탱하다, 먹여 살리다" },
+        { "word": "pollinator", "ko": "꽃가루 매개자(벌·나비 등)" },
+        { "word": "tend to", "ko": "~하는 경향이 있다" },
+        { "word": "dwindle", "ko": "점점 줄어들다" },
+        { "word": "neighborhood", "ko": "동네, 지역" },
+        { "word": "concentrated", "ko": "밀집한, 집중된" }
+      ]
+    },
+    {
+      "en": "Conservationists therefore argue that anyone genuinely eager to help bees should plant native flowers and leave patches of bare ground for nesting, rather than adding yet another hive to an already crowded skyline.",
+      "ko": "그래서 보전 활동가들은 진심으로 벌을 돕고 싶은 사람이라면 이미 붐비는 스카이라인에 벌통을 또 하나 보태기보다는, 토종 꽃을 심고 둥지를 틀 수 있도록 맨땅을 군데군데 남겨 두어야 한다고 주장한다.",
+      "structure": "· anyone (who is) genuinely eager to help bees : 형용사구 후치수식 — 주격 관계대명사 + be동사가 생략된 형태로 보면 쉽다. that절의 주어 전체.\n· should plant ~ and leave ~ : 조동사 should 뒤 동사원형 두 개가 병렬.\n· rather than adding ~ : rather than + 동명사 — '~하기보다는'. yet another = '또 하나의'(질린다는 뉘앙스의 강조).",
+      "vocab_notes": [
+        { "word": "conservationist", "ko": "(자연) 보전 활동가" },
+        { "word": "therefore", "ko": "그러므로, 그래서" },
+        { "word": "argue", "ko": "주장하다" },
+        { "word": "genuinely", "ko": "진심으로, 진정으로" },
+        { "word": "eager to", "ko": "~하기를 간절히 바라는" },
+        { "word": "plant", "ko": "(식물을) 심다" },
+        { "word": "native", "ko": "토종의, 자생의" },
+        { "word": "patch", "ko": "(땅의) 작은 구획, 한 뙈기" },
+        { "word": "bare ground", "ko": "(풀 없는) 맨땅" },
+        { "word": "nesting", "ko": "둥지 틀기" },
+        { "word": "yet another", "ko": "또 하나의" },
+        { "word": "crowded", "ko": "붐비는, 혼잡한" },
+        { "word": "skyline", "ko": "(건물들이 그리는) 하늘 윤곽선, 스카이라인" }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "headword": "forage",
+      "pos": "v. / n.",
+      "ko": "(먹이를) 찾아다니다; 꼴, 사료",
+      "example_en": "Honeybees may forage up to five kilometers from the hive when nearby flowers run short.",
+      "example_ko": "주변 꽃이 부족해지면 꿀벌은 벌통에서 5킬로미터까지 먹이를 찾아다니기도 한다.",
+      "collocations": ["forage for food", "foraging range"],
+      "note": "어원: 옛 프랑스어 fourrage(마초, 말 먹이) — 원래 '말 먹일 풀을 구하러 다니다'. 지금은 동물이 먹이를 찾는 것은 물론 사람이 '뒤져서 찾아내다'(forage for snacks in the fridge)에도 쓴다.",
+      "related": [
+        { "word": "scavenge", "ko": "(남이 버린 것을) 뒤지다", "note": "forage는 자연에서 먹이를 '찾아다니는' 것, scavenge는 쓰레기·사체처럼 남은 것을 '뒤지는' 것" }
+      ]
+    },
+    {
+      "headword": "nectar",
+      "pos": "n.",
+      "ko": "(꽃의) 꿀, 화밀",
+      "example_en": "Bees convert nectar into honey by evaporating most of its water.",
+      "example_ko": "벌은 화밀의 수분 대부분을 증발시켜 꿀로 바꾼다.",
+      "collocations": ["collect nectar", "nectar-rich flowers"],
+      "note": "nectar는 꽃이 내는 '원료 즙', honey는 벌이 가공한 '완제품'이다. 그리스 신화에서 신들이 마시던 불로장생의 음료(넥타르)에서 온 말이라 '감로, 아주 맛있는 음료'라는 비유로도 쓰인다.",
+      "related": [
+        { "word": "honey", "ko": "꿀", "note": "nectar(꽃의 즙)를 벌이 저장·농축한 결과물 — 둘을 혼동하지 말 것" }
+      ]
+    },
+    {
+      "headword": "apiary",
+      "pos": "n.",
+      "ko": "양봉장",
+      "example_en": "The hotel maintains a small apiary on its roof and serves the honey at breakfast.",
+      "example_ko": "그 호텔은 옥상에 작은 양봉장을 운영하며 그 꿀을 조식에 낸다.",
+      "collocations": ["urban apiary", "commercial apiary"],
+      "note": "어원: 라틴어 apis(벌) + -ary(장소). library(책의 장소)·aviary(새장, avis=새)와 같은 -ary 패턴 — aviary와 철자가 비슷해 헷갈리니 apis=벌로 기억.",
+      "family": [
+        { "word": "apiculture", "pos": "n.", "ko": "양봉(업)" },
+        { "word": "apiarist", "pos": "n.", "ko": "양봉가(= beekeeper)" }
+      ],
+      "related": [
+        { "word": "aviary", "ko": "(큰) 새장, 조류 사육장", "note": "avi-(새) vs api-(벌) — 한 글자 차이로 뜻이 완전히 다르다" }
+      ]
+    },
+    {
+      "headword": "domesticate",
+      "pos": "v.",
+      "ko": "(동물·식물을) 길들이다, 가축화·작물화하다",
+      "example_en": "Wolves were domesticated into dogs thousands of years before the first farms appeared.",
+      "example_ko": "늑대는 최초의 농경이 나타나기 수천 년 전에 개로 길들여졌다.",
+      "collocations": ["domesticated animals", "domesticate crops"],
+      "note": "어원: 라틴어 domus(집) — '집 안으로 들인다'. domestic이 '국내의'(domestic flights)와 '가정의'(domestic violence) 두 뜻인 것도 '집=우리 안쪽'이라는 같은 그림이다.",
+      "family": [
+        { "word": "domestic", "pos": "a.", "ko": "국내의; 가정의; (동물이) 길든" },
+        { "word": "domestication", "pos": "n.", "ko": "가축화, 작물화" }
+      ],
+      "related": [
+        { "word": "tame", "ko": "길들이다; 길든", "note": "tame은 개체 하나를 사람에게 익숙하게 하는 것, domesticate는 종 전체를 대대로 사육해 바꾸는 것" }
+      ]
+    },
+    {
+      "headword": "emblem",
+      "pos": "n.",
+      "ko": "상징, 표상; 문장(紋章)",
+      "example_en": "For many, the electric car has become an emblem of the green transition.",
+      "example_ko": "많은 이들에게 전기차는 친환경 전환의 상징이 되었다.",
+      "collocations": ["an emblem of", "national emblem"],
+      "note": "symbol이 일반적인 '상징'이라면 emblem은 국기·배지처럼 '공식적으로 내건 표식' 느낌이 강하다. 형용사 emblematic(~을 상징하는, 전형적인)은 시사 기사에서 자주 나온다.",
+      "family": [
+        { "word": "emblematic", "pos": "a.", "ko": "상징적인, 전형적인" }
+      ],
+      "related": [
+        { "word": "symbol", "ko": "상징", "note": "가장 넓은 말. emblem은 '내걸고 보이는' 표상, symbol은 의미를 대신하는 모든 것" }
+      ]
+    },
+    {
+      "headword": "burnish",
+      "pos": "v.",
+      "ko": "(평판·이미지를) 빛내다, 높이다; 윤을 내다",
+      "example_en": "The company sponsored the festival to burnish its reputation after the scandal.",
+      "example_ko": "그 회사는 스캔들 이후 평판을 회복하려고 축제를 후원했다.",
+      "collocations": ["burnish one's image", "burnish one's credentials"],
+      "note": "원뜻은 금속을 문질러 '광을 내다'(burn과 무관, brown과 같은 뿌리 — '갈색으로 반들반들하게'). 시사에서는 거의 항상 image·reputation·credentials와 붙어 '이미지 세탁/관리'의 뉘앙스를 띤다.",
+      "related": [
+        { "word": "polish", "ko": "닦다, 다듬다", "note": "거의 같은 그림. polish는 실력·글을 '다듬다', burnish는 평판·이미지를 '빛내다'에 더 잘 붙는다" }
+      ]
+    },
+    {
+      "headword": "solitary",
+      "pos": "a.",
+      "ko": "혼자의, 단독 생활을 하는; 외딴",
+      "example_en": "Unlike honeybees, most bee species are solitary and nest alone in the ground.",
+      "example_ko": "꿀벌과 달리 대부분의 벌 종은 단독 생활을 하며 땅속에 혼자 둥지를 튼다.",
+      "collocations": ["solitary confinement", "a solitary walk"],
+      "note": "sol-(홀로) 계열: solo·sole(유일한)·solitude(고독). solitary는 '혼자인 상태'를 객관적으로, lonely는 '외로운 감정'을 말한다 — solitary confinement(독방 감금)처럼 감정 없이 쓰인다.",
+      "family": [
+        { "word": "solitude", "pos": "n.", "ko": "(자발적인) 고독, 혼자 있음" },
+        { "word": "sole", "pos": "a.", "ko": "유일한" }
+      ],
+      "related": [
+        { "word": "lonely", "ko": "외로운", "note": "감정어. solitary는 상태어라 '혼자지만 외롭지 않을' 수도 있다" }
+      ]
+    },
+    {
+      "headword": "carrying capacity",
+      "pos": "n.",
+      "ko": "(환경) 수용력, 부양 한계",
+      "example_en": "Overgrazing pushed the herd beyond the land's carrying capacity.",
+      "example_ko": "과도한 방목으로 가축 떼가 그 땅의 수용력을 넘어섰다.",
+      "collocations": ["exceed the carrying capacity", "carrying capacity of the environment"],
+      "note": "생태학 용어 — 한 환경이 먹이·물을 고갈시키지 않고 '실어 나를(carry)' 수 있는 개체 수의 상한. 관광지 인원 제한, 도로 교통량 등 사회 문제로도 비유 확장된다.",
+      "related": [
+        { "word": "capacity", "ko": "용량, 수용력; 역량", "note": "단독 capacity는 '최대 용량'(seating capacity) — carrying capacity는 '지속 가능하게' 버틸 한계라는 점이 다르다" }
+      ]
+    },
+    {
+      "headword": "crowd out",
+      "pos": "phr. v.",
+      "ko": "밀어내다, (자리를 차지해) 몰아내다",
+      "example_en": "Government borrowing can crowd out private investment by pushing up interest rates.",
+      "example_ko": "정부 차입은 금리를 끌어올려 민간 투자를 밀어낼 수 있다.",
+      "collocations": ["crowd out competitors", "crowding-out effect"],
+      "note": "경제학의 '구축 효과(crowding-out effect)'가 바로 이 말 — 정부 지출이 민간 지출을 '밀어내는' 현상. 생태에서는 한 종이 자원을 독차지해 다른 종을 몰아낼 때 쓴다.",
+      "related": [
+        { "word": "outnumber", "ko": "수적으로 압도하다", "note": "outnumber는 '숫자가 더 많다'는 사실, crowd out은 그 결과 '밀어낸다'는 작용" }
+      ]
+    },
+    {
+      "headword": "outnumber",
+      "pos": "v.",
+      "ko": "~보다 수가 많다, 수적으로 압도하다",
+      "example_en": "In the city center, managed honeybees now outnumber wild bees by ten to one.",
+      "example_ko": "도심에서는 이제 사육 꿀벌이 야생벌보다 열 배나 많다.",
+      "collocations": ["outnumber A by two to one", "be heavily outnumbered"],
+      "note": "out-(~를 능가하여) + 동사: outnumber(수로), outlive(오래 살아), outgrow(커서 맞지 않게 되다). 'out-+명사/동사 = ~에서 이기다'로 묶으면 한꺼번에 외워진다.",
+      "related": [
+        { "word": "outweigh", "ko": "~보다 더 중요하다", "note": "같은 out- 패턴. outnumber는 '수', outweigh는 '무게·중요도'에서 앞선다" }
+      ]
+    },
+    {
+      "headword": "tokenism",
+      "pos": "n.",
+      "ko": "명목상의 시늉, 생색내기(구색 맞추기)",
+      "example_en": "Critics dismissed the single female board member as tokenism.",
+      "example_ko": "비판자들은 여성 이사 단 한 명을 구색 맞추기라며 일축했다.",
+      "collocations": ["mere tokenism", "accuse A of tokenism"],
+      "note": "token(표시, 증표) + -ism. 'a token gesture(형식적 제스처)'처럼 token이 형용사로 쓰이면 '시늉뿐인'이라는 부정적 뉘앙스 — 옥상 벌통 하나로 친환경을 내세우는 것이 전형적인 예.",
+      "family": [
+        { "word": "token", "pos": "n. / a.", "ko": "표시, 증표; 형식적인, 시늉뿐인" },
+        { "word": "tokenistic", "pos": "a.", "ko": "생색내기식의" }
+      ]
+    },
+    {
+      "headword": "ornamental",
+      "pos": "a.",
+      "ko": "장식용의, 관상용의",
+      "example_en": "Many ornamental flowers are bred for color and offer little pollen to insects.",
+      "example_ko": "많은 관상용 꽃은 색을 위해 개량되어 곤충에게 꽃가루를 거의 주지 못한다.",
+      "collocations": ["ornamental plants", "purely ornamental"],
+      "note": "ornament(장식품) + -al. 'purely ornamental'은 '순전히 보여주기용, 실속 없는'이라는 비유로도 쓰인다(a purely ornamental title = 허울뿐인 직함).",
+      "family": [
+        { "word": "ornament", "pos": "n.", "ko": "장식품" },
+        { "word": "ornate", "pos": "a.", "ko": "화려하게 장식된 — 지나치게 꾸민 느낌" }
+      ]
+    },
+    {
+      "headword": "laudable",
+      "pos": "a.",
+      "ko": "칭찬할 만한, 갸륵한",
+      "example_en": "The goal is laudable, but the plan to achieve it is poorly thought out.",
+      "example_ko": "목표는 칭찬할 만하지만 그것을 이룰 계획은 허술하다.",
+      "collocations": ["a laudable goal", "laudable intentions"],
+      "note": "laud(칭송하다, 라틴어 laus=칭찬) + -able. 시사 글에서는 'laudable, but ~'처럼 칭찬 뒤에 비판을 붙이는 양보 구조로 아주 자주 나온다 — 나오면 다음 문장에 반전이 온다고 예상할 것.",
+      "family": [
+        { "word": "laud", "pos": "v.", "ko": "칭송하다" }
+      ],
+      "related": [
+        { "word": "commendable", "ko": "칭찬받을 만한", "note": "거의 동의어. laudable이 좀 더 격식 있고 '의도·목표'에 잘 붙는다" }
+      ]
+    },
+    {
+      "headword": "misguided",
+      "pos": "a.",
+      "ko": "잘못 판단한, 빗나간",
+      "example_en": "The ban was well-intentioned but misguided, hurting the very workers it aimed to protect.",
+      "example_ko": "그 금지 조치는 선의였으나 판단이 빗나가, 보호하려던 바로 그 노동자들에게 피해를 줬다.",
+      "collocations": ["misguided policy", "misguided belief"],
+      "note": "mis-(잘못) + guided(안내된) — '길을 잘못 안내받은'. 나쁜 의도가 아니라 '의도는 좋은데 방향이 틀렸다'는 뉘앙스라 well-intentioned와 짝으로 자주 쓰인다.",
+      "related": [
+        { "word": "misleading", "ko": "오해를 부르는", "note": "misleading은 남을 '잘못 이끄는' 것(능동), misguided는 스스로 '잘못 이끌린' 것(수동)" }
+      ]
+    },
+    {
+      "headword": "ostentatious",
+      "pos": "a.",
+      "ko": "과시하는, 남의 눈을 끌려는",
+      "example_en": "The CEO avoided ostentatious displays of wealth during the layoffs.",
+      "example_ko": "그 최고경영자는 정리해고 기간 동안 재산을 과시하는 모습을 피했다.",
+      "collocations": ["ostentatious display", "ostentatious lifestyle"],
+      "note": "어원: ostend(보여주다, ob-+tend '앞으로 내밀다') — '보란 듯이 내밀어 보이는'. 명사 ostentation(허세). show off의 격식체로 기억하면 된다.",
+      "family": [
+        { "word": "ostentation", "pos": "n.", "ko": "과시, 허세" }
+      ],
+      "related": [
+        { "word": "flamboyant", "ko": "화려한, 대담한", "note": "flamboyant는 개성 있는 화려함(중립~긍정), ostentatious는 남에게 보이려는 과시(부정)" }
+      ]
+    },
+    {
+      "headword": "superficial",
+      "pos": "a.",
+      "ko": "피상적인, 겉핥기의; 표면의",
+      "example_en": "The rebranding made only superficial changes to the company's practices.",
+      "example_ko": "그 리브랜딩은 회사의 관행에 피상적인 변화만 가져왔다.",
+      "collocations": ["superficial changes", "superficial wound"],
+      "note": "super-(위) + fici(face, 표면) — '표면 위의'. 상처에 쓰면 '가벼운 찰과상'(중립), 사람·분석에 쓰면 '깊이 없는'(부정). surface와 같은 뿌리.",
+      "family": [
+        { "word": "superficially", "pos": "ad.", "ko": "표면상으로, 피상적으로" },
+        { "word": "surface", "pos": "n.", "ko": "표면" }
+      ]
+    },
+    {
+      "headword": "corollary",
+      "pos": "n.",
+      "ko": "필연적 결과, 당연한 귀결",
+      "example_en": "A corollary of cheaper flights has been the rise of overtourism.",
+      "example_ko": "항공권이 싸진 것의 필연적 결과는 과잉관광의 증가였다.",
+      "collocations": ["a natural corollary", "the corollary of"],
+      "note": "원래 수학 용어 '따름정리'(이미 증명된 정리에서 바로 따라 나오는 명제). 그래서 consequence보다 '논리적으로 당연히 따라오는 결과'라는 뉘앙스가 강하다.",
+      "related": [
+        { "word": "consequence", "ko": "결과", "note": "가장 넓은 말. corollary는 '자동으로 따라붙는' 논리적 귀결" }
+      ]
+    },
+    {
+      "headword": "palpable",
+      "pos": "a.",
+      "ko": "손에 잡힐 듯한, 뚜렷한",
+      "example_en": "The tension in the room was palpable as the vote was counted.",
+      "example_ko": "표를 세는 동안 방 안의 긴장감은 손에 잡힐 듯했다.",
+      "collocations": ["palpable tension", "palpable sense of relief"],
+      "note": "라틴어 palpare(만지다) — '만져질 수 있는'. 실제로 만질 수 없는 감정·분위기(tension, excitement)에 붙여 '그만큼 생생하다'고 강조하는 게 핵심 용법.",
+      "related": [
+        { "word": "tangible", "ko": "실체가 있는, 구체적인", "note": "tangible은 결과·이익이 '실제로 있는', palpable은 분위기·감정이 '느껴지는'" }
+      ]
+    }
+  ]
+}
