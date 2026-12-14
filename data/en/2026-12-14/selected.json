@@ -1,0 +1,339 @@
+{
+  "date": "2026-12-14",
+  "words": [
+    {
+      "headword": "cloudburst",
+      "pos": "n.",
+      "ko": "집중호우, 갑작스러운 폭우",
+      "example_en": "A sudden cloudburst flooded the underground parking lot within minutes.",
+      "example_ko": "갑작스러운 집중호우로 지하 주차장이 몇 분 만에 물에 잠겼다.",
+      "collocations": [
+        "a sudden cloudburst",
+        "a cloudburst hits"
+      ],
+      "note": "cloud(구름) + burst(터지다) — '구름이 터진다'는 그림 그대로. 짧은 시간에 한곳에 쏟아지는 비라서 '집중호우' 기사에 자주 나온다.",
+      "related": [
+        {
+          "word": "downpour",
+          "ko": "폭우",
+          "note": "downpour는 세차게 내리는 비 일반, cloudburst는 '갑자기·국지적으로' 터진다는 느낌이 더 강하다"
+        }
+      ]
+    },
+    {
+      "headword": "downpour",
+      "pos": "n.",
+      "ko": "폭우, 억수",
+      "example_en": "The outdoor concert was cancelled after a heavy downpour turned the field into mud.",
+      "example_ko": "폭우로 운동장이 진흙밭이 되자 야외 콘서트가 취소되었다.",
+      "collocations": [
+        "a heavy downpour",
+        "a torrential downpour",
+        "get caught in a downpour"
+      ],
+      "note": "동사구 pour down(쏟아붓다)을 뒤집어 명사로 만든 단어 — down + pour. 같은 방식: break down → breakdown, turn out → turnout.",
+      "related": [
+        {
+          "word": "drizzle",
+          "ko": "이슬비",
+          "note": "반대편 끝 — 가늘게 흩뿌리는 비"
+        },
+        {
+          "word": "shower",
+          "ko": "소나기",
+          "note": "잠깐 내리고 그치는 비. downpour는 양이 많다는 데 초점"
+        }
+      ]
+    },
+    {
+      "headword": "torrent",
+      "pos": "n.",
+      "ko": "급류; (말·비난 등의) 빗발침",
+      "example_en": "The CEO faced a torrent of criticism after the data leak was made public.",
+      "example_ko": "데이터 유출이 공개된 후 CEO는 빗발치는 비판에 직면했다.",
+      "collocations": [
+        "a torrent of criticism",
+        "a torrent of abuse",
+        "torrential rain"
+      ],
+      "note": "물의 '급류'에서 비유가 뻗어 a torrent of ~ = '쏟아지는 ~'(비판·질문·이메일)로 시사 기사에 자주 쓰인다. 형용사 torrential은 거의 rain/downpour와만 붙는다.",
+      "family": [
+        {
+          "word": "torrential",
+          "pos": "a.",
+          "ko": "(비가) 억수 같은 — torrential rain(폭우)"
+        }
+      ]
+    },
+    {
+      "headword": "drainage",
+      "pos": "n.",
+      "ko": "배수, 배수 시설",
+      "example_en": "Poor drainage caused water to collect on the road after every storm.",
+      "example_ko": "배수가 잘 안 돼 폭풍이 올 때마다 도로에 물이 고였다.",
+      "collocations": [
+        "drainage system",
+        "poor drainage",
+        "drainage pipe"
+      ],
+      "note": "drain(물을 빼다) + -age(행위·시설을 뜻하는 명사 어미). drain은 비유로 '(돈·힘을) 고갈시키다'도 되어 brain drain(두뇌 유출), draining(진이 빠지는)으로 이어진다.",
+      "family": [
+        {
+          "word": "drain",
+          "pos": "v./n.",
+          "ko": "물을 빼다; 배수구; (자원을) 고갈시키다"
+        },
+        {
+          "word": "draining",
+          "pos": "a.",
+          "ko": "진이 빠지는, 소모적인 — 물이 아니라 '기력'이 빠짐"
+        }
+      ]
+    },
+    {
+      "headword": "porous",
+      "pos": "a.",
+      "ko": "구멍이 많은, 다공성의; (경계가) 허술한",
+      "example_en": "Smugglers took advantage of the porous border between the two countries.",
+      "example_ko": "밀수업자들은 두 나라 사이의 허술한 국경을 악용했다.",
+      "collocations": [
+        "porous material",
+        "porous border",
+        "porous defense"
+      ],
+      "note": "pore(땀구멍·미세한 구멍) + -ous(~가 많은). 구멍이 많아 '새어 나간다'는 데서 시사 영어에선 a porous border(뚫리기 쉬운 국경)로 자주 쓰인다.",
+      "family": [
+        {
+          "word": "pore",
+          "pos": "n.",
+          "ko": "(피부의) 모공, 미세한 구멍"
+        }
+      ],
+      "related": [
+        {
+          "word": "pore over",
+          "ko": "자세히 들여다보다",
+          "note": "철자가 같은 전혀 다른 동사 — pore over a contract(계약서를 꼼꼼히 읽다). pour(붓다)와도 혼동 주의"
+        }
+      ]
+    },
+    {
+      "headword": "pave",
+      "pos": "v.",
+      "ko": "(도로를) 포장하다",
+      "example_en": "The agreement paves the way for closer cooperation between the two companies.",
+      "example_ko": "그 합의는 두 회사 간 긴밀한 협력의 길을 닦는다.",
+      "collocations": [
+        "pave the way for",
+        "paved road",
+        "pave over"
+      ],
+      "note": "비유 pave the way for ~(~의 길을 닦다, 토대를 마련하다)가 뉴스·토익에서 원래 뜻보다 훨씬 자주 나온다. pave over는 '녹지를 포장으로 덮어 버리다'라는 부정적 뉘앙스.",
+      "family": [
+        {
+          "word": "pavement",
+          "pos": "n.",
+          "ko": "포장 도로; (영국) 인도 — 미국에선 sidewalk가 인도"
+        }
+      ]
+    },
+    {
+      "headword": "expanse",
+      "pos": "n.",
+      "ko": "넓게 펼쳐진 공간, 광활한 지대",
+      "example_en": "From the plane, we could see a vast expanse of desert stretching to the horizon.",
+      "example_ko": "비행기에서 지평선까지 뻗은 광활한 사막이 보였다.",
+      "collocations": [
+        "a vast expanse of",
+        "a wide expanse"
+      ],
+      "note": "expand(넓히다)의 명사형 중 하나로, expansion은 '확장(하는 과정)', expanse는 '이미 넓게 펼쳐진 공간'. 거의 항상 a vast/wide expanse of + 바다·사막·하늘 형태로 쓴다.",
+      "family": [
+        {
+          "word": "expand",
+          "pos": "v.",
+          "ko": "확장하다"
+        },
+        {
+          "word": "expansion",
+          "pos": "n.",
+          "ko": "확장, 확대(과정) — 사업 확장은 business expansion"
+        },
+        {
+          "word": "expansive",
+          "pos": "a.",
+          "ko": "광활한; (사람이) 개방적이고 말이 많은"
+        }
+      ]
+    },
+    {
+      "headword": "asphalt",
+      "pos": "n.",
+      "ko": "아스팔트",
+      "example_en": "On hot days, the asphalt in the city center can be far hotter than the air above it.",
+      "example_ko": "더운 날에는 도심의 아스팔트가 그 위의 공기보다 훨씬 뜨거울 수 있다.",
+      "collocations": [
+        "asphalt road",
+        "asphalt surface"
+      ],
+      "note": "발음 주의: 한국식 '아스팔트'가 아니라 [ǽsfɔːlt] '애스폴트' — 첫 음절에 강세. 도시 열섬·빗물 문제 기사에서 concrete와 짝으로 나온다(concrete and asphalt).",
+      "related": [
+        {
+          "word": "tarmac",
+          "ko": "(공항) 활주로, 포장면",
+          "note": "영국식으로 아스팔트 포장을 가리키며, 뉴스에선 '비행기가 활주로에 대기' = stuck on the tarmac"
+        }
+      ]
+    },
+    {
+      "headword": "concrete",
+      "pos": "a./n.",
+      "ko": "구체적인; 콘크리트",
+      "example_en": "The board asked for concrete proposals rather than general ideas.",
+      "example_ko": "이사회는 일반적인 아이디어가 아니라 구체적인 제안을 요구했다.",
+      "collocations": [
+        "concrete evidence",
+        "concrete steps",
+        "concrete proposal"
+      ],
+      "note": "어원: con-(함께) + crescere(자라다) — '함께 자라 굳어진 것'. 그래서 건축 재료 '콘크리트'도, 머릿속 생각이 굳어 형체를 갖춘 '구체적인'도 같은 단어다. 반의어 abstract(추상적인).",
+      "related": [
+        {
+          "word": "abstract",
+          "ko": "추상적인",
+          "note": "concrete의 반의어 — concrete examples vs abstract ideas"
+        },
+        {
+          "word": "specific",
+          "ko": "특정한, 구체적인",
+          "note": "specific은 '범위를 좁혀 특정한', concrete는 '실체가 있어 손에 잡히는' 쪽"
+        }
+      ]
+    },
+    {
+      "headword": "groundwater",
+      "pos": "n.",
+      "ko": "지하수",
+      "example_en": "Farmers in the region depend heavily on groundwater for irrigation.",
+      "example_ko": "그 지역 농민들은 관개를 위해 지하수에 크게 의존한다.",
+      "collocations": [
+        "groundwater level",
+        "groundwater contamination",
+        "deplete groundwater"
+      ],
+      "note": "ground + water 합성어. 지하수를 품은 지층은 aquifer(대수층), 땅 위를 흐르는 물은 surface water(지표수) — 세 단어를 한 세트로 묶어 외우면 환경 기사가 훨씬 잘 읽힌다.",
+      "related": [
+        {
+          "word": "surface water",
+          "ko": "지표수",
+          "note": "강·호수처럼 땅 위에 있는 물 — groundwater의 짝"
+        }
+      ]
+    },
+    {
+      "headword": "catchment",
+      "pos": "n.",
+      "ko": "집수 구역; (학교·병원 등의) 관할 구역",
+      "example_en": "Families often move house just to get into the catchment area of a popular school.",
+      "example_ko": "가족들은 인기 있는 학교의 학군에 들어가려고 이사를 하기도 한다.",
+      "collocations": [
+        "catchment area",
+        "river catchment"
+      ],
+      "note": "catch(받다) + -ment — 빗물을 '받아 모으는' 지역. 영국 영어에선 학교가 학생을 '받는' 구역, 즉 '학군'(catchment area)이란 뜻으로 일상에서 많이 쓴다.",
+      "related": [
+        {
+          "word": "watershed",
+          "ko": "분수령; 유역",
+          "note": "미국식으로 거의 같은 뜻(유역)이지만, watershed는 비유적으로 '전환점(a watershed moment)'으로도 쓰인다"
+        }
+      ]
+    },
+    {
+      "headword": "piecemeal",
+      "pos": "a./ad.",
+      "ko": "단편적인, 찔끔찔끔(한); 조금씩",
+      "example_en": "Instead of piecemeal reforms, the union is demanding a complete overhaul of the pay system.",
+      "example_ko": "노조는 단편적인 개혁 대신 임금 체계의 전면 개편을 요구하고 있다.",
+      "collocations": [
+        "piecemeal approach",
+        "piecemeal reform",
+        "implemented piecemeal"
+      ],
+      "note": "piece(조각) + meal(옛 영어 '한 번에 떼어 낸 양' — 식사 meal과는 다른 말). '한 조각씩' → 전체 계획 없이 땜질식이라는 비판적 뉘앙스로 정책 기사에 자주 쓰인다.",
+      "related": [
+        {
+          "word": "comprehensive",
+          "ko": "포괄적인, 종합적인",
+          "note": "piecemeal의 반대편 — a comprehensive plan vs a piecemeal approach"
+        }
+      ]
+    },
+    {
+      "headword": "implement",
+      "pos": "v./n.",
+      "ko": "(정책·계획을) 시행하다; 도구",
+      "example_en": "The company plans to implement the new security policy by the end of the quarter.",
+      "example_ko": "회사는 분기 말까지 새 보안 정책을 시행할 계획이다.",
+      "collocations": [
+        "implement a policy",
+        "implement changes",
+        "fully implemented"
+      ],
+      "note": "동사는 [ímpləmènt](끝음절 '멘트'), 명사 '도구'는 [ímpləmənt](끝음절 약하게 '먼트'). 토익에선 거의 동사 '시행하다'로, 결정(decide) 다음 단계인 '실제로 실행'에 초점이 있다.",
+      "family": [
+        {
+          "word": "implementation",
+          "pos": "n.",
+          "ko": "시행, 실행 — 토익 빈출"
+        }
+      ],
+      "related": [
+        {
+          "word": "complement",
+          "ko": "보완하다",
+          "note": "철자 구조가 비슷한 -ment 동사 — implement(시행), complement(보완), supplement(보충)를 구별"
+        }
+      ]
+    },
+    {
+      "headword": "contingency",
+      "pos": "n.",
+      "ko": "만일의 사태, 비상 상황",
+      "example_en": "The airline has a contingency plan in case its booking system goes down.",
+      "example_ko": "그 항공사는 예약 시스템이 다운될 경우에 대비한 비상 계획을 갖고 있다.",
+      "collocations": [
+        "contingency plan",
+        "contingency fund",
+        "prepare for every contingency"
+      ],
+      "note": "contingent(~에 달려 있는)에서 나온 말 — '다른 일에 따라 일어날 수도 있는 일' → 만일의 사태. 토익에선 contingency plan(비상 계획)이 한 덩어리로 나온다.",
+      "family": [
+        {
+          "word": "contingent",
+          "pos": "a./n.",
+          "ko": "~에 달린(contingent on); 대표단·파견대 — 명사 뜻은 전혀 다르니 주의"
+        }
+      ]
+    },
+    {
+      "headword": "inclement",
+      "pos": "a.",
+      "ko": "(날씨가) 궂은, 험한",
+      "example_en": "The ferry service may be suspended due to inclement weather.",
+      "example_ko": "악천후로 인해 여객선 운항이 중단될 수 있습니다.",
+      "collocations": [
+        "inclement weather",
+        "in the event of inclement weather"
+      ],
+      "note": "in-(부정) + clement(온화한, 자비로운). 거의 100% inclement weather 한 덩어리로 공지·안내문에 등장한다 — 토익 Part 4·7의 행사 취소·연기 공지 단골.",
+      "related": [
+        {
+          "word": "clemency",
+          "ko": "관용, 감형",
+          "note": "같은 뿌리 clement(자비로운)에서 — 사면·감형 기사에 나온다"
+        }
+      ]
+    }
+  ]
+}
