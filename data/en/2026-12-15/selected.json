@@ -1,0 +1,345 @@
+{
+  "date": "2026-12-15",
+  "words": [
+    {
+      "headword": "trade down",
+      "pos": "v.",
+      "ko": "더 싼 것으로 바꾸다, 눈을 낮추다",
+      "example_en": "As grocery prices rose, many families traded down to store-brand products.",
+      "example_ko": "식료품 가격이 오르자 많은 가정이 유통업체 자체 브랜드 제품으로 눈을 낮췄다.",
+      "collocations": [
+        "trade down to cheaper brands",
+        "consumers trade down"
+      ],
+      "note": "down = 가격·등급의 아래쪽으로 '교환(trade)'한다. 반대는 trade up(더 비싼 것으로 갈아타다) — 유통·소비 기사에서 짝으로 나온다.",
+      "related": [
+        {
+          "word": "trade up",
+          "ko": "더 좋은(비싼) 것으로 바꾸다",
+          "note": "정반대 방향 — 호황기·소득 증가 기사에 등장"
+        },
+        {
+          "word": "downgrade",
+          "ko": "등급을 낮추다",
+          "note": "downgrade는 신용등급·좌석 등급처럼 '남이 매기는 등급'을 낮출 때, trade down은 소비자가 스스로 고를 때"
+        }
+      ]
+    },
+    {
+      "headword": "resignation",
+      "pos": "n.",
+      "ko": "체념; 사직(서)",
+      "example_en": "There was a mood of quiet resignation among voters who expected nothing to change.",
+      "example_ko": "아무것도 바뀌지 않으리라 예상한 유권자들 사이에는 조용한 체념의 분위기가 감돌았다.",
+      "collocations": [
+        "a sense of resignation",
+        "hand in one's resignation"
+      ],
+      "note": "resign은 re-(다시)+sign(서명) — 맡았던 자리를 '서명해 되돌려주다'→사직하다, 그리고 희망을 되돌려주다→체념하다. resign oneself to ~ = '~을 체념하고 받아들이다'.",
+      "family": [
+        {
+          "word": "resign",
+          "pos": "v.",
+          "ko": "사직하다; (resign oneself to) 체념하고 받아들이다"
+        },
+        {
+          "word": "resigned",
+          "pos": "a.",
+          "ko": "체념한 — '사직한'이 아님에 주의"
+        }
+      ]
+    },
+    {
+      "headword": "defiant",
+      "pos": "a.",
+      "ko": "반항적인, 굴하지 않는",
+      "example_en": "The CEO remained defiant, insisting the merger would go ahead despite the lawsuit.",
+      "example_ko": "그 CEO는 소송에도 불구하고 합병이 진행될 것이라고 고집하며 굴하지 않았다.",
+      "collocations": [
+        "remain defiant",
+        "a defiant gesture"
+      ],
+      "note": "de-(떨어져)+fi(믿음, faith와 같은 뿌리) — 상대에 대한 신뢰·복종에서 떨어져 나간다 → 반항. 같은 fi 뿌리: confident(함께 믿는=자신 있는), fidelity(충실).",
+      "family": [
+        {
+          "word": "defy",
+          "pos": "v.",
+          "ko": "반항하다; (설명·예측을) 거부하다(defy description)"
+        },
+        {
+          "word": "defiance",
+          "pos": "n.",
+          "ko": "반항, 도전"
+        }
+      ]
+    },
+    {
+      "headword": "rigged",
+      "pos": "a.",
+      "ko": "(불공정하게) 조작된, 짜고 친",
+      "example_en": "Many young workers believe the housing market is rigged in favor of existing owners.",
+      "example_ko": "많은 젊은 노동자들은 주택 시장이 기존 소유자에게 유리하게 짜여 있다고 믿는다.",
+      "collocations": [
+        "a rigged system",
+        "rigged against ~",
+        "rig an election"
+      ],
+      "note": "rig는 원래 '배에 돛·밧줄을 설치하다'(oil rig = 석유 시추 설비) — 미리 장치를 해 둔다는 뜻이 '결과를 미리 짜 놓다=조작하다'로 번졌다.",
+      "related": [
+        {
+          "word": "manipulate",
+          "ko": "조작하다",
+          "note": "manipulate는 사람·데이터를 교묘하게 다루는 일반어, rigged는 선거·경기·시스템 '판 자체'가 짜였다는 뉘앙스"
+        }
+      ]
+    },
+    {
+      "headword": "unattainable",
+      "pos": "a.",
+      "ko": "이룰 수 없는, 도달할 수 없는",
+      "example_en": "For many renters, a down payment on a house has become an unattainable goal.",
+      "example_ko": "많은 세입자에게 주택 계약금은 이룰 수 없는 목표가 되었다.",
+      "collocations": [
+        "an unattainable goal",
+        "unattainable standards"
+      ],
+      "note": "attain = at-(~로)+tain(손에 닿다, tangible과 같은 뿌리) → 노력해서 '손에 넣다'. 목표·지위·수준처럼 애써 이르는 대상에 쓴다(achieve와 비슷하지만 더 격식).",
+      "family": [
+        {
+          "word": "attain",
+          "pos": "v.",
+          "ko": "(노력해서) 이루다, 도달하다"
+        },
+        {
+          "word": "attainable",
+          "pos": "a.",
+          "ko": "달성 가능한"
+        }
+      ]
+    },
+    {
+      "headword": "slump",
+      "pos": "v.",
+      "ko": "급감하다, 폭락하다; (n.) 부진, 불황",
+      "example_en": "Car sales slumped by 12 percent after interest rates were raised again.",
+      "example_ko": "금리가 다시 인상된 뒤 자동차 판매가 12퍼센트 급감했다.",
+      "collocations": [
+        "sales slump",
+        "a slump in demand",
+        "slump to a record low"
+      ],
+      "note": "원래 '털썩 주저앉다'(slump into a chair) — 수치가 힘없이 주저앉는 그림. 명사로는 일시적 '부진'(a sales slump)에 잘 쓰여, 경제 전체의 recession보다 범위가 좁다.",
+      "related": [
+        {
+          "word": "plummet",
+          "ko": "곤두박질치다",
+          "note": "plummet은 수직 낙하처럼 '급격함'이 핵심, slump는 '푹 꺼져 부진이 이어짐'이 핵심"
+        },
+        {
+          "word": "slum",
+          "ko": "빈민가",
+          "note": "철자가 비슷한 전혀 다른 단어 — p 하나 차이"
+        }
+      ]
+    },
+    {
+      "headword": "flimsy",
+      "pos": "a.",
+      "ko": "(근거가) 빈약한; (물건이) 조잡한, 얇은",
+      "example_en": "The court dismissed the claim, saying it was based on flimsy evidence.",
+      "example_ko": "법원은 그 주장이 빈약한 증거에 기반한다며 기각했다.",
+      "collocations": [
+        "flimsy evidence",
+        "a flimsy excuse",
+        "flimsy packaging"
+      ],
+      "note": "물리적으로 '얇고 쉽게 찢어지는'(flimsy tent) 뜻이 논리로 옮겨 가 '툭 치면 무너지는 근거·변명'이 된다. 반대말은 solid/sturdy evidence.",
+      "related": [
+        {
+          "word": "sturdy",
+          "ko": "튼튼한",
+          "note": "flimsy의 물리적 반대말 — 가구·포장 설명에 짝으로 나온다"
+        }
+      ]
+    },
+    {
+      "headword": "extravagant",
+      "pos": "a.",
+      "ko": "낭비하는, 사치스러운; 터무니없는",
+      "example_en": "The company cut extravagant perks such as first-class travel for executives.",
+      "example_ko": "회사는 임원 일등석 출장 같은 사치스러운 특전을 없앴다.",
+      "collocations": [
+        "extravagant spending",
+        "an extravagant claim"
+      ],
+      "note": "extra-(바깥으로)+vag(떠돌다, vague·vagabond와 같은 뿌리) — 적정선 '밖으로 떠돌아 나간' → 씀씀이가 지나친, 주장이 터무니없는.",
+      "family": [
+        {
+          "word": "extravagance",
+          "pos": "n.",
+          "ko": "사치, 낭비"
+        }
+      ],
+      "related": [
+        {
+          "word": "lavish",
+          "ko": "호화로운",
+          "note": "lavish는 '아낌없이 푸짐한'(긍정도 가능: lavish praise), extravagant는 '선을 넘은 낭비'로 비판 뉘앙스가 강하다"
+        }
+      ]
+    },
+    {
+      "headword": "belt-tightening",
+      "pos": "n.",
+      "ko": "긴축, 허리띠 졸라매기",
+      "example_en": "After years of belt-tightening, households are finally starting to spend again.",
+      "example_ko": "수년간 허리띠를 졸라맨 끝에 가계가 마침내 다시 소비를 시작하고 있다.",
+      "collocations": [
+        "a period of belt-tightening",
+        "tighten one's belt"
+      ],
+      "note": "한국어 '허리띠를 졸라매다'와 그림이 똑같은 표현이라 외우기 쉽다. 동사로는 tighten one's belt — 가계·기업 단위에 쓰고, 정부 정책 차원의 긴축은 austerity를 쓴다.",
+      "related": [
+        {
+          "word": "austerity",
+          "ko": "(정부의) 긴축",
+          "note": "austerity는 정부 재정 정책 용어, belt-tightening은 개인·기업까지 포괄하는 구어적 표현"
+        }
+      ]
+    },
+    {
+      "headword": "pent-up",
+      "pos": "a.",
+      "ko": "억눌린, 쌓여 있던",
+      "example_en": "Airlines are benefiting from pent-up demand for travel after the long downturn.",
+      "example_ko": "항공사들은 긴 불황 이후 억눌려 있던 여행 수요의 덕을 보고 있다.",
+      "collocations": [
+        "pent-up demand",
+        "pent-up frustration"
+      ],
+      "note": "pen(가축 우리, 가두다) + up — 우리 안에 '가둬 둔' 것이 문이 열리면 한꺼번에 쏟아진다. 경제 기사에서는 pent-up demand(보복 소비를 낳는 억눌린 수요)가 거의 공식처럼 쓰인다.",
+      "related": [
+        {
+          "word": "repressed",
+          "ko": "억압된",
+          "note": "repressed는 감정·욕구를 심리적으로 누른 것, pent-up은 갇혀 있다가 '터져 나올' 에너지에 초점"
+        }
+      ]
+    },
+    {
+      "headword": "consumer confidence",
+      "pos": "n.",
+      "ko": "소비자 신뢰(심리)",
+      "example_en": "Consumer confidence fell to its lowest level in two years as layoffs spread.",
+      "example_ko": "해고가 확산되면서 소비자 신뢰가 2년 만의 최저치로 떨어졌다.",
+      "collocations": [
+        "consumer confidence index",
+        "boost consumer confidence"
+      ],
+      "note": "confidence는 '자신감'만이 아니라 '(앞날에 대한) 믿음'. 한국 뉴스의 '소비자심리지수'가 바로 consumer confidence index — 지출을 앞서 보여 주는 선행지표로 쓰인다.",
+      "related": [
+        {
+          "word": "consumer sentiment",
+          "ko": "소비자 심리",
+          "note": "거의 같은 뜻 — 조사 기관마다 이름만 다르다(미시간대는 sentiment, 컨퍼런스보드는 confidence)"
+        }
+      ]
+    },
+    {
+      "headword": "pinch",
+      "pos": "n.",
+      "ko": "(경제적) 압박, 쪼들림; 꼬집기",
+      "example_en": "Small businesses are feeling the pinch of higher energy bills this winter.",
+      "example_ko": "올겨울 소상공인들은 오른 에너지 요금에 쪼들림을 겪고 있다.",
+      "collocations": [
+        "feel the pinch",
+        "in a pinch"
+      ],
+      "note": "'꼬집다'에서 왔다 — 돈이 모자라 살을 꼬집히듯 아픈 느낌이 feel the pinch. in a pinch는 '급할 때는, 여차하면'으로 뜻이 전혀 달라 따로 외워야 한다.",
+      "related": [
+        {
+          "word": "squeeze",
+          "ko": "압박, 쥐어짜기",
+          "note": "squeeze는 소득·마진이 양쪽에서 '짓눌리는' 구조적 압박(a profit squeeze), pinch는 체감되는 쪼들림"
+        }
+      ]
+    },
+    {
+      "headword": "countercyclical",
+      "pos": "a.",
+      "ko": "경기 역행적인(불황에 오히려 잘되는)",
+      "example_en": "Discount retailers are often seen as countercyclical businesses that thrive in a recession.",
+      "example_ko": "할인 소매점은 흔히 불황에 오히려 번창하는 경기 역행적 사업으로 여겨진다.",
+      "collocations": [
+        "countercyclical stocks",
+        "countercyclical policy"
+      ],
+      "note": "counter-(거슬러)+cyclical(경기 순환의) — 경기 흐름을 '거스르는'. 반대는 procyclical(경기와 같이 움직이는). 정책에 쓰면 '불황에 돈을 풀고 호황에 조이는' 경기 대응 정책이 된다.",
+      "family": [
+        {
+          "word": "cycle",
+          "pos": "n.",
+          "ko": "순환, 주기"
+        },
+        {
+          "word": "cyclical",
+          "pos": "a.",
+          "ko": "순환적인, 경기를 타는"
+        },
+        {
+          "word": "procyclical",
+          "pos": "a.",
+          "ko": "경기 순응적인"
+        }
+      ]
+    },
+    {
+      "headword": "aspirational",
+      "pos": "a.",
+      "ko": "동경의 대상이 되는, 상류층 지향의",
+      "example_en": "The brand markets itself as an aspirational label for young professionals.",
+      "example_ko": "그 브랜드는 젊은 전문직이 동경하는 브랜드로 스스로를 마케팅한다.",
+      "collocations": [
+        "aspirational brand",
+        "aspirational lifestyle"
+      ],
+      "note": "aspire(열망하다) — a-(~로)+spire(숨 쉬다, inspire·respire와 같은 뿌리): 그쪽을 향해 숨을 몰아쉬다. 마케팅에서 aspirational은 '지금은 못 가졌지만 갖고 싶은'이라는 뜻.",
+      "family": [
+        {
+          "word": "aspire",
+          "pos": "v.",
+          "ko": "열망하다(aspire to)"
+        },
+        {
+          "word": "aspiration",
+          "pos": "n.",
+          "ko": "열망, 포부"
+        }
+      ]
+    },
+    {
+      "headword": "materialistic",
+      "pos": "a.",
+      "ko": "물질만능주의의, 물욕이 강한",
+      "example_en": "Critics argue that advertising makes children more materialistic.",
+      "example_ko": "비평가들은 광고가 아이들을 더 물질만능적으로 만든다고 주장한다.",
+      "collocations": [
+        "a materialistic society",
+        "materialistic values"
+      ],
+      "note": "material(물질) → materialism(물질주의) → materialistic. 비슷해 보이는 materialize는 '구체화되다, 실현되다'로 뜻이 완전히 다르다(The plan never materialized).",
+      "family": [
+        {
+          "word": "materialism",
+          "pos": "n.",
+          "ko": "물질주의"
+        },
+        {
+          "word": "materialize",
+          "pos": "v.",
+          "ko": "실현되다, 나타나다 — 물욕과 무관"
+        }
+      ]
+    }
+  ]
+}

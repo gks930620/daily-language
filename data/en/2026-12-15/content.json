@@ -1,0 +1,331 @@
+{
+  "schema_version": 1,
+  "lang": "en",
+  "date": "2026-12-15",
+  "passage_note": "경제·소비 — 지갑이 얇아질수록 작은 사치에 지갑을 연다? '립스틱 효과'와 SNS의 '작은 보상' 소비, 그리고 그것이 회복력이 아니라 체념의 신호라는 해석과 근거가 빈약하다는 반론(해설 기사)",
+  "sentences": [
+    {
+      "en": "When household budgets tighten, shoppers are expected to cut back across the board, yet sales of modest indulgences such as lipstick, fancy coffee and scented candles often hold up surprisingly well, a pattern dubbed the \"lipstick effect.\"",
+      "ko": "가계 예산이 빠듯해지면 소비자들은 전반적으로 지출을 줄일 것으로 예상되지만, 립스틱이나 고급 커피, 향초 같은 소박한 사치품의 판매는 의외로 잘 버티는 경우가 많은데, 이런 현상은 '립스틱 효과'라고 불린다.",
+      "structure": "· When ~ tighten: 시간 부사절.\n· are expected to ~ : be expected to(수동태) = '~할 것으로 예상된다'.\n· yet: 역접 등위접속사로 두 절을 잇는다(= but).\n· a pattern dubbed ~ : 앞 절 전체를 다시 받는 동격 명사구. dubbed는 과거분사로 pattern을 뒤에서 수식('~라고 불리는 현상').",
+      "vocab_notes": [
+        { "word": "household budget", "ko": "가계 예산" },
+        { "word": "tighten", "ko": "빠듯해지다, 조여지다" },
+        { "word": "be expected to", "ko": "~할 것으로 예상되다" },
+        { "word": "cut back", "ko": "(지출을) 줄이다" },
+        { "word": "across the board", "ko": "전반적으로, 일괄적으로" },
+        { "word": "modest", "ko": "소박한, 그리 크지 않은" },
+        { "word": "indulgence", "ko": "(자신에게 허락하는) 작은 사치, 즐거움" },
+        { "word": "fancy", "ko": "고급의, 값비싼" },
+        { "word": "scented candle", "ko": "향초" },
+        { "word": "hold up", "ko": "(실적이) 버티다, 유지되다" },
+        { "word": "surprisingly", "ko": "의외로, 놀랍게도" },
+        { "word": "dub", "ko": "~라고 부르다, 별명을 붙이다" },
+        { "word": "lipstick effect", "ko": "립스틱 효과(불황기에 저가 사치품 소비가 늘어나는 현상)" }
+      ]
+    },
+    {
+      "en": "The theory holds that consumers who can no longer afford a new car or an overseas holiday trade down, redirecting their money toward small luxuries that deliver a fleeting sense of reward without wrecking the budget.",
+      "ko": "이 이론에 따르면, 더 이상 새 차나 해외여행을 감당할 수 없게 된 소비자들은 더 싼 것으로 눈을 낮추고, 예산을 망가뜨리지 않으면서도 잠깐의 보상감을 주는 작은 사치품으로 돈을 돌린다.",
+      "structure": "· The theory holds that ~ : hold가 '(이론·법이) ~라고 주장하다/규정하다'의 뜻으로 that절을 목적어로 취함.\n· who can no longer ~ holiday: 주격 관계대명사절이 consumers를 수식. 본동사는 trade down — 주어와 동사 사이가 멀어 끊어 읽기 주의.\n· redirecting ~ : 분사구문(부대상황·결과) = and they redirect ~.\n· that deliver ~ : 주격 관계대명사절이 small luxuries를 수식.\n· without -ing: '~하지 않고'.",
+      "vocab_notes": [
+        { "word": "theory", "ko": "이론" },
+        { "word": "hold", "ko": "(~라고) 주장하다, 보다" },
+        { "word": "no longer", "ko": "더 이상 ~않다" },
+        { "word": "afford", "ko": "(돈·시간을) 감당할 여유가 있다" },
+        { "word": "overseas", "ko": "해외의" },
+        { "word": "trade down", "ko": "더 싼 것으로 바꾸다, 눈을 낮추다" },
+        { "word": "redirect", "ko": "(방향·자금을) 돌리다" },
+        { "word": "luxury", "ko": "사치품" },
+        { "word": "deliver", "ko": "가져다주다, 제공하다" },
+        { "word": "fleeting", "ko": "잠깐의, 순식간에 지나가는" },
+        { "word": "a sense of reward", "ko": "보상감" },
+        { "word": "wreck", "ko": "망가뜨리다, 파탄 내다" }
+      ]
+    },
+    {
+      "en": "On social media, younger buyers have embraced the idea with a twist, posting their daily \"little treats\" as a defiant form of self-care in an economy they feel is rigged against them.",
+      "ko": "소셜 미디어에서는 젊은 구매자들이 이 개념을 색다르게 비틀어 받아들여, 자신들에게 불리하게 짜여 있다고 느끼는 경제 속에서 일종의 반항적인 자기 돌봄으로 매일의 '작은 보상'을 게시한다.",
+      "structure": "· have embraced: 현재완료(결과) — 이미 받아들여 지금 퍼져 있는 상태.\n· posting ~ : 분사구문(부대상황) = and they post ~.\n· as ~ : 전치사 as = '~로서'.\n· an economy (that) they feel is rigged ~ : 관계대명사절 안에 they feel이 삽입된 구조(연쇄 관계사절). 원래 they feel (that) the economy is rigged — 삽입절이 끼어 주격 관계대명사도 생략할 수 있다.",
+      "vocab_notes": [
+        { "word": "social media", "ko": "소셜 미디어" },
+        { "word": "embrace", "ko": "(생각을) 받아들이다" },
+        { "word": "with a twist", "ko": "색다르게 비틀어, 변형을 가해" },
+        { "word": "post", "ko": "(온라인에) 게시하다" },
+        { "word": "treat", "ko": "(자신에게 주는) 작은 즐거움, 보상" },
+        { "word": "defiant", "ko": "반항적인, 저항하는" },
+        { "word": "self-care", "ko": "자기 돌봄" },
+        { "word": "economy", "ko": "경제" },
+        { "word": "rigged", "ko": "(불공정하게) 조작된, 짜인" },
+        { "word": "against", "ko": "~에게 불리하게" }
+      ]
+    },
+    {
+      "en": "Some analysts, however, read the trend as a sign of resignation rather than resilience: if owning a home seems permanently unattainable, saving a few dollars a day looks pointless, so people spend on what is actually within reach.",
+      "ko": "그러나 일부 분석가들은 이 추세를 회복력이 아니라 체념의 신호로 해석한다. 내 집 마련이 영영 불가능해 보인다면 하루 몇 달러를 아끼는 것은 무의미해 보이므로, 사람들은 실제로 손에 넣을 수 있는 것에 돈을 쓴다는 것이다.",
+      "structure": "· read A as B: 'A를 B로 해석하다'.\n· A rather than B: 'B라기보다는 A'.\n· 콜론(:) 뒤는 앞 주장의 근거를 풀어 쓰는 부연.\n· owning a home / saving a few dollars a day: 동명사구 주어 → 단수 동사(seems, looks).\n· seem/look + 형용사(unattainable, pointless): 2형식 보어.\n· what is actually within reach: 선행사를 포함한 관계대명사 what절('~한 것')이 전치사 on의 목적어.",
+      "vocab_notes": [
+        { "word": "analyst", "ko": "분석가" },
+        { "word": "read A as B", "ko": "A를 B로 해석하다" },
+        { "word": "trend", "ko": "추세, 유행" },
+        { "word": "resignation", "ko": "체념; 사직" },
+        { "word": "rather than", "ko": "~라기보다는" },
+        { "word": "resilience", "ko": "회복력" },
+        { "word": "own", "ko": "소유하다" },
+        { "word": "permanently", "ko": "영구히, 영영" },
+        { "word": "unattainable", "ko": "도달할 수 없는, 이룰 수 없는" },
+        { "word": "pointless", "ko": "무의미한" },
+        { "word": "within reach", "ko": "손이 닿는 곳에, 이룰 수 있는" }
+      ]
+    },
+    {
+      "en": "Others caution that the evidence is flimsy, since cosmetics sales have slumped in several recessions, suggesting the lipstick index may reveal more about our appetite for tidy stories than about how people really shop.",
+      "ko": "또 다른 이들은 근거가 빈약하다고 경고한다. 여러 차례의 불황에서 화장품 판매가 급감했기 때문인데, 이는 립스틱 지수가 사람들이 실제로 어떻게 쇼핑하는지보다 깔끔한 이야기를 좋아하는 우리의 욕구에 대해 더 많은 것을 보여 줄지도 모른다는 점을 시사한다.",
+      "structure": "· Some ~ (앞 문장) / Others ~ : '일부는 ~, 다른 이들은 ~' 대비 구조.\n· since: 이유의 부사절 접속사.\n· have slumped: 현재완료(경험) — 과거 여러 불황에서 있었던 일.\n· suggesting (that) ~ : 분사구문(결과). 의미상 주어는 앞 절 전체(화장품 판매가 급감했다는 사실).\n· more about A than about B: 비교 구문 — 비교 대상인 두 전치사구를 나란히(병렬) 맞춤.\n· how people really shop: 간접의문문(의문사+주어+동사)이 전치사 about의 목적어.",
+      "vocab_notes": [
+        { "word": "caution", "ko": "경고하다, 주의를 주다" },
+        { "word": "evidence", "ko": "증거, 근거" },
+        { "word": "flimsy", "ko": "빈약한, 설득력 없는" },
+        { "word": "cosmetics", "ko": "화장품" },
+        { "word": "slump", "ko": "급감하다, 폭락하다" },
+        { "word": "recession", "ko": "경기 침체, 불황" },
+        { "word": "suggest", "ko": "시사하다, 암시하다" },
+        { "word": "index", "ko": "지수, 지표" },
+        { "word": "reveal", "ko": "드러내다, 보여 주다" },
+        { "word": "appetite for", "ko": "~에 대한 욕구, 선호" },
+        { "word": "tidy", "ko": "깔끔한, 말끔하게 정리된" }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "headword": "trade down",
+      "pos": "v.",
+      "ko": "더 싼 것으로 바꾸다, 눈을 낮추다",
+      "example_en": "As grocery prices rose, many families traded down to store-brand products.",
+      "example_ko": "식료품 가격이 오르자 많은 가정이 유통업체 자체 브랜드 제품으로 눈을 낮췄다.",
+      "collocations": ["trade down to cheaper brands", "consumers trade down"],
+      "note": "down = 가격·등급의 아래쪽으로 '교환(trade)'한다. 반대는 trade up(더 비싼 것으로 갈아타다) — 유통·소비 기사에서 짝으로 나온다.",
+      "related": [
+        { "word": "trade up", "ko": "더 좋은(비싼) 것으로 바꾸다", "note": "정반대 방향 — 호황기·소득 증가 기사에 등장" },
+        { "word": "downgrade", "ko": "등급을 낮추다", "note": "downgrade는 신용등급·좌석 등급처럼 '남이 매기는 등급'을 낮출 때, trade down은 소비자가 스스로 고를 때" }
+      ]
+    },
+    {
+      "headword": "resignation",
+      "pos": "n.",
+      "ko": "체념; 사직(서)",
+      "example_en": "There was a mood of quiet resignation among voters who expected nothing to change.",
+      "example_ko": "아무것도 바뀌지 않으리라 예상한 유권자들 사이에는 조용한 체념의 분위기가 감돌았다.",
+      "collocations": ["a sense of resignation", "hand in one's resignation"],
+      "note": "resign은 re-(다시)+sign(서명) — 맡았던 자리를 '서명해 되돌려주다'→사직하다, 그리고 희망을 되돌려주다→체념하다. resign oneself to ~ = '~을 체념하고 받아들이다'.",
+      "family": [
+        { "word": "resign", "pos": "v.", "ko": "사직하다; (resign oneself to) 체념하고 받아들이다" },
+        { "word": "resigned", "pos": "a.", "ko": "체념한 — '사직한'이 아님에 주의" }
+      ]
+    },
+    {
+      "headword": "defiant",
+      "pos": "a.",
+      "ko": "반항적인, 굴하지 않는",
+      "example_en": "The CEO remained defiant, insisting the merger would go ahead despite the lawsuit.",
+      "example_ko": "그 CEO는 소송에도 불구하고 합병이 진행될 것이라고 고집하며 굴하지 않았다.",
+      "collocations": ["remain defiant", "a defiant gesture"],
+      "note": "de-(떨어져)+fi(믿음, faith와 같은 뿌리) — 상대에 대한 신뢰·복종에서 떨어져 나간다 → 반항. 같은 fi 뿌리: confident(함께 믿는=자신 있는), fidelity(충실).",
+      "family": [
+        { "word": "defy", "pos": "v.", "ko": "반항하다; (설명·예측을) 거부하다(defy description)" },
+        { "word": "defiance", "pos": "n.", "ko": "반항, 도전" }
+      ]
+    },
+    {
+      "headword": "rigged",
+      "pos": "a.",
+      "ko": "(불공정하게) 조작된, 짜고 친",
+      "example_en": "Many young workers believe the housing market is rigged in favor of existing owners.",
+      "example_ko": "많은 젊은 노동자들은 주택 시장이 기존 소유자에게 유리하게 짜여 있다고 믿는다.",
+      "collocations": ["a rigged system", "rigged against ~", "rig an election"],
+      "note": "rig는 원래 '배에 돛·밧줄을 설치하다'(oil rig = 석유 시추 설비) — 미리 장치를 해 둔다는 뜻이 '결과를 미리 짜 놓다=조작하다'로 번졌다.",
+      "related": [
+        { "word": "manipulate", "ko": "조작하다", "note": "manipulate는 사람·데이터를 교묘하게 다루는 일반어, rigged는 선거·경기·시스템 '판 자체'가 짜였다는 뉘앙스" }
+      ]
+    },
+    {
+      "headword": "unattainable",
+      "pos": "a.",
+      "ko": "이룰 수 없는, 도달할 수 없는",
+      "example_en": "For many renters, a down payment on a house has become an unattainable goal.",
+      "example_ko": "많은 세입자에게 주택 계약금은 이룰 수 없는 목표가 되었다.",
+      "collocations": ["an unattainable goal", "unattainable standards"],
+      "note": "attain = at-(~로)+tain(손에 닿다, tangible과 같은 뿌리) → 노력해서 '손에 넣다'. 목표·지위·수준처럼 애써 이르는 대상에 쓴다(achieve와 비슷하지만 더 격식).",
+      "family": [
+        { "word": "attain", "pos": "v.", "ko": "(노력해서) 이루다, 도달하다" },
+        { "word": "attainable", "pos": "a.", "ko": "달성 가능한" }
+      ]
+    },
+    {
+      "headword": "slump",
+      "pos": "v.",
+      "ko": "급감하다, 폭락하다; (n.) 부진, 불황",
+      "example_en": "Car sales slumped by 12 percent after interest rates were raised again.",
+      "example_ko": "금리가 다시 인상된 뒤 자동차 판매가 12퍼센트 급감했다.",
+      "collocations": ["sales slump", "a slump in demand", "slump to a record low"],
+      "note": "원래 '털썩 주저앉다'(slump into a chair) — 수치가 힘없이 주저앉는 그림. 명사로는 일시적 '부진'(a sales slump)에 잘 쓰여, 경제 전체의 recession보다 범위가 좁다.",
+      "related": [
+        { "word": "plummet", "ko": "곤두박질치다", "note": "plummet은 수직 낙하처럼 '급격함'이 핵심, slump는 '푹 꺼져 부진이 이어짐'이 핵심" },
+        { "word": "slum", "ko": "빈민가", "note": "철자가 비슷한 전혀 다른 단어 — p 하나 차이" }
+      ]
+    },
+    {
+      "headword": "flimsy",
+      "pos": "a.",
+      "ko": "(근거가) 빈약한; (물건이) 조잡한, 얇은",
+      "example_en": "The court dismissed the claim, saying it was based on flimsy evidence.",
+      "example_ko": "법원은 그 주장이 빈약한 증거에 기반한다며 기각했다.",
+      "collocations": ["flimsy evidence", "a flimsy excuse", "flimsy packaging"],
+      "note": "물리적으로 '얇고 쉽게 찢어지는'(flimsy tent) 뜻이 논리로 옮겨 가 '툭 치면 무너지는 근거·변명'이 된다. 반대말은 solid/sturdy evidence.",
+      "related": [
+        { "word": "sturdy", "ko": "튼튼한", "note": "flimsy의 물리적 반대말 — 가구·포장 설명에 짝으로 나온다" }
+      ]
+    },
+    {
+      "headword": "extravagant",
+      "pos": "a.",
+      "ko": "낭비하는, 사치스러운; 터무니없는",
+      "example_en": "The company cut extravagant perks such as first-class travel for executives.",
+      "example_ko": "회사는 임원 일등석 출장 같은 사치스러운 특전을 없앴다.",
+      "collocations": ["extravagant spending", "an extravagant claim"],
+      "note": "extra-(바깥으로)+vag(떠돌다, vague·vagabond와 같은 뿌리) — 적정선 '밖으로 떠돌아 나간' → 씀씀이가 지나친, 주장이 터무니없는.",
+      "family": [
+        { "word": "extravagance", "pos": "n.", "ko": "사치, 낭비" }
+      ],
+      "related": [
+        { "word": "lavish", "ko": "호화로운", "note": "lavish는 '아낌없이 푸짐한'(긍정도 가능: lavish praise), extravagant는 '선을 넘은 낭비'로 비판 뉘앙스가 강하다" }
+      ]
+    },
+    {
+      "headword": "belt-tightening",
+      "pos": "n.",
+      "ko": "긴축, 허리띠 졸라매기",
+      "example_en": "After years of belt-tightening, households are finally starting to spend again.",
+      "example_ko": "수년간 허리띠를 졸라맨 끝에 가계가 마침내 다시 소비를 시작하고 있다.",
+      "collocations": ["a period of belt-tightening", "tighten one's belt"],
+      "note": "한국어 '허리띠를 졸라매다'와 그림이 똑같은 표현이라 외우기 쉽다. 동사로는 tighten one's belt — 가계·기업 단위에 쓰고, 정부 정책 차원의 긴축은 austerity를 쓴다.",
+      "related": [
+        { "word": "austerity", "ko": "(정부의) 긴축", "note": "austerity는 정부 재정 정책 용어, belt-tightening은 개인·기업까지 포괄하는 구어적 표현" }
+      ]
+    },
+    {
+      "headword": "pent-up",
+      "pos": "a.",
+      "ko": "억눌린, 쌓여 있던",
+      "example_en": "Airlines are benefiting from pent-up demand for travel after the long downturn.",
+      "example_ko": "항공사들은 긴 불황 이후 억눌려 있던 여행 수요의 덕을 보고 있다.",
+      "collocations": ["pent-up demand", "pent-up frustration"],
+      "note": "pen(가축 우리, 가두다) + up — 우리 안에 '가둬 둔' 것이 문이 열리면 한꺼번에 쏟아진다. 경제 기사에서는 pent-up demand(보복 소비를 낳는 억눌린 수요)가 거의 공식처럼 쓰인다.",
+      "related": [
+        { "word": "repressed", "ko": "억압된", "note": "repressed는 감정·욕구를 심리적으로 누른 것, pent-up은 갇혀 있다가 '터져 나올' 에너지에 초점" }
+      ]
+    },
+    {
+      "headword": "consumer confidence",
+      "pos": "n.",
+      "ko": "소비자 신뢰(심리)",
+      "example_en": "Consumer confidence fell to its lowest level in two years as layoffs spread.",
+      "example_ko": "해고가 확산되면서 소비자 신뢰가 2년 만의 최저치로 떨어졌다.",
+      "collocations": ["consumer confidence index", "boost consumer confidence"],
+      "note": "confidence는 '자신감'만이 아니라 '(앞날에 대한) 믿음'. 한국 뉴스의 '소비자심리지수'가 바로 consumer confidence index — 지출을 앞서 보여 주는 선행지표로 쓰인다.",
+      "related": [
+        { "word": "consumer sentiment", "ko": "소비자 심리", "note": "거의 같은 뜻 — 조사 기관마다 이름만 다르다(미시간대는 sentiment, 컨퍼런스보드는 confidence)" }
+      ]
+    },
+    {
+      "headword": "pinch",
+      "pos": "n.",
+      "ko": "(경제적) 압박, 쪼들림; 꼬집기",
+      "example_en": "Small businesses are feeling the pinch of higher energy bills this winter.",
+      "example_ko": "올겨울 소상공인들은 오른 에너지 요금에 쪼들림을 겪고 있다.",
+      "collocations": ["feel the pinch", "in a pinch"],
+      "note": "'꼬집다'에서 왔다 — 돈이 모자라 살을 꼬집히듯 아픈 느낌이 feel the pinch. in a pinch는 '급할 때는, 여차하면'으로 뜻이 전혀 달라 따로 외워야 한다.",
+      "related": [
+        { "word": "squeeze", "ko": "압박, 쥐어짜기", "note": "squeeze는 소득·마진이 양쪽에서 '짓눌리는' 구조적 압박(a profit squeeze), pinch는 체감되는 쪼들림" }
+      ]
+    },
+    {
+      "headword": "countercyclical",
+      "pos": "a.",
+      "ko": "경기 역행적인(불황에 오히려 잘되는)",
+      "example_en": "Discount retailers are often seen as countercyclical businesses that thrive in a recession.",
+      "example_ko": "할인 소매점은 흔히 불황에 오히려 번창하는 경기 역행적 사업으로 여겨진다.",
+      "collocations": ["countercyclical stocks", "countercyclical policy"],
+      "note": "counter-(거슬러)+cyclical(경기 순환의) — 경기 흐름을 '거스르는'. 반대는 procyclical(경기와 같이 움직이는). 정책에 쓰면 '불황에 돈을 풀고 호황에 조이는' 경기 대응 정책이 된다.",
+      "family": [
+        { "word": "cycle", "pos": "n.", "ko": "순환, 주기" },
+        { "word": "cyclical", "pos": "a.", "ko": "순환적인, 경기를 타는" },
+        { "word": "procyclical", "pos": "a.", "ko": "경기 순응적인" }
+      ]
+    },
+    {
+      "headword": "aspirational",
+      "pos": "a.",
+      "ko": "동경의 대상이 되는, 상류층 지향의",
+      "example_en": "The brand markets itself as an aspirational label for young professionals.",
+      "example_ko": "그 브랜드는 젊은 전문직이 동경하는 브랜드로 스스로를 마케팅한다.",
+      "collocations": ["aspirational brand", "aspirational lifestyle"],
+      "note": "aspire(열망하다) — a-(~로)+spire(숨 쉬다, inspire·respire와 같은 뿌리): 그쪽을 향해 숨을 몰아쉬다. 마케팅에서 aspirational은 '지금은 못 가졌지만 갖고 싶은'이라는 뜻.",
+      "family": [
+        { "word": "aspire", "pos": "v.", "ko": "열망하다(aspire to)" },
+        { "word": "aspiration", "pos": "n.", "ko": "열망, 포부" }
+      ]
+    },
+    {
+      "headword": "materialistic",
+      "pos": "a.",
+      "ko": "물질만능주의의, 물욕이 강한",
+      "example_en": "Critics argue that advertising makes children more materialistic.",
+      "example_ko": "비평가들은 광고가 아이들을 더 물질만능적으로 만든다고 주장한다.",
+      "collocations": ["a materialistic society", "materialistic values"],
+      "note": "material(물질) → materialism(물질주의) → materialistic. 비슷해 보이는 materialize는 '구체화되다, 실현되다'로 뜻이 완전히 다르다(The plan never materialized).",
+      "family": [
+        { "word": "materialism", "pos": "n.", "ko": "물질주의" },
+        { "word": "materialize", "pos": "v.", "ko": "실현되다, 나타나다 — 물욕과 무관" }
+      ]
+    },
+    {
+      "headword": "hedonic",
+      "pos": "a.",
+      "ko": "쾌락의, 즐거움과 관련된",
+      "example_en": "Researchers describe the hedonic treadmill, in which people quickly get used to new purchases.",
+      "example_ko": "연구자들은 사람들이 새로 산 물건에 금세 익숙해지는 '쾌락의 쳇바퀴'를 설명한다.",
+      "collocations": ["hedonic treadmill", "hedonic adaptation"],
+      "note": "그리스어 hēdonē(쾌락) — hedonism(쾌락주의)과 같은 뿌리. hedonic treadmill은 '아무리 사도 행복은 제자리로 돌아온다'는 개념으로 소비 심리 기사에 단골로 나온다.",
+      "family": [
+        { "word": "hedonism", "pos": "n.", "ko": "쾌락주의" },
+        { "word": "hedonistic", "pos": "a.", "ko": "쾌락주의적인" }
+      ]
+    },
+    {
+      "headword": "coping mechanism",
+      "pos": "n.",
+      "ko": "대처 기제, 스트레스 해소 수단",
+      "example_en": "For some people, online shopping has become a coping mechanism for stress.",
+      "example_ko": "어떤 사람들에게 온라인 쇼핑은 스트레스에 대처하는 수단이 되었다.",
+      "collocations": ["a healthy coping mechanism", "develop coping mechanisms"],
+      "note": "cope with(~에 대처하다, 버텨 내다)에서 나온 심리학 용어. 문제를 '해결'하는 것이 아니라 '견디게' 해 주는 방법이라는 뉘앙스 — 그래서 unhealthy coping mechanism(폭식·과소비)이라는 말도 쓴다.",
+      "related": [
+        { "word": "cope with", "ko": "대처하다, 견뎌 내다", "note": "deal with는 문제를 '처리'하는 쪽, cope with는 힘든 상황을 '버텨 내는' 쪽" }
+      ]
+    },
+    {
+      "headword": "shrewd",
+      "pos": "a.",
+      "ko": "약삭빠른, 판단이 예리한",
+      "example_en": "Shrewd investors bought the shares while prices were still low.",
+      "example_ko": "약삭빠른 투자자들은 가격이 아직 낮을 때 그 주식을 사들였다.",
+      "collocations": ["a shrewd move", "shrewd investor", "shrewd judgment"],
+      "note": "칭찬과 경계가 섞인 단어 — 실리를 정확히 계산할 줄 안다는 뜻이라 사업·투자 맥락에서는 칭찬(a shrewd move = 묘수)이지만, 사람 성격에 쓰면 '영악한'에 가까워진다.",
+      "related": [
+        { "word": "astute", "ko": "기민한, 통찰력 있는", "note": "거의 동의어지만 astute는 순수한 칭찬, shrewd는 '이익에 밝다'는 계산적 뉘앙스가 있다" }
+      ]
+    }
+  ]
+}
