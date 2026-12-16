@@ -1,0 +1,400 @@
+{
+  "date": "2026-12-16",
+  "words": [
+    {
+      "headword": "frost",
+      "pos": "n.",
+      "ko": "서리, 냉해",
+      "example_en": "An unexpected frost destroyed much of the region's orange crop overnight.",
+      "example_ko": "예기치 못한 서리가 하룻밤 사이에 그 지역 오렌지 작물의 상당 부분을 망쳐 놓았다.",
+      "collocations": [
+        "a hard frost",
+        "frost damage",
+        "frost-free"
+      ],
+      "note": "freeze(얼다)와 같은 뿌리 — '얼어붙은 것'이 frost. 동사로 쓰면 '(케이크에) 설탕을 입히다'(frosting)라는 뜻도 있어, 하얗게 덮는 이미지로 묶어 기억하면 된다.",
+      "family": [
+        {
+          "word": "frosty",
+          "pos": "a.",
+          "ko": "서리가 내린; (태도가) 쌀쌀맞은"
+        },
+        {
+          "word": "frosting",
+          "pos": "n.",
+          "ko": "(케이크의) 설탕 옷"
+        },
+        {
+          "word": "frostbite",
+          "pos": "n.",
+          "ko": "동상"
+        }
+      ]
+    },
+    {
+      "headword": "plantation",
+      "pos": "n.",
+      "ko": "대규모 농장(커피·고무·설탕 등 단일 작물)",
+      "example_en": "Many of the country's tea plantations are now owned by foreign investors.",
+      "example_ko": "그 나라의 차 농장 상당수는 현재 외국 투자자들 소유다.",
+      "collocations": [
+        "coffee plantation",
+        "rubber plantation"
+      ],
+      "note": "plant(심다) + -ation(명사화) = '심어 놓은 곳'. 일반 farm과 달리 열대 지역에서 한 작물만 대량 재배하는 농장을 가리키고, 식민지·노예 노동의 역사적 뉘앙스가 따라붙는다.",
+      "related": [
+        {
+          "word": "farm",
+          "ko": "농장",
+          "note": "가장 일반적인 농장 — plantation은 열대 단일작물 대농장에 한정"
+        },
+        {
+          "word": "estate",
+          "ko": "사유지; 농원",
+          "note": "차·와인 산지에서는 tea estate처럼 plantation 대신 쓰기도 한다"
+        }
+      ]
+    },
+    {
+      "headword": "futures",
+      "pos": "n.",
+      "ko": "선물(先物) (계약)",
+      "example_en": "Cocoa futures jumped 8% after reports of crop disease in West Africa.",
+      "example_ko": "서아프리카의 작물 병해 소식이 전해진 뒤 코코아 선물 가격이 8% 뛰었다.",
+      "collocations": [
+        "futures market",
+        "futures contract",
+        "oil futures"
+      ],
+      "note": "'미래(future)에 넘겨받을 물건'을 지금 값으로 미리 사고파는 계약이라 늘 복수형 futures로 쓴다. 반대로 지금 바로 주고받는 가격은 spot price(현물 가격).",
+      "related": [
+        {
+          "word": "spot price",
+          "ko": "현물 가격",
+          "note": "즉시 인도 가격 — futures price(선물 가격)와 짝으로 외운다"
+        },
+        {
+          "word": "options",
+          "ko": "옵션",
+          "note": "선물은 반드시 거래할 '의무', 옵션은 거래할 수 있는 '권리'"
+        }
+      ]
+    },
+    {
+      "headword": "deforestation",
+      "pos": "n.",
+      "ko": "삼림 벌채, 산림 파괴",
+      "example_en": "The new regulation bans imports of coffee and cocoa linked to deforestation.",
+      "example_ko": "새 규정은 삼림 파괴와 연관된 커피·코코아의 수입을 금지한다.",
+      "collocations": [
+        "illegal deforestation",
+        "halt deforestation"
+      ],
+      "note": "de-(제거) + forest + -ation = '숲을 없앰'. 반대말은 숲을 되살리는 reforestation(재조림), 원래 숲이 없던 곳에 새로 심는 건 afforestation(신규 조림)으로 구분된다.",
+      "family": [
+        {
+          "word": "deforest",
+          "pos": "v.",
+          "ko": "삼림을 벌채하다"
+        },
+        {
+          "word": "reforestation",
+          "pos": "n.",
+          "ko": "재조림(벤 곳에 다시 숲 조성)"
+        },
+        {
+          "word": "afforestation",
+          "pos": "n.",
+          "ko": "신규 조림(숲이 없던 곳에 조성)"
+        }
+      ]
+    },
+    {
+      "headword": "scorch",
+      "pos": "v.",
+      "ko": "(표면을) 태우다, 그을리다; 바싹 말리다",
+      "example_en": "A week-long heat wave scorched crops across the southern plains.",
+      "example_ko": "일주일간 이어진 폭염이 남부 평원 전역의 작물을 바싹 태워 버렸다.",
+      "collocations": [
+        "scorching heat",
+        "scorched earth"
+      ],
+      "note": "burn이 '불타 없어짐'이라면 scorch는 '겉만 누렇게·까맣게 그을림'. 형용사 scorching은 '타는 듯이 더운'으로 날씨 기사 단골(a scorching summer).",
+      "family": [
+        {
+          "word": "scorching",
+          "pos": "a.",
+          "ko": "타는 듯이 더운; 신랄한"
+        },
+        {
+          "word": "scorcher",
+          "pos": "n.",
+          "ko": "몹시 더운 날"
+        }
+      ],
+      "related": [
+        {
+          "word": "singe",
+          "ko": "(털·끝을) 살짝 그슬리다",
+          "note": "scorch보다 더 가볍게, 가장자리만 태울 때"
+        }
+      ]
+    },
+    {
+      "headword": "wilt",
+      "pos": "v.",
+      "ko": "(식물이) 시들다; (사람이) 기운이 빠지다",
+      "example_en": "Without water, the seedlings began to wilt within hours.",
+      "example_ko": "물이 없자 모종들은 몇 시간 만에 시들기 시작했다.",
+      "collocations": [
+        "wilt in the heat",
+        "wilting plants"
+      ],
+      "note": "wilt는 물이 부족해 '축 처지는' 단계라 물을 주면 되살아날 수 있지만, wither(이미 아는 단어)는 말라 비틀어져 회복이 어려운 단계 — 정도 차이로 구분한다.",
+      "related": [
+        {
+          "word": "wither",
+          "ko": "말라 죽다, 시들어 버리다",
+          "note": "wilt보다 심한 단계 — 바싹 말라 쪼그라듦"
+        },
+        {
+          "word": "droop",
+          "ko": "축 늘어지다",
+          "note": "식물 외에 어깨·눈꺼풀 등 무엇이든 아래로 처질 때"
+        }
+      ]
+    },
+    {
+      "headword": "hardy",
+      "pos": "a.",
+      "ko": "(혹독한 환경에) 강인한, 잘 견디는",
+      "example_en": "Farmers are switching to hardy grain varieties that need less water.",
+      "example_ko": "농민들은 물이 덜 필요한 강인한 곡물 품종으로 바꾸고 있다.",
+      "collocations": [
+        "hardy plants",
+        "a hardy breed"
+      ],
+      "note": "hard(단단한)에서 왔지만 뜻은 '견디는 힘이 센'. hardly(거의 ~않다)와는 뜻이 전혀 다르니 주의 — hard → hardy(강인한) / hardly(거의 ~ 않다)로 갈라진다.",
+      "related": [
+        {
+          "word": "hardly",
+          "ko": "거의 ~않다",
+          "note": "철자는 비슷하지만 부정 부사 — hardy와 무관"
+        },
+        {
+          "word": "robust",
+          "ko": "튼튼한, 견고한",
+          "note": "hardy는 생물의 내한·내열성, robust는 체계·경제·근거에도 두루 쓴다"
+        }
+      ]
+    },
+    {
+      "headword": "ripen",
+      "pos": "v.",
+      "ko": "익다, 숙성하다; 익히다",
+      "example_en": "Bananas are picked green and ripened in warehouses near the market.",
+      "example_ko": "바나나는 초록색일 때 따서 시장 근처 창고에서 익힌다.",
+      "collocations": [
+        "ripen evenly",
+        "ripen on the vine"
+      ],
+      "note": "형용사 + -en = '그렇게 되다/만들다' 동사 규칙: ripe(익은) → ripen, wide → widen, short → shorten. 'The time is ripe for ~'(~할 때가 무르익었다)도 함께 외우자.",
+      "family": [
+        {
+          "word": "ripe",
+          "pos": "a.",
+          "ko": "익은; (때가) 무르익은"
+        },
+        {
+          "word": "unripe",
+          "pos": "a.",
+          "ko": "덜 익은"
+        },
+        {
+          "word": "overripe",
+          "pos": "a.",
+          "ko": "너무 익은"
+        }
+      ]
+    },
+    {
+      "headword": "crossbreed",
+      "pos": "v.",
+      "ko": "(이종) 교배하다",
+      "example_en": "Scientists crossbred wild wheat with modern strains to improve disease resistance.",
+      "example_ko": "과학자들은 병 저항성을 높이려고 야생 밀을 현대 품종과 교배했다.",
+      "collocations": [
+        "crossbreed A with B",
+        "crossbred varieties"
+      ],
+      "note": "cross(엇갈려) + breed(낳다·기르다) = 서로 다른 품종을 엇갈려 길러 새 품종을 얻는 것. breed–bred–bred처럼 불규칙 변화라 crossbreed–crossbred–crossbred.",
+      "family": [
+        {
+          "word": "breed",
+          "pos": "v./n.",
+          "ko": "기르다, 번식하다; 품종"
+        },
+        {
+          "word": "breeder",
+          "pos": "n.",
+          "ko": "육종가, 사육자"
+        },
+        {
+          "word": "hybrid",
+          "pos": "n.",
+          "ko": "잡종, 혼합형 — crossbreed의 결과물"
+        }
+      ]
+    },
+    {
+      "headword": "palate",
+      "pos": "n.",
+      "ko": "미각, 입맛; 입천장",
+      "example_en": "The chef adjusted the recipe to suit local palates.",
+      "example_ko": "그 요리사는 현지인의 입맛에 맞게 조리법을 조정했다.",
+      "collocations": [
+        "a refined palate",
+        "suit local palates"
+      ],
+      "note": "원래 '입천장' → 맛을 느끼는 곳이라 '미각'으로 확장. 발음이 같은 palette(물감 팔레트)·pallet(화물 깔판)과 철자로 구분하고, palatable(맛있는; 받아들일 만한)이 이 단어의 형용사다.",
+      "related": [
+        {
+          "word": "palette",
+          "ko": "팔레트; 색조",
+          "note": "같은 발음 — 미술 쪽"
+        },
+        {
+          "word": "pallet",
+          "ko": "(지게차용) 화물 깔판",
+          "note": "같은 발음 — 물류 쪽, 토익 빈출"
+        }
+      ]
+    },
+    {
+      "headword": "bumper crop",
+      "pos": "n.",
+      "ko": "대풍작, 풍년",
+      "example_en": "A bumper crop in Brazil is expected to bring coffee prices down next year.",
+      "example_ko": "브라질의 대풍작으로 내년 커피 가격이 내려갈 것으로 예상된다.",
+      "collocations": [
+        "a bumper crop of",
+        "bumper harvest"
+      ],
+      "note": "bumper는 원래 '넘치도록 가득 채운 잔' → '유난히 큰·풍성한'. 자동차 범퍼와는 다른 뜻으로, a bumper year(대박 난 해)처럼 기업 실적 기사에도 쓰인다. 반대말은 crop failure(흉작).",
+      "related": [
+        {
+          "word": "crop failure",
+          "ko": "흉작",
+          "note": "bumper crop의 반대"
+        },
+        {
+          "word": "poor harvest",
+          "ko": "흉작",
+          "note": "일상 기사에서 crop failure보다 덜 극단적인 표현"
+        }
+      ]
+    },
+    {
+      "headword": "affordability",
+      "pos": "n.",
+      "ko": "(가격의) 감당 가능성, 적정 가격 수준",
+      "example_en": "Housing affordability has become the top concern for young voters.",
+      "example_ko": "주택 구입 부담 능력이 젊은 유권자들의 최대 관심사가 되었다.",
+      "collocations": [
+        "housing affordability",
+        "affordability crisis"
+      ],
+      "note": "afford(감당하다) + -able(~할 수 있는) + -ity(명사화). can't afford to ~는 '돈'뿐 아니라 '~할 여유가 없다(We can't afford to wait)'에도 쓰인다는 점이 핵심.",
+      "family": [
+        {
+          "word": "afford",
+          "pos": "v.",
+          "ko": "(금전·시간적으로) 감당하다"
+        },
+        {
+          "word": "affordable",
+          "pos": "a.",
+          "ko": "(가격이) 적당한, 감당할 만한"
+        },
+        {
+          "word": "unaffordable",
+          "pos": "a.",
+          "ko": "감당할 수 없는"
+        }
+      ]
+    },
+    {
+      "headword": "devastate",
+      "pos": "v.",
+      "ko": "황폐화하다, 큰 타격을 주다; (사람을) 망연자실하게 하다",
+      "example_en": "The hurricane devastated coastal towns and their fishing industry.",
+      "example_ko": "허리케인은 해안 마을과 그곳 어업을 초토화했다.",
+      "collocations": [
+        "devastating impact",
+        "be devastated by"
+      ],
+      "note": "vast(광대한, 텅 빈)와 같은 라틴 뿌리 vastus(텅 빈) — '완전히(de-) 텅 비게 만들다'. 사람에게 be devastated는 '정신적으로 무너지다'.",
+      "family": [
+        {
+          "word": "devastating",
+          "pos": "a.",
+          "ko": "파괴적인, 엄청난 충격의"
+        },
+        {
+          "word": "devastation",
+          "pos": "n.",
+          "ko": "황폐, 대참사"
+        }
+      ]
+    },
+    {
+      "headword": "absorb",
+      "pos": "v.",
+      "ko": "흡수하다; (비용·손실을) 떠안다; 몰두시키다",
+      "example_en": "The retailer chose to absorb the tariff rather than raise prices.",
+      "example_ko": "그 소매업체는 가격을 올리기보다 관세를 떠안는 쪽을 택했다.",
+      "collocations": [
+        "absorb the cost",
+        "absorb the shock",
+        "be absorbed in"
+      ],
+      "note": "경제 기사에서 absorb costs는 '비용을 자기가 떠안음' ↔ pass on costs(소비자에게 넘김). be absorbed in은 '~에 몰두하다'로 뜻이 바뀌니 주의.",
+      "family": [
+        {
+          "word": "absorption",
+          "pos": "n.",
+          "ko": "흡수; 몰두 — 철자 b→p 변화 주의"
+        },
+        {
+          "word": "absorbent",
+          "pos": "a.",
+          "ko": "흡수성의"
+        },
+        {
+          "word": "absorbing",
+          "pos": "a.",
+          "ko": "몰입하게 하는, 아주 재미있는"
+        }
+      ]
+    },
+    {
+      "headword": "dent",
+      "pos": "v./n.",
+      "ko": "(v.) 움푹 들어가게 하다, (수익·자신감 등을) 깎다 / (n.) 움푹 팬 곳, 타격",
+      "example_en": "Higher bean prices dented the coffee chain's quarterly profits.",
+      "example_ko": "원두 가격 상승이 그 커피 체인의 분기 이익을 갉아먹었다.",
+      "collocations": [
+        "dent profits",
+        "make a dent in"
+      ],
+      "note": "차 문짝이 '움푹 들어간' 이미지 그대로 수익·신뢰를 '깎아 먹는다'는 뜻으로 쓴다. make a dent in은 '(문제·빚을) 조금이라도 줄이다'로, 주로 부정문(barely made a dent)에서 '거의 줄이지 못했다'.",
+      "related": [
+        {
+          "word": "dint",
+          "ko": "by dint of = ~의 힘으로",
+          "note": "철자 비슷 — by dint of hard work(노력 덕분에)로만 쓰인다"
+        }
+      ]
+    }
+  ]
+}
