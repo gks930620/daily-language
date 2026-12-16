@@ -1,0 +1,313 @@
+{
+  "date": "2026-12-17",
+  "words": [
+    {
+      "headword": "luster",
+      "pos": "n.",
+      "ko": "광택, 윤기; 매력, 영광",
+      "example_en": "The scandal has taken some of the luster off the company's once-celebrated brand.",
+      "example_ko": "그 스캔들로 한때 칭송받던 회사 브랜드의 광채가 다소 바랬다.",
+      "collocations": [
+        "lose its luster",
+        "add luster to"
+      ],
+      "note": "어원: 라틴어 lustrare(빛나게 하다) — illustrate(빛을 비춰 밝히다=설명하다)·illustrious(빛나는=저명한)와 같은 뿌리. 앞에 lack이 붙으면 lackluster(광채 없는=시들한).",
+      "family": [
+        {
+          "word": "lustrous",
+          "pos": "a.",
+          "ko": "윤기 나는, 광택 있는"
+        },
+        {
+          "word": "illustrious",
+          "pos": "a.",
+          "ko": "저명한, 빛나는 — '삽화의'가 아님에 주의"
+        }
+      ]
+    },
+    {
+      "headword": "intrinsic",
+      "pos": "a.",
+      "ko": "고유한, 내재적인, 본질적인",
+      "example_en": "Gold has little intrinsic value beyond what people are willing to pay for it.",
+      "example_ko": "금은 사람들이 기꺼이 내려는 값을 넘어서는 내재적 가치가 거의 없다.",
+      "collocations": [
+        "intrinsic value",
+        "intrinsic motivation"
+      ],
+      "note": "intr-(안쪽) vs extr-(바깥) 짝으로 외운다: intrinsic(안에서 나오는) ↔ extrinsic(밖에서 주어지는). 심리학의 '내적 동기 vs 외적 보상' 대비에서 시사 빈출.",
+      "related": [
+        {
+          "word": "extrinsic",
+          "ko": "외적인, 외부에서 오는",
+          "note": "정반대 짝 — intrinsic motivation(스스로의 흥미) vs extrinsic rewards(돈·칭찬)"
+        },
+        {
+          "word": "inherent",
+          "ko": "내재된",
+          "note": "거의 동의어 — inherent는 '위험·결함이 본래 들어 있음'(inherent risk)에 더 자주 쓴다"
+        }
+      ]
+    },
+    {
+      "headword": "proposition",
+      "pos": "n.",
+      "ko": "(사업상) 제안; 명제, 주장",
+      "example_en": "Offering free delivery on small orders is a costly proposition for most retailers.",
+      "example_ko": "소액 주문에 무료 배송을 제공하는 것은 대부분의 소매업체에 비용이 많이 드는 일이다.",
+      "collocations": [
+        "value proposition",
+        "a costly proposition",
+        "a tough proposition"
+      ],
+      "note": "propose(제안하다) + -ition. 다만 proposal이 '구체적 제안서'라면 proposition은 '따져 볼 만한 일·명제'에 가깝다 — 'a risky proposition(위험한 일)'처럼 '~한 일'로 번역하면 자연스럽다.",
+      "related": [
+        {
+          "word": "proposal",
+          "ko": "제안(서); 청혼",
+          "note": "submit a proposal처럼 문서·계획으로서의 제안은 proposal"
+        }
+      ]
+    },
+    {
+      "headword": "oversupply",
+      "pos": "n.",
+      "ko": "공급 과잉",
+      "example_en": "An oversupply of new apartments has pushed rents down across the city.",
+      "example_ko": "신축 아파트 공급 과잉으로 도시 전역의 임대료가 떨어졌다.",
+      "collocations": [
+        "an oversupply of",
+        "chronic oversupply"
+      ],
+      "note": "over-(지나치게) 접두사 세트로 묶어 외운다: oversupply(공급 과잉)·overcapacity(설비 과잉)·overvalued(고평가된). 반대는 under-: undersupply·undervalued.",
+      "related": [
+        {
+          "word": "overcapacity",
+          "ko": "생산 설비 과잉",
+          "note": "oversupply는 시장에 '물건'이 남는 것, overcapacity는 '만들 능력'이 남는 것"
+        }
+      ]
+    },
+    {
+      "headword": "nosedive",
+      "pos": "n./v.",
+      "ko": "급락(하다), 곤두박질(치다)",
+      "example_en": "The airline's shares took a nosedive after it cut its profit forecast.",
+      "example_ko": "그 항공사 주가는 이익 전망을 낮춘 뒤 곤두박질쳤다.",
+      "collocations": [
+        "take a nosedive",
+        "go into a nosedive"
+      ],
+      "note": "비행기가 기수(nose)를 아래로 박고 수직 강하(dive)하는 모습 — '천천히 떨어짐'이 아니라 '갑자기 처박힘'의 이미지. 같은 계열로 plunge·plummet보다 더 구어적·극적.",
+      "related": [
+        {
+          "word": "tumble",
+          "ko": "(가격이) 폭락하다",
+          "note": "tumble은 '굴러떨어지다' — nosedive보다 약간 덜 극적인 하락에도 쓴다"
+        }
+      ]
+    },
+    {
+      "headword": "stranglehold",
+      "pos": "n.",
+      "ko": "목 조르기; (숨 막히는) 장악, 지배",
+      "example_en": "Two firms have a stranglehold on the country's cement market.",
+      "example_ko": "두 회사가 그 나라의 시멘트 시장을 완전히 장악하고 있다.",
+      "collocations": [
+        "have a stranglehold on",
+        "break the stranglehold"
+      ],
+      "note": "strangle(목을 조르다) + hold(쥐기) — 단순한 '지배'가 아니라 '경쟁자가 숨도 못 쉬게 틀어쥔' 부정적 뉘앙스. 독점 비판 기사에서 dominance보다 감정이 실린 말.",
+      "family": [
+        {
+          "word": "strangle",
+          "pos": "v.",
+          "ko": "목 졸라 죽이다; 억압하다"
+        }
+      ]
+    },
+    {
+      "headword": "rebrand",
+      "pos": "v.",
+      "ko": "브랜드(이미지)를 새로 바꾸다",
+      "example_en": "The bank rebranded itself as a technology company to attract younger customers.",
+      "example_ko": "그 은행은 젊은 고객을 끌기 위해 스스로를 기술 기업으로 탈바꿈시켰다.",
+      "collocations": [
+        "rebrand A as B",
+        "a major rebrand"
+      ],
+      "note": "re-(다시) + brand — 'rebrand A as B(A를 B로 포장하다)'가 핵심 틀. 실체는 그대로 두고 이름·이미지만 바꾼다는 비꼬는 뉘앙스로도 자주 쓰인다.",
+      "related": [
+        {
+          "word": "repackage",
+          "ko": "다시 포장하다",
+          "note": "물리적 재포장뿐 아니라 '기존 것을 새것처럼 내놓다'라는 비판에도 쓴다"
+        }
+      ]
+    },
+    {
+      "headword": "pedigree",
+      "pos": "n.",
+      "ko": "혈통, 족보; 내력, (뛰어난) 경력",
+      "example_en": "The new CEO has an impressive pedigree in the luxury goods sector.",
+      "example_ko": "새 CEO는 명품 업계에서 인상적인 경력을 지녔다.",
+      "collocations": [
+        "an impressive pedigree",
+        "academic pedigree"
+      ],
+      "note": "기억법: 중세 프랑스어 pied de grue(학의 발) — 족보의 갈래 선이 학의 발가락처럼 퍼진다는 데서 유래. 개·말의 '혈통'에서 사람·제품의 '훌륭한 이력'으로 뜻이 넓어졌다.",
+      "family": [
+        {
+          "word": "pedigreed",
+          "pos": "a.",
+          "ko": "혈통이 확실한"
+        }
+      ]
+    },
+    {
+      "headword": "hallmark",
+      "pos": "n.",
+      "ko": "특징, 전형적 표지; (귀금속) 품질 각인",
+      "example_en": "Attention to detail is a hallmark of the company's products.",
+      "example_ko": "세부 사항에 대한 세심함은 그 회사 제품의 특징이다.",
+      "collocations": [
+        "a hallmark of",
+        "bear the hallmarks of"
+      ],
+      "note": "유래: 런던 금세공인 조합 회관(Goldsmiths' Hall)이 순도를 검증한 금·은에 찍던 마크(mark). 그래서 '진품임을 보여 주는 표지' → '~의 전형적 특징'이 되었다.",
+      "related": [
+        {
+          "word": "trademark",
+          "ko": "상표; 트레이드마크(특징)",
+          "note": "trademark는 법적 상표 또는 개인의 '트레이드마크', hallmark는 품질·성격을 드러내는 특징"
+        }
+      ]
+    },
+    {
+      "headword": "upstart",
+      "pos": "n./a.",
+      "ko": "신흥 강자, 갓 뜬 업체; 벼락출세한 사람",
+      "example_en": "The upstart airline has been stealing customers from established carriers.",
+      "example_ko": "그 신생 항공사는 기존 항공사들의 고객을 빼앗아 왔다.",
+      "collocations": [
+        "an upstart rival",
+        "upstart competitors"
+      ],
+      "note": "start up(갑자기 일어서다)에서 온 말. startup(창업 기업)과 글자 순서만 다르지만, upstart는 '기존 강자를 위협하는 건방진 신참'이라는 경계·폄하 뉘앙스가 있다.",
+      "related": [
+        {
+          "word": "startup",
+          "ko": "신생 기업",
+          "note": "중립적 용어 — upstart는 기존 업체 시선에서의 '도전자'"
+        }
+      ]
+    },
+    {
+      "headword": "eclipse",
+      "pos": "v./n.",
+      "ko": "(능가해서) 빛을 잃게 하다; 일식·월식",
+      "example_en": "Online sales are expected to eclipse in-store sales within five years.",
+      "example_ko": "온라인 매출이 5년 안에 매장 매출을 넘어설 것으로 예상된다.",
+      "collocations": [
+        "eclipse a record",
+        "be eclipsed by"
+      ],
+      "note": "천체가 다른 천체를 가려 빛을 없애는 '식(蝕)'에서 — 동사로는 '더 커져서 상대를 가려 버리다=능가하다'. surpass보다 '상대가 무색해진다'는 그림이 강하다.",
+      "related": [
+        {
+          "word": "overshadow",
+          "ko": "그늘지게 하다, 무색하게 하다",
+          "note": "비슷한 비유 — overshadow는 '그늘', eclipse는 '완전히 가림'"
+        }
+      ]
+    },
+    {
+      "headword": "dethrone",
+      "pos": "v.",
+      "ko": "왕좌에서 끌어내리다, (1위 자리를) 빼앗다",
+      "example_en": "The startup hopes to dethrone the market leader within a decade.",
+      "example_ko": "그 스타트업은 10년 안에 시장 선두를 끌어내리기를 바란다.",
+      "collocations": [
+        "dethrone the champion",
+        "dethrone the market leader"
+      ],
+      "note": "de-(제거) + throne(왕좌) — '자리에서 떼어 내다'. de-가 '빼앗다'인 같은 패턴: dethrone·depose(물러나게 하다)·defrost(성에 제거)·debug(버그 제거).",
+      "family": [
+        {
+          "word": "throne",
+          "pos": "n.",
+          "ko": "왕좌"
+        },
+        {
+          "word": "enthrone",
+          "pos": "v.",
+          "ko": "왕위에 앉히다 — 정반대 짝"
+        }
+      ]
+    },
+    {
+      "headword": "sticker shock",
+      "pos": "n.",
+      "ko": "(예상보다 높은) 가격표를 보고 받는 충격",
+      "example_en": "Many first-time buyers experience sticker shock when they see housing prices in the capital.",
+      "example_ko": "많은 첫 주택 구매자들이 수도의 집값을 보고 가격 충격을 받는다.",
+      "collocations": [
+        "experience sticker shock",
+        "avoid sticker shock"
+      ],
+      "note": "sticker = 가격표 스티커. 원래 미국 자동차 판매장에서 창문에 붙은 가격표를 보고 놀라는 데서 나온 말 — 물가·등록금·의료비 기사에 단골로 등장.",
+      "related": [
+        {
+          "word": "price tag",
+          "ko": "가격표; (총) 비용",
+          "note": "a $2 billion price tag처럼 '사업 비용'을 뜻하는 시사 표현"
+        }
+      ]
+    },
+    {
+      "headword": "opulent",
+      "pos": "a.",
+      "ko": "호화로운, 부유한",
+      "example_en": "The hotel's opulent lobby is decorated with marble and gold leaf.",
+      "example_ko": "그 호텔의 호화로운 로비는 대리석과 금박으로 장식되어 있다.",
+      "collocations": [
+        "opulent lifestyle",
+        "opulent interior"
+      ],
+      "note": "어원: 라틴어 opes(재산·부) — 눈에 보이는 화려함을 강조. luxurious가 '편안한 고급'이라면 opulent는 '부를 과시하는 번쩍임'에 더 가깝다.",
+      "family": [
+        {
+          "word": "opulence",
+          "pos": "n.",
+          "ko": "호화로움, 부유"
+        }
+      ],
+      "related": [
+        {
+          "word": "luxurious",
+          "ko": "고급스러운",
+          "note": "luxurious는 '안락함'까지, opulent는 '화려한 과시'에 초점"
+        }
+      ]
+    },
+    {
+      "headword": "embattled",
+      "pos": "a.",
+      "ko": "(비판·문제에) 시달리는, 궁지에 몰린",
+      "example_en": "The embattled CEO announced his resignation after months of criticism.",
+      "example_ko": "궁지에 몰린 CEO는 몇 달간의 비판 끝에 사임을 발표했다.",
+      "collocations": [
+        "embattled CEO",
+        "embattled government"
+      ],
+      "note": "em-(~의 상태로 만들다) + battle — '사방에서 공격받는 상태'. 뉴스 헤드라인에서 사람·기관 이름 앞에 붙는 단골 수식어(embattled minister).",
+      "related": [
+        {
+          "word": "besieged",
+          "ko": "포위된; 시달리는",
+          "note": "비슷한 군사 비유 — besieged by complaints(불만에 휩싸인)"
+        }
+      ]
+    }
+  ]
+}
