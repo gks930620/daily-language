@@ -1,0 +1,344 @@
+{
+  "schema_version": 1,
+  "lang": "en",
+  "date": "2026-12-18",
+  "passage_note": "사회·문화 — 몇 주마다 하나씩 사라지는 언어들, 마지막 화자와 함께 지워지는 지식과 지배적 공용어의 압력, 히브리어·웨일스어의 부활 사례, 그리고 '사전 속 언어는 박물관 유물'이라는 회의론(해설 기사)",
+  "sentences": [
+    {
+      "en": "Linguists estimate that one of the world's roughly 7,000 languages falls silent every few weeks, typically when its last elderly speakers die without having passed it on to their grandchildren.",
+      "ko": "언어학자들은 세계의 약 7,000개 언어 가운데 하나가 몇 주마다 침묵에 빠진다고 추정하는데, 대개 그 언어의 마지막 노년 화자들이 손주들에게 언어를 물려주지 못한 채 세상을 떠날 때다.",
+      "structure": "· one of the world's ~ languages falls : 주어의 핵심은 one이므로 단수동사 falls.\n· typically when ~ : 시간의 부사절이 앞 내용(언제 사라지는가)을 보충.\n· without having passed : 완료동명사 — 죽기 '이전에' 물려주지 않았음을 나타냄.\n· pass it on to ~ : 이어동사의 목적어가 대명사(it)이면 pass와 on 사이에 온다.",
+      "vocab_notes": [
+        { "word": "linguist", "ko": "언어학자" },
+        { "word": "estimate", "ko": "추정하다" },
+        { "word": "roughly", "ko": "대략" },
+        { "word": "fall silent", "ko": "침묵하다, (언어가) 사라지다" },
+        { "word": "every few weeks", "ko": "몇 주마다" },
+        { "word": "typically", "ko": "대개, 일반적으로" },
+        { "word": "elderly", "ko": "연로한, 노년의" },
+        { "word": "pass on A to B", "ko": "A를 B에게 물려주다" },
+        { "word": "grandchildren", "ko": "손주들" }
+      ]
+    },
+    {
+      "en": "Because many of these tongues were never written down, their loss erases not only words but a whole store of oral history, medicinal knowledge and ways of classifying nature that no translation can fully capture.",
+      "ko": "이런 언어 다수는 한 번도 글로 기록된 적이 없기 때문에, 그 상실은 단어뿐 아니라 구술로 전해진 역사, 약초에 관한 지식, 그리고 어떤 번역으로도 온전히 담아낼 수 없는 자연 분류 방식의 거대한 축적까지 지워 버린다.",
+      "structure": "· Because ~ : 이유의 부사절.\n· not only A but B : 상관접속사(but 뒤 also 생략).\n· oral history, medicinal knowledge and ways of ~ : A, B and C 명사구 병렬로 store of의 목적어.\n· that no translation can fully capture : 목적격 관계대명사 that, 선행사는 앞의 지식 묶음 — no가 주어에 붙은 부정 표현('어떤 번역도 ~ 못 한다').",
+      "vocab_notes": [
+        { "word": "tongue", "ko": "언어(본뜻은 혀)" },
+        { "word": "write down", "ko": "기록하다, 적어 두다" },
+        { "word": "loss", "ko": "상실" },
+        { "word": "erase", "ko": "지우다" },
+        { "word": "not only A but B", "ko": "A뿐 아니라 B도" },
+        { "word": "store", "ko": "축적, 저장고" },
+        { "word": "oral history", "ko": "구술사(입으로 전해진 역사)" },
+        { "word": "medicinal", "ko": "약효가 있는, 의약의" },
+        { "word": "classify", "ko": "분류하다" },
+        { "word": "translation", "ko": "번역" },
+        { "word": "capture", "ko": "(의미를) 담아내다, 포착하다" }
+      ]
+    },
+    {
+      "en": "Pressure from a dominant lingua franca, whether English, Spanish or Mandarin, often persuades parents that their mother tongue is a handicap rather than an asset, so they stop speaking it at home.",
+      "ko": "그것이 영어든 스페인어든 중국 표준어든, 지배적인 공용어의 압력은 흔히 부모들에게 자신의 모국어가 자산이 아니라 짐이라고 믿게 만들고, 그래서 그들은 집에서 그 언어를 쓰지 않게 된다.",
+      "structure": "· whether English, Spanish or Mandarin : 콤마 사이에 삽입된 양보 표현('~이든 ~이든').\n· persuade A that절 : 'A에게 ~라고 믿게 하다' — 무생물 주어(Pressure) 구문이라 '압력 때문에 부모들이 ~라고 믿게 된다'로 풀면 자연스럽다.\n· B rather than A : 'A라기보다 B'.\n· , so ~ : 결과를 잇는 등위접속사.",
+      "vocab_notes": [
+        { "word": "pressure", "ko": "압력" },
+        { "word": "dominant", "ko": "지배적인, 우세한" },
+        { "word": "lingua franca", "ko": "(서로 다른 언어 사용자 간) 공용어" },
+        { "word": "whether A, B or C", "ko": "A든 B든 C든" },
+        { "word": "Mandarin", "ko": "중국 표준어(만다린)" },
+        { "word": "persuade", "ko": "설득하다, 믿게 하다" },
+        { "word": "mother tongue", "ko": "모국어" },
+        { "word": "handicap", "ko": "불리한 조건, 짐" },
+        { "word": "rather than", "ko": "~라기보다, ~ 대신에" },
+        { "word": "asset", "ko": "자산" }
+      ]
+    },
+    {
+      "en": "Still, revival is not hopeless: Hebrew was brought back as an everyday spoken language, and Welsh, once punished in classrooms, is now taught to nearly every child in Wales.",
+      "ko": "그래도 부활이 가망 없는 일은 아니다. 히브리어는 일상에서 말하는 언어로 되살아났고, 한때 교실에서 쓰면 벌을 받던 웨일스어는 이제 웨일스의 거의 모든 아이에게 가르쳐진다.",
+      "structure": "· 콜론(:) 뒤에 앞 주장(가망 없지 않다)의 구체적 사례가 온다.\n· was brought back / is taught : 수동태.\n· Welsh, once punished in classrooms, is ~ : 콤마 사이 삽입된 과거분사구(which was 생략)가 주어 Welsh를 보충 — 주어와 동사 is가 멀리 떨어져 있다.",
+      "vocab_notes": [
+        { "word": "still", "ko": "그래도, 그럼에도" },
+        { "word": "revival", "ko": "부활, 재생" },
+        { "word": "hopeless", "ko": "가망 없는" },
+        { "word": "Hebrew", "ko": "히브리어" },
+        { "word": "bring back", "ko": "되살리다, 복원하다" },
+        { "word": "everyday", "ko": "일상의" },
+        { "word": "spoken language", "ko": "구어, 입으로 쓰는 언어" },
+        { "word": "Welsh", "ko": "웨일스어" },
+        { "word": "once", "ko": "한때" },
+        { "word": "punish", "ko": "처벌하다, 벌주다" },
+        { "word": "nearly", "ko": "거의" }
+      ]
+    },
+    {
+      "en": "Yet skeptics caution that a language preserved only in dictionaries and recordings is closer to a museum relic than a living tongue, and that unless young people choose to joke, argue and fall in love in it, no amount of funding will reverse its decline.",
+      "ko": "그러나 회의론자들은 사전과 녹음 속에만 보존된 언어는 살아 있는 언어라기보다 박물관 유물에 가깝다고, 그리고 젊은이들이 그 언어로 농담하고 말다툼하고 사랑에 빠지기를 스스로 택하지 않는 한 아무리 많은 돈을 쏟아도 쇠퇴를 되돌릴 수 없다고 경고한다.",
+      "structure": "· caution that ~, and that ~ : caution의 목적어인 that절 두 개가 and로 병렬.\n· a language preserved only in ~ : 과거분사구가 a language를 뒤에서 수식(수동 의미 '보존된').\n· closer to A than (to) B : 비교급 구문 'B보다 A에 가깝다'.\n· unless = if ~ not : '~하지 않는 한'.\n· no amount of N will ~ : 부정어가 주어에 붙은 구문 — '아무리 많은 N도 ~하지 못할 것이다'.\n· in it : it = the language, '그 언어로'.",
+      "vocab_notes": [
+        { "word": "yet", "ko": "그러나" },
+        { "word": "skeptic", "ko": "회의론자" },
+        { "word": "caution", "ko": "경고하다, 주의를 주다" },
+        { "word": "preserve", "ko": "보존하다" },
+        { "word": "recording", "ko": "녹음, 기록물" },
+        { "word": "closer to A than B", "ko": "B보다 A에 가까운" },
+        { "word": "relic", "ko": "유물, 잔재" },
+        { "word": "living", "ko": "살아 있는" },
+        { "word": "unless", "ko": "~하지 않는 한" },
+        { "word": "choose to", "ko": "~하기로 선택하다" },
+        { "word": "argue", "ko": "말다툼하다, 언쟁하다" },
+        { "word": "fall in love", "ko": "사랑에 빠지다" },
+        { "word": "no amount of", "ko": "아무리 많은 ~도 (…않다)" },
+        { "word": "funding", "ko": "자금 지원" },
+        { "word": "reverse", "ko": "되돌리다, 뒤집다" },
+        { "word": "decline", "ko": "쇠퇴, 감소" }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "headword": "moribund",
+      "pos": "a.",
+      "ko": "소멸 직전의, 빈사 상태의; 침체된",
+      "example_en": "Linguists classify a language as moribund once children no longer learn it at home.",
+      "example_ko": "언어학자들은 아이들이 더 이상 집에서 배우지 않게 되면 그 언어를 소멸 직전으로 분류한다.",
+      "collocations": ["a moribund language", "a moribund economy", "a moribund industry"],
+      "note": "어원: mori-(죽다) — mortal(죽을 운명의)·mortality(사망률)·mortgage(죽은 서약→담보)와 같은 뿌리. 경제 기사에선 '죽어 가는 = 침체된 시장·산업'에 자주 쓴다.",
+      "related": [
+        { "word": "dormant", "ko": "휴면 중인", "note": "dormant는 잠들어 있어 다시 깨어날 수 있는 상태, moribund는 죽어 가는 중인 상태" }
+      ]
+    },
+    {
+      "headword": "dialect",
+      "pos": "n.",
+      "ko": "방언, 사투리",
+      "example_en": "The call center hired staff who could understand the region's local dialects.",
+      "example_ko": "그 콜센터는 그 지역 방언을 알아들을 수 있는 직원을 채용했다.",
+      "collocations": ["a regional dialect", "a local dialect", "speak in dialect"],
+      "note": "어원: dia-(가로질러) + lect(말하다) — dialogue(대화)와 같은 dia-. 언어학에서 dialect는 '표준어보다 못한 말'이 아니라 한 언어의 지역·계층별 변종일 뿐이다.",
+      "family": [
+        { "word": "dialectal", "pos": "a.", "ko": "방언의" }
+      ],
+      "related": [
+        { "word": "accent", "ko": "억양, 말투", "note": "accent는 발음·억양만 다른 것, dialect는 어휘·문법까지 다른 것" }
+      ]
+    },
+    {
+      "headword": "lexicon",
+      "pos": "n.",
+      "ko": "어휘(목록), 어휘 체계",
+      "example_en": "'Doomscrolling' entered the everyday lexicon in just a few years.",
+      "example_ko": "'둠스크롤링'은 불과 몇 년 만에 일상 어휘로 자리 잡았다.",
+      "collocations": ["enter the lexicon", "the political lexicon"],
+      "note": "'enter the lexicon'(신조어가 일상어로 자리 잡다)은 시사 기사 단골 표현. lex-(말·단어) 계열로 lexical(어휘의)이 형용사다.",
+      "family": [
+        { "word": "lexical", "pos": "a.", "ko": "어휘의" }
+      ],
+      "related": [
+        { "word": "vocabulary", "ko": "어휘(력)", "note": "개인이 아는 어휘량엔 vocabulary, 한 언어·분야 전체의 어휘 체계엔 lexicon" }
+      ]
+    },
+    {
+      "headword": "bilingual",
+      "pos": "a.",
+      "ko": "두 언어를 쓰는, 이중 언어의",
+      "example_en": "The hotel is seeking a bilingual receptionist fluent in English and Japanese.",
+      "example_ko": "그 호텔은 영어와 일본어에 능통한 이중 언어 가능 접수 직원을 구하고 있다.",
+      "collocations": ["bilingual education", "bilingual staff", "bilingual signs"],
+      "note": "bi-(둘) + lingua(혀·언어). 접두사만 바꾸면 monolingual(한 언어), multilingual(여러 언어). lingua는 linguist·linguistics·lingua franca의 뿌리.",
+      "family": [
+        { "word": "monolingual", "pos": "a.", "ko": "한 언어만 쓰는" },
+        { "word": "multilingual", "pos": "a.", "ko": "여러 언어를 쓰는" },
+        { "word": "bilingualism", "pos": "n.", "ko": "이중 언어 사용" }
+      ]
+    },
+    {
+      "headword": "colloquial",
+      "pos": "a.",
+      "ko": "구어체의, 일상 대화체의",
+      "example_en": "The guidebook explains colloquial phrases that textbooks rarely teach.",
+      "example_ko": "그 안내서는 교과서가 거의 가르치지 않는 구어 표현을 설명해 준다.",
+      "collocations": ["colloquial English", "a colloquial expression"],
+      "note": "어원: col-(함께) + loqu-(말하다) — 함께 나누는 말. eloquent(유창한 = 밖으로 잘 말하는)·loquacious(수다스러운)와 같은 loqu.",
+      "family": [
+        { "word": "colloquially", "pos": "adv.", "ko": "구어로, 흔히 말하기를" }
+      ],
+      "related": [
+        { "word": "slang", "ko": "속어, 은어", "note": "slang은 특정 집단의 은어·속어, colloquial은 누구나 쓰는 편한 일상어(격식체 formal의 반대)" }
+      ]
+    },
+    {
+      "headword": "idiom",
+      "pos": "n.",
+      "ko": "관용구, 숙어",
+      "example_en": "Business idioms such as 'touch base' often confuse new overseas employees.",
+      "example_ko": "'touch base(연락하다)' 같은 비즈니스 관용구는 해외에서 온 신입 직원들을 자주 헷갈리게 한다.",
+      "collocations": ["an English idiom", "a common idiom"],
+      "note": "idi-(자기만의) — idiosyncrasy(개인 특유의 버릇)와 같은 뿌리: 그 언어'만의' 표현. 주의: 형용사 idiomatic은 '숙어가 많은'이 아니라 '원어민답게 자연스러운'이란 칭찬으로 쓰인다.",
+      "family": [
+        { "word": "idiomatic", "pos": "a.", "ko": "관용적인; (원어민처럼) 자연스러운" }
+      ]
+    },
+    {
+      "headword": "hegemony",
+      "pos": "n.",
+      "ko": "패권, 주도권",
+      "example_en": "The startup is challenging the hegemony of two tech giants in the search market.",
+      "example_ko": "그 스타트업은 검색 시장에서 두 거대 기술 기업의 패권에 도전하고 있다.",
+      "collocations": ["cultural hegemony", "challenge the hegemony of", "global hegemony"],
+      "note": "그리스어 hēgemōn(지도자)에서. 군사뿐 아니라 문화·경제의 '독주'에도 쓴다(the hegemony of English = 영어의 패권). 발음 [hɪˈdʒeməni].",
+      "family": [
+        { "word": "hegemonic", "pos": "a.", "ko": "패권적인" }
+      ],
+      "related": [
+        { "word": "dominance", "ko": "우세, 지배", "note": "dominance는 중립적인 '우세', hegemony는 구조적·장기적 지배라 비판적 뉘앙스가 강하다" }
+      ]
+    },
+    {
+      "headword": "nuance",
+      "pos": "n.",
+      "ko": "미묘한 차이, 뉘앙스",
+      "example_en": "Machine translation often misses the nuance of a polite refusal.",
+      "example_ko": "기계 번역은 정중한 거절에 담긴 미묘한 뉘앙스를 놓치는 경우가 많다.",
+      "collocations": ["subtle nuances", "capture the nuance", "lack nuance"],
+      "note": "프랑스어 nue(구름)에서 — 구름의 미세한 명암 차이. 형용사 nuanced는 '섬세한, 균형 잡힌'이라는 칭찬(a nuanced view)으로 시사 칼럼에 자주 나온다.",
+      "family": [
+        { "word": "nuanced", "pos": "a.", "ko": "미묘한 차이를 살린, 섬세한" }
+      ]
+    },
+    {
+      "headword": "lingua franca",
+      "pos": "n.",
+      "ko": "(서로 다른 언어 사용자 간) 공용어, 공통어",
+      "example_en": "English remains the lingua franca of international aviation.",
+      "example_ko": "영어는 여전히 국제 항공의 공용어다.",
+      "collocations": ["a global lingua franca", "serve as a lingua franca"],
+      "note": "이탈리아어로 '프랑크인의 언어' — 중세 지중해 상인들이 쓰던 혼합어에서 왔다. 법으로 정한 공용어가 아니라 '사실상 통용되는 공통어'라는 점이 핵심.",
+      "related": [
+        { "word": "official language", "ko": "공용어(법정)", "note": "official language는 법·제도로 정한 공용어, lingua franca는 실제로 서로 통하려고 쓰는 공통어" }
+      ]
+    },
+    {
+      "headword": "relic",
+      "pos": "n.",
+      "ko": "유물, 잔재",
+      "example_en": "Fax machines are a relic of the pre-internet office.",
+      "example_ko": "팩스기는 인터넷 이전 사무실의 유물이다.",
+      "collocations": ["a relic of the past", "a Cold War relic"],
+      "note": "어원: re-(뒤에) + lic(남기다, relinquish와 같은 뿌리) — 뒤에 남겨진 것. 시사에선 '시대에 뒤떨어진 제도·물건'을 꼬집는 말로 자주 쓴다.",
+      "related": [
+        { "word": "vestige", "ko": "흔적, 자취", "note": "vestige는 희미하게 남은 흔적, relic은 남아 있는 물건·제도 그 자체" }
+      ]
+    },
+    {
+      "headword": "resuscitate",
+      "pos": "v.",
+      "ko": "소생시키다, 되살리다",
+      "example_en": "The new owners are trying to resuscitate the struggling department store chain.",
+      "example_ko": "새 소유주들은 고전 중인 백화점 체인을 되살리려 애쓰고 있다.",
+      "collocations": ["resuscitate the economy", "attempt to resuscitate"],
+      "note": "원래 의학 용어 — CPR은 cardiopulmonary resuscitation(심폐소생술)의 약자. 기업·경제·전통 '살리기'에 비유로 쓰면 '거의 죽은 것을 응급으로 살린다'는 절박함이 담긴다.",
+      "family": [
+        { "word": "resuscitation", "pos": "n.", "ko": "소생(술)" }
+      ],
+      "related": [
+        { "word": "revive", "ko": "되살리다", "note": "revive는 일반적인 '되살리다', resuscitate는 숨이 멎기 직전의 것을 응급으로 살리는 느낌" }
+      ]
+    },
+    {
+      "headword": "mother tongue",
+      "pos": "n.",
+      "ko": "모국어",
+      "example_en": "Applicants whose mother tongue is not English must submit official test scores.",
+      "example_ko": "모국어가 영어가 아닌 지원자는 공인 시험 점수를 제출해야 한다.",
+      "collocations": ["in one's mother tongue", "a native tongue"],
+      "note": "tongue(혀)가 곧 '언어'를 뜻한다 — native tongue(모국어), slip of the tongue(말실수), hold one's tongue(입을 다물다). native language보다 정서적인 표현.",
+      "related": [
+        { "word": "native speaker", "ko": "원어민", "note": "mother tongue은 '언어'를, native speaker는 그 언어를 모국어로 쓰는 '사람'을 가리킨다" }
+      ]
+    },
+    {
+      "headword": "inadequate",
+      "pos": "a.",
+      "ko": "불충분한, 부적절한",
+      "example_en": "The audit found that staffing levels were inadequate for the peak season.",
+      "example_ko": "감사 결과 성수기에 대비한 인력 수준이 불충분한 것으로 나타났다.",
+      "collocations": ["inadequate funding", "woefully inadequate"],
+      "note": "in-(부정) + adequate(충분한). adequate는 ad-(~에) + equ-(같은) — 필요한 양과 '같아진' 상태. 사람에게 쓰면 '능력이 모자란'(feel inadequate = 자괴감이 들다)이 된다.",
+      "family": [
+        { "word": "adequate", "pos": "a.", "ko": "충분한, 적절한" },
+        { "word": "inadequacy", "pos": "n.", "ko": "불충분; 무능함, 자격지심" }
+      ]
+    },
+    {
+      "headword": "apprehensive",
+      "pos": "a.",
+      "ko": "걱정하는, 불안해하는",
+      "example_en": "Many investors are apprehensive about the upcoming earnings report.",
+      "example_ko": "많은 투자자가 곧 나올 실적 발표를 불안해하고 있다.",
+      "collocations": ["apprehensive about", "feel apprehensive"],
+      "note": "동사 apprehend는 '체포하다'와 '이해하다' 두 갈래인데, 형용사 apprehensive는 '(앞일을 미리 붙잡고) 불안한'으로 뜻이 또 갈라진다. 철자가 비슷한 comprehensive(포괄적인)와 혼동 주의.",
+      "family": [
+        { "word": "apprehend", "pos": "v.", "ko": "체포하다; 이해하다" },
+        { "word": "apprehension", "pos": "n.", "ko": "불안, 걱정; 체포" }
+      ],
+      "related": [
+        { "word": "comprehensive", "ko": "포괄적인", "note": "철자만 비슷 — comprehensive는 '전부 아우르는', apprehensive는 '불안한'" }
+      ]
+    },
+    {
+      "headword": "dispel",
+      "pos": "v.",
+      "ko": "(의심·오해를) 떨쳐 버리다, 불식시키다",
+      "example_en": "The CEO held a press conference to dispel rumors of a merger.",
+      "example_ko": "CEO는 합병설을 불식시키기 위해 기자회견을 열었다.",
+      "collocations": ["dispel rumors", "dispel the myth", "dispel concerns"],
+      "note": "어원: dis-(멀리) + pel(몰다) — expel(밖으로 몰다=추방)·compel(몰아붙이다=강요)·propel(앞으로 몰다=추진)과 같은 pel. 목적어는 늘 rumor·myth·fear 같은 '머릿속의 것'.",
+      "related": [
+        { "word": "disperse", "ko": "흩어지게 하다", "note": "disperse는 군중·연기 등 실체를 흩뜨리는 것, dispel은 의심·공포를 없애는 것" }
+      ]
+    },
+    {
+      "headword": "tenet",
+      "pos": "n.",
+      "ko": "신조, 교리, 원칙",
+      "example_en": "Transparency is a core tenet of the company's management philosophy.",
+      "example_ko": "투명성은 그 회사 경영 철학의 핵심 원칙이다.",
+      "collocations": ["a core tenet", "a basic tenet", "a central tenet"],
+      "note": "라틴어로 '그가 붙들고 있다'(ten- = hold) — 붙들고 놓지 않는 믿음. tenant(점유자)·tenure(재임)·retain(보유하다)과 같은 뿌리.",
+      "related": [
+        { "word": "tenant", "ko": "세입자", "note": "철자 혼동 주의 — tenet은 '신조', tenant는 '세입자'" }
+      ]
+    },
+    {
+      "headword": "commemorate",
+      "pos": "v.",
+      "ko": "기념하다, 기리다",
+      "example_en": "The city unveiled a statue to commemorate the port's 100th anniversary.",
+      "example_ko": "시는 항구 개항 100주년을 기념하기 위해 동상을 공개했다.",
+      "collocations": ["commemorate the anniversary", "a commemorative coin"],
+      "note": "com-(함께) + memor-(기억) — memory·memorial과 같은 뿌리로 '함께 기억하다'. celebrate(축하하다)와 달리 전쟁 희생자처럼 기쁘지 않은 일을 기릴 때도 쓴다.",
+      "family": [
+        { "word": "commemoration", "pos": "n.", "ko": "기념(식)" },
+        { "word": "commemorative", "pos": "a.", "ko": "기념하는, 기념의" }
+      ]
+    },
+    {
+      "headword": "subside",
+      "pos": "v.",
+      "ko": "가라앉다, 진정되다",
+      "example_en": "Flight delays are expected to subside once the storm passes.",
+      "example_ko": "폭풍이 지나가면 항공편 지연이 잦아들 것으로 예상된다.",
+      "collocations": ["the pain subsides", "demand subsides", "floodwaters subside"],
+      "note": "어원: sub-(아래) + sid-(앉다) — 아래로 내려앉다. reside(머물러 앉다=거주)·preside(앞에 앉다=주재)와 같은 sid. 명사 subsidence는 '지반 침하'.",
+      "family": [
+        { "word": "subsidence", "pos": "n.", "ko": "(지반) 침하; 진정" }
+      ],
+      "related": [
+        { "word": "subsidy", "ko": "보조금", "note": "철자만 비슷하고 뜻은 전혀 다르다 — subsidy는 정부 보조금" }
+      ]
+    }
+  ]
+}
