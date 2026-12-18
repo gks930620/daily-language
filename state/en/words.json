@@ -6165,6 +6165,51 @@
     },
     "dispel": {
       "added_on": "2026-12-18"
+    },
+    "harness": {
+      "added_on": "2026-12-19"
+    },
+    "maritime": {
+      "added_on": "2026-12-19"
+    },
+    "propel": {
+      "added_on": "2026-12-19"
+    },
+    "auxiliary": {
+      "added_on": "2026-12-19"
+    },
+    "gust": {
+      "added_on": "2026-12-19"
+    },
+    "voyage": {
+      "added_on": "2026-12-19"
+    },
+    "charter": {
+      "added_on": "2026-12-19"
+    },
+    "tonnage": {
+      "added_on": "2026-12-19"
+    },
+    "outfit": {
+      "added_on": "2026-12-19"
+    },
+    "payback period": {
+      "added_on": "2026-12-19"
+    },
+    "laggard": {
+      "added_on": "2026-12-19"
+    },
+    "dwarf": {
+      "added_on": "2026-12-19"
+    },
+    "lukewarm": {
+      "added_on": "2026-12-19"
+    },
+    "nimble": {
+      "added_on": "2026-12-19"
+    },
+    "versatile": {
+      "added_on": "2026-12-19"
     }
   }
 }

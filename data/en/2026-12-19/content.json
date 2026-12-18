@@ -1,0 +1,309 @@
+{
+  "schema_version": 1,
+  "lang": "en",
+  "date": "2026-12-19",
+  "passage_note": "환경·해운 — 화물선에 다시 돛을 단다? 바람을 이용하는 보조 추진 장치의 연료 절감 효과와, 긴 투자 회수 기간·'돈 내는 사람 따로, 이득 보는 사람 따로'라는 구조에 막힌 해운업계의 미지근한 반응(해설 기사)",
+  "sentences": [
+    {
+      "en": "For most of the past century, sails were seen as a quaint relic of maritime history, yet a growing number of cargo ships are now being outfitted with towering rotor sails that harness the wind to help propel them.",
+      "ko": "지난 한 세기 대부분 동안 돛은 해운 역사의 예스러운 유물로 여겨졌지만, 이제는 점점 더 많은 화물선이 바람을 이용해 배를 나아가게 돕는 우뚝 솟은 로터 돛을 장착하고 있다.",
+      "structure": "· were seen as ~ : see A as B(A를 B로 여기다)의 수동태 → A be seen as B.\n· yet은 등위접속사로 '그러나' — 앞 절(과거의 인식)과 뒤 절(현재의 변화)을 대조.\n· are now being outfitted with ~ : 현재진행 수동태(be being p.p.) — '지금 ~이 장착되고 있는 중'.\n· that harness ~ : 주격 관계대명사 that이 rotor sails를 수식.\n· help propel them : help + 동사원형(to 생략 가능) — '~하도록 돕다'.",
+      "vocab_notes": [
+        { "word": "sail", "ko": "돛" },
+        { "word": "be seen as", "ko": "~로 여겨지다" },
+        { "word": "quaint", "ko": "예스러운, 고풍스러운" },
+        { "word": "relic", "ko": "유물, 잔재" },
+        { "word": "maritime", "ko": "해양의, 해운의" },
+        { "word": "a growing number of", "ko": "점점 더 많은 ~" },
+        { "word": "cargo ship", "ko": "화물선" },
+        { "word": "outfit", "ko": "(장비를) 갖추게 하다, 장착하다" },
+        { "word": "towering", "ko": "우뚝 솟은, 매우 높은" },
+        { "word": "rotor sail", "ko": "로터 돛(회전하는 원통형 돛)" },
+        { "word": "harness", "ko": "(자연의 힘을) 이용하다" },
+        { "word": "propel", "ko": "나아가게 하다, 추진하다" }
+      ]
+    },
+    {
+      "en": "Operators of these auxiliary systems report fuel savings of five to twenty percent per voyage, depending on the route and how reliably favorable winds blow.",
+      "ko": "이런 보조 장치를 운용하는 회사들은 항로와 순풍이 얼마나 꾸준히 불어 주는지에 따라 항해 한 번에 5~20%의 연료 절감 효과를 보고 있다.",
+      "structure": "· depending on ~ : '~에 따라'라는 뜻의 전치사처럼 굳어진 분사 표현.\n· depending on의 목적어가 두 개: 명사(the route)와 간접의문문(how reliably favorable winds blow) — 간접의문문은 '의문사 + 주어 + 동사' 어순.\n· per voyage : per + 단수명사 = '~당'.",
+      "vocab_notes": [
+        { "word": "operator", "ko": "운영자, 운용 회사" },
+        { "word": "auxiliary", "ko": "보조의" },
+        { "word": "fuel savings", "ko": "연료 절감(분)" },
+        { "word": "per", "ko": "~당, ~마다" },
+        { "word": "voyage", "ko": "항해" },
+        { "word": "depending on", "ko": "~에 따라" },
+        { "word": "route", "ko": "항로, 경로" },
+        { "word": "reliably", "ko": "믿을 수 있게, 꾸준히" },
+        { "word": "favorable wind", "ko": "순풍(유리한 바람)" }
+      ]
+    },
+    {
+      "en": "Such figures may seem modest, yet they are hardly trivial in an industry whose fuel bill dwarfs almost every other operating cost and which accounts for nearly three percent of global emissions.",
+      "ko": "이런 수치는 대단치 않아 보일 수 있지만, 연료비가 다른 거의 모든 운영비를 압도하고 전 세계 배출량의 3% 가까이를 차지하는 산업에서는 결코 사소하지 않다.",
+      "structure": "· may seem modest : 조동사 may(~일지도 모른다) + seem + 형용사 보어.\n· hardly trivial : hardly는 부정어 '거의 ~않다' → '결코 사소하지 않다'(완곡한 강조).\n· whose fuel bill ~ : 소유격 관계대명사 whose — 'an industry의 연료비가'.\n· and which accounts for ~ : 같은 선행사(an industry)에 관계절 두 개가 and로 병렬 연결.",
+      "vocab_notes": [
+        { "word": "figure", "ko": "수치" },
+        { "word": "modest", "ko": "대단치 않은, 적당한" },
+        { "word": "hardly", "ko": "거의 ~않다" },
+        { "word": "trivial", "ko": "사소한" },
+        { "word": "fuel bill", "ko": "연료비" },
+        { "word": "dwarf", "ko": "왜소해 보이게 하다, 압도하다" },
+        { "word": "operating cost", "ko": "운영비" },
+        { "word": "account for", "ko": "(비율을) 차지하다" },
+        { "word": "emission", "ko": "배출(량)" }
+      ]
+    },
+    {
+      "en": "Even so, shipowners have given the technology a lukewarm reception, partly because the payback period can stretch to a decade and partly because the savings mostly go to the charterers who buy the fuel, not to the owners who buy the equipment.",
+      "ko": "그런데도 선주들은 이 기술에 시큰둥한 반응을 보여 왔는데, 한편으로는 투자 회수 기간이 10년까지 늘어질 수 있기 때문이고, 또 한편으로는 절감액이 장비를 사는 선주가 아니라 연료를 사는 용선주에게 대부분 돌아가기 때문이다.",
+      "structure": "· have given ~ : 현재완료(계속) — 과거부터 지금까지 줄곧 그런 반응.\n· give A B(4형식) : give the technology a lukewarm reception = 그 기술에 미지근한 환영을 보내다.\n· partly because ~ and partly because ~ : '한편으로는 ~ 때문이고, 또 한편으로는 ~ 때문'(이유 두 개를 나란히 제시).\n· to the charterers who ~, not to the owners who ~ : 'B가 아니라 A에게'의 대조 구문(A, not B) + 각 명사를 주격 관계대명사 who가 수식.",
+      "vocab_notes": [
+        { "word": "even so", "ko": "그렇다 하더라도, 그런데도" },
+        { "word": "shipowner", "ko": "선주(배 주인)" },
+        { "word": "lukewarm", "ko": "미지근한, 시큰둥한" },
+        { "word": "reception", "ko": "반응, 받아들임" },
+        { "word": "partly", "ko": "부분적으로, 한편으로는" },
+        { "word": "payback period", "ko": "투자 회수 기간" },
+        { "word": "stretch", "ko": "(기간이) 늘어나다" },
+        { "word": "decade", "ko": "10년" },
+        { "word": "charterer", "ko": "용선주(배를 빌려 쓰는 쪽)" },
+        { "word": "equipment", "ko": "장비" }
+      ]
+    },
+    {
+      "en": "Unless regulators make polluting more expensive, critics warn, wind power at sea will remain the preserve of a few trailblazers rather than going mainstream.",
+      "ko": "비평가들은 규제 당국이 오염을 더 비싸게 만들지 않는 한, 바다 위의 풍력은 대중화되기보다는 소수 선구자들의 전유물로 남을 것이라고 경고한다.",
+      "structure": "· Unless ~ : '~하지 않는 한'(= if ~ not) — 조건절이라 미래 내용도 현재시제(make).\n· make polluting more expensive : 5형식 make + 목적어(동명사 polluting) + 목적격보어(형용사).\n· critics warn : 문장 중간에 삽입된 전달절 — 원래 'Critics warn that unless ~'.\n· A rather than B : 'B라기보다는 A' — rather than going에서 going은 remain과 대비되는 동명사.",
+      "vocab_notes": [
+        { "word": "unless", "ko": "~하지 않는 한" },
+        { "word": "regulator", "ko": "규제 당국" },
+        { "word": "pollute", "ko": "오염시키다" },
+        { "word": "critic", "ko": "비평가, 비판론자" },
+        { "word": "warn", "ko": "경고하다" },
+        { "word": "remain", "ko": "~로 남다" },
+        { "word": "preserve", "ko": "(특정 집단의) 전유물, 독점 영역" },
+        { "word": "trailblazer", "ko": "선구자, 개척자" },
+        { "word": "rather than", "ko": "~라기보다는" },
+        { "word": "go mainstream", "ko": "주류가 되다, 대중화되다" }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "headword": "harness",
+      "pos": "v.",
+      "ko": "(자연의 힘·자원을) 이용하다, 활용하다",
+      "example_en": "The startup aims to harness tidal energy to power coastal factories.",
+      "example_ko": "그 스타트업은 조력 에너지를 이용해 해안 공장에 전력을 공급하는 것을 목표로 한다.",
+      "collocations": ["harness the power of", "harness solar energy", "harness technology"],
+      "note": "원래 명사 '마구(말에 채우는 장비)'. 말에 마구를 채워 그 힘을 부리듯, 바람·태양·기술처럼 제멋대로인 힘을 '길들여 쓴다'는 그림으로 외우자.",
+      "related": [
+        { "word": "utilize", "ko": "활용하다", "note": "utilize는 있는 것을 쓴다는 중립적 표현, harness는 큰 힘을 붙잡아 통제해 쓴다는 느낌이 강하다" }
+      ]
+    },
+    {
+      "headword": "maritime",
+      "pos": "a.",
+      "ko": "해양의, 해운의, 해사(海事)의",
+      "example_en": "The port city has a long maritime tradition dating back to the 15th century.",
+      "example_ko": "그 항구 도시는 15세기까지 거슬러 올라가는 오랜 해양 전통을 갖고 있다.",
+      "collocations": ["maritime law", "maritime industry", "maritime security"],
+      "note": "mar-는 '바다' — marine, submarine(바다 밑), mariner(선원)와 같은 뿌리. maritime은 바다 자체보다 '바다를 무대로 한 인간 활동(해운·무역·법)'에 붙는다.",
+      "related": [
+        { "word": "marine", "ko": "바다의, 해양 생물의", "note": "marine은 바다 그 자체·생물(marine life), maritime은 해운·법·무역 같은 인간 활동(maritime law)" }
+      ]
+    },
+    {
+      "headword": "propel",
+      "pos": "v.",
+      "ko": "추진하다, 나아가게 하다; (어떤 상태로) 몰아가다",
+      "example_en": "Strong overseas demand propelled the company's shares to a record high.",
+      "example_ko": "강한 해외 수요가 그 회사 주가를 사상 최고치로 끌어올렸다.",
+      "collocations": ["propel A to B", "propel growth"],
+      "note": "pro-(앞으로) + pel(밀다) = 앞으로 밀다. 같은 -pel 가족: expel(밖으로 밀다=추방), compel(함께 밀어붙이다=강요), repel(뒤로 밀다=격퇴).",
+      "family": [
+        { "word": "propeller", "pos": "n.", "ko": "프로펠러(추진기)" },
+        { "word": "propulsion", "pos": "n.", "ko": "추진(력)" },
+        { "word": "propellant", "pos": "n.", "ko": "추진제(로켓 연료 등)" }
+      ]
+    },
+    {
+      "headword": "auxiliary",
+      "pos": "a.",
+      "ko": "보조의, 예비의",
+      "example_en": "The hospital switched to its auxiliary generator during the blackout.",
+      "example_ko": "정전 동안 병원은 보조 발전기로 전환했다.",
+      "collocations": ["auxiliary power", "auxiliary staff"],
+      "note": "라틴어 auxilium(도움)에서. 문법 시간에 본 auxiliary verb(조동사 = 본동사를 '돕는' 동사)를 떠올리면 바로 외워진다.",
+      "related": [
+        { "word": "ancillary", "ko": "부수적인", "note": "ancillary는 본업에 딸린 부가 서비스·수입(ancillary revenue), auxiliary는 주된 장치·인력을 거드는 보조 장치·인력" }
+      ]
+    },
+    {
+      "headword": "gust",
+      "pos": "n.",
+      "ko": "돌풍, 일진광풍",
+      "example_en": "A sudden gust of wind knocked over the outdoor display stands.",
+      "example_ko": "갑작스러운 돌풍에 야외 진열대가 쓰러졌다.",
+      "collocations": ["a gust of wind", "strong gusts"],
+      "note": "바람의 세기·지속 구분: breeze(산들바람) < gust(짧게 '훅' 치는 돌풍) / gale(계속 부는 강풍). gust는 '짧고 갑작스러움'이 핵심.",
+      "family": [
+        { "word": "gusty", "pos": "a.", "ko": "돌풍이 부는" }
+      ],
+      "related": [
+        { "word": "gale", "ko": "강풍", "note": "gale은 오래 지속되는 강한 바람, gust는 순간적으로 몰아치는 바람" }
+      ]
+    },
+    {
+      "headword": "voyage",
+      "pos": "n.",
+      "ko": "항해, (배·우주선의) 긴 여행",
+      "example_en": "The container ship completed its maiden voyage from Busan to Rotterdam.",
+      "example_ko": "그 컨테이너선은 부산에서 로테르담까지의 첫 항해를 마쳤다.",
+      "collocations": ["maiden voyage", "long voyage"],
+      "note": "프랑스어 voie(길)에서 — 'Bon voyage(좋은 여행 되세요)'. 여행 단어 구분: trip(짧은 왕복), journey(긴 여정, 주로 육로), voyage(바다·우주의 긴 여행).",
+      "related": [
+        { "word": "journey", "ko": "여정", "note": "journey는 주로 육로의 긴 이동·인생 여정의 비유, voyage는 배나 우주선을 타고 하는 긴 여행" }
+      ]
+    },
+    {
+      "headword": "charter",
+      "pos": "v./n.",
+      "ko": "(배·비행기를) 전세 내다; 전세; 헌장",
+      "example_en": "The tour company chartered three planes to fly fans to the final.",
+      "example_ko": "그 여행사는 결승전 관람 팬들을 태우려고 비행기 세 대를 전세 냈다.",
+      "collocations": ["charter a flight", "charter flight", "the UN Charter"],
+      "note": "어원은 '종이·문서'(chart와 같은 뿌리). 권리를 문서로 보장한 것이 '헌장', 문서 계약으로 배·비행기를 통째로 빌리는 것이 '전세' — 두 뜻 모두 '문서'에서 갈라졌다.",
+      "family": [
+        { "word": "charterer", "pos": "n.", "ko": "용선주(배를 빌려 쓰는 쪽)" },
+        { "word": "chartered", "pos": "a.", "ko": "전세 낸; 공인된(chartered accountant 공인회계사)" }
+      ]
+    },
+    {
+      "headword": "tonnage",
+      "pos": "n.",
+      "ko": "(선박의) 톤수, 적재량; (화물의) 총 톤수",
+      "example_en": "Cargo tonnage at the port fell by 8 percent last year.",
+      "example_ko": "작년 그 항구의 화물 톤수는 8% 감소했다.",
+      "collocations": ["gross tonnage", "cargo tonnage"],
+      "note": "ton의 기원은 포도주 큰 통 'tun' — 배에 술통을 몇 개 실을 수 있느냐로 배 크기를 셌다. 그래서 tonnage는 무게보다 '배의 크기·적재 능력'을 가리키는 경우가 많다."
+    },
+    {
+      "headword": "outfit",
+      "pos": "v./n.",
+      "ko": "(장비를) 갖추게 하다; 옷 한 벌; (구어) 단체·회사",
+      "example_en": "All new buses will be outfitted with free Wi-Fi and USB chargers.",
+      "example_ko": "모든 신규 버스에는 무료 와이파이와 USB 충전기가 갖춰질 것이다.",
+      "collocations": ["be outfitted with", "a small outfit"],
+      "note": "'옷 한 벌'로만 알기 쉽지만 시사·비즈니스에서는 동사 be outfitted with(~을 장착하다)와 '작은 회사·조직(a small consulting outfit)'으로 자주 나온다. 공통 그림은 '필요한 것을 한 세트로 갖춤'."
+    },
+    {
+      "headword": "payback period",
+      "pos": "n.",
+      "ko": "투자 회수 기간",
+      "example_en": "With rising electricity prices, the payback period for rooftop solar panels has shrunk to about six years.",
+      "example_ko": "전기 요금이 오르면서 옥상 태양광 패널의 투자 회수 기간이 약 6년으로 줄었다.",
+      "collocations": ["a short payback period", "the payback period stretches to"],
+      "note": "pay back(갚다, 되돌려 받다) + period. 초기 투자금을 절감액·수익으로 다 '되찾는' 데 걸리는 시간. 주의: 명사 payback 단독은 '보복, 앙갚음'이라는 뜻도 있다.",
+      "related": [
+        { "word": "return on investment (ROI)", "ko": "투자 수익률", "note": "payback period는 '얼마나 걸려서' 회수하느냐(시간), ROI는 '얼마나 많이' 버느냐(비율)" }
+      ]
+    },
+    {
+      "headword": "laggard",
+      "pos": "n.",
+      "ko": "뒤처진 사람·기업·국가, 낙오자",
+      "example_en": "Once a laggard in electric vehicles, the automaker is now catching up fast.",
+      "example_ko": "한때 전기차 분야의 후발 주자였던 그 자동차 회사가 지금은 빠르게 따라잡고 있다.",
+      "collocations": ["a laggard in", "leaders and laggards"],
+      "note": "lag(뒤처지다) + -ard(부정적인 성질의 사람을 만드는 접미사). 같은 -ard: drunkard(술꾼), coward(겁쟁이). 그래서 laggard는 '굼뜬 놈' 뉘앙스가 깔려 있다.",
+      "related": [
+        { "word": "latecomer", "ko": "후발 주자", "note": "latecomer는 단지 늦게 들어온 쪽(중립), laggard는 굼떠서 뒤처진 쪽(비판적)" }
+      ]
+    },
+    {
+      "headword": "dwarf",
+      "pos": "v.",
+      "ko": "왜소해 보이게 하다, 훨씬 능가하다",
+      "example_en": "The cost of the cleanup dwarfs the fine the company was ordered to pay.",
+      "example_ko": "정화 비용은 그 회사가 내라고 명령받은 벌금을 훨씬 능가한다.",
+      "collocations": ["be dwarfed by", "dwarf the competition"],
+      "note": "명사 '난쟁이'가 동사가 되면 '옆에 있는 것을 난쟁이처럼 작아 보이게 하다' = 비교도 안 되게 크다. A dwarfs B = A가 B보다 훨씬 크다(주어가 큰 쪽)."
+    },
+    {
+      "headword": "lukewarm",
+      "pos": "a.",
+      "ko": "미지근한; (반응이) 시큰둥한, 열의 없는",
+      "example_en": "The new smartphone received a lukewarm response from reviewers.",
+      "example_ko": "그 신형 스마트폰은 리뷰어들에게서 시큰둥한 반응을 얻었다.",
+      "collocations": ["a lukewarm response", "lukewarm support"],
+      "note": "물 온도 → 감정 온도로 확장. 시사에서는 거의 항상 '반응·지지가 미지근한'이라는 비유로 쓰이며, 반대는 enthusiastic(열렬한).",
+      "related": [
+        { "word": "tepid", "ko": "미지근한", "note": "거의 동의어 — tepid가 더 격식체, 일상·기사에서는 lukewarm이 더 흔하다" }
+      ]
+    },
+    {
+      "headword": "nimble",
+      "pos": "a.",
+      "ko": "민첩한, 재빠른; (생각이) 기민한",
+      "example_en": "Smaller rivals proved more nimble in responding to changing customer tastes.",
+      "example_ko": "규모가 작은 경쟁사들이 변하는 고객 취향에 대응하는 데 더 민첩했다.",
+      "collocations": ["nimble fingers", "a nimble competitor"],
+      "note": "몸이 재빠른 것뿐 아니라 기업·조직이 '몸집이 가벼워 방향을 빨리 트는' 것을 칭찬할 때 경제 기사에서 자주 쓴다. 반대 이미지는 거대하고 굼뜬 behemoth.",
+      "related": [
+        { "word": "agile", "ko": "민첩한", "note": "거의 동의어 — agile은 IT의 '애자일 방식'처럼 조직 운영 용어로 굳었고, nimble은 손놀림·사고에도 두루 쓴다" }
+      ]
+    },
+    {
+      "headword": "versatile",
+      "pos": "a.",
+      "ko": "다재다능한; 다용도의",
+      "example_en": "This versatile van can be used for deliveries during the week and camping on weekends.",
+      "example_ko": "이 다용도 밴은 주중엔 배송용, 주말엔 캠핑용으로 쓸 수 있다.",
+      "collocations": ["a versatile material", "a versatile player"],
+      "note": "vers-는 '돌리다'(reverse 뒤집다, convert 바꾸다) — 이리저리 '돌려가며' 여러 용도로 쓸 수 있다는 뜻. 사람에게 쓰면 '팔방미인'.",
+      "family": [
+        { "word": "versatility", "pos": "n.", "ko": "다재다능함, 다용도성" }
+      ]
+    },
+    {
+      "headword": "trailblazer",
+      "pos": "n.",
+      "ko": "선구자, 개척자",
+      "example_en": "She was a trailblazer for women in the shipping industry.",
+      "example_ko": "그녀는 해운업계 여성들의 선구자였다.",
+      "collocations": ["a trailblazer in", "blaze a trail"],
+      "note": "blaze a trail = 숲에서 나무껍질에 흰 표시(blaze)를 깎아 내며 길을 내다. 여기서 blaze는 '불길'이 아니라 '표시'라는 다른 단어다. 남이 따라올 길을 먼저 낸 사람.",
+      "related": [
+        { "word": "pioneer", "ko": "개척자", "note": "거의 동의어 — pioneer는 동사(개척하다)로도 쓰이고, trailblazer는 '관행을 깬 첫 사람'이라는 칭찬 뉘앙스가 더 강하다" }
+      ]
+    },
+    {
+      "headword": "mainstream",
+      "pos": "n./a.",
+      "ko": "주류(의), 대세(의)",
+      "example_en": "Electric scooters have gone mainstream in many European cities.",
+      "example_ko": "전동 킥보드는 많은 유럽 도시에서 대중화되었다.",
+      "collocations": ["go mainstream", "mainstream media", "enter the mainstream"],
+      "note": "강의 본류(main stream)에서 온 비유. 'go mainstream(대중화되다)'은 틈새(niche)에 머물던 기술·문화가 다수에게 퍼질 때 쓰는 단골 표현.",
+      "related": [
+        { "word": "niche", "ko": "틈새", "note": "반대 개념 — niche에 머물다(remain niche) ↔ mainstream이 되다(go mainstream)" }
+      ]
+    },
+    {
+      "headword": "inaugural",
+      "pos": "a.",
+      "ko": "첫 번째의, 개시의; 취임의",
+      "example_en": "The airline's inaugural flight to Lisbon took off on Monday.",
+      "example_ko": "그 항공사의 리스본행 첫 취항편이 월요일에 이륙했다.",
+      "collocations": ["inaugural flight", "inaugural address", "inaugural season"],
+      "note": "고대 로마에서 새 관리 취임이나 새 사업 시작 전에 점술가(augur)가 길흉을 점친 데서 — '공식적으로 첫발을 떼는'. 대통령 '취임 연설'과 노선·행사의 '첫 회' 양쪽에 쓴다.",
+      "family": [
+        { "word": "inaugurate", "pos": "v.", "ko": "취임시키다; 개시하다" },
+        { "word": "inauguration", "pos": "n.", "ko": "취임(식); 개시" }
+      ]
+    }
+  ]
+}
