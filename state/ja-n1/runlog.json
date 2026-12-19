@@ -1099,7 +1099,11 @@
       "settled_at": "2026-12-18T21:45:38.433Z",
       "content_sha256": "c0c9db70fbf62458f83045926a2ac7ad7c925674e9eebf95323335bd0dfa1dc7",
       "notes": [],
-      "built_at": "2026-12-18T21:47:57.971Z"
+      "built_at": "2026-12-19T21:00:07.273Z"
+    },
+    "2026-12-20": {
+      "prepared_at": "2026-12-19T20:57:52.124Z",
+      "settled": false
     }
   }
 }

@@ -1,0 +1,342 @@
+{
+  "date": "2026-12-20",
+  "words": [
+    {
+      "headword": "salinization",
+      "pos": "n.",
+      "ko": "염분화, 염류화(토양·물에 소금기가 쌓이는 현상)",
+      "example_en": "Decades of poor irrigation have caused severe salinization of farmland in the region.",
+      "example_ko": "수십 년간의 잘못된 관개로 그 지역 농지에 심각한 염류화가 일어났다.",
+      "collocations": [
+        "soil salinization",
+        "freshwater salinization"
+      ],
+      "note": "어원: sal-(소금, 라틴어 sal) — salary(봉급)도 로마 병사에게 소금 살 돈을 준 데서 왔다는 설로 유명하다. saline(소금기 있는) + -ize(~화하다) + -ation(명사) 순으로 쌓인 단어.",
+      "family": [
+        {
+          "word": "saline",
+          "pos": "a.",
+          "ko": "소금기 있는; (n.) 식염수"
+        },
+        {
+          "word": "salinity",
+          "pos": "n.",
+          "ko": "염도"
+        },
+        {
+          "word": "desalinate",
+          "pos": "v.",
+          "ko": "(바닷물의) 염분을 제거하다"
+        }
+      ]
+    },
+    {
+      "headword": "chloride",
+      "pos": "n.",
+      "ko": "염화물",
+      "example_en": "Chloride levels in the city's reservoir have doubled over the past twenty years.",
+      "example_ko": "시 저수지의 염화물 농도는 지난 20년 동안 두 배로 늘었다.",
+      "collocations": [
+        "sodium chloride",
+        "chloride levels"
+      ],
+      "note": "-ide는 화학에서 '~화물'을 만드는 접미사 — oxide(산화물), dioxide(이산화물), fluoride(불화물). 소금(식염)의 정식 이름이 sodium chloride(염화나트륨)다.",
+      "related": [
+        {
+          "word": "chlorine",
+          "ko": "염소(원소)",
+          "note": "-ine은 원소 자체, -ide는 그 원소가 다른 것과 결합한 화합물 — 수영장 소독약 냄새는 chlorine"
+        }
+      ]
+    },
+    {
+      "headword": "de-icer",
+      "pos": "n.",
+      "ko": "제빙제, 결빙 방지제",
+      "example_en": "The airport switched to a less corrosive de-icer to protect its runways.",
+      "example_ko": "공항은 활주로를 보호하기 위해 부식성이 덜한 제빙제로 바꿨다.",
+      "collocations": [
+        "road de-icer",
+        "chemical de-icer"
+      ],
+      "note": "de-(제거) + ice + -er(~하는 것) = '얼음을 없애는 것'. de-가 '떼어 내다'인 다른 예: defrost(성에를 제거하다), dehumidifier(제습기).",
+      "family": [
+        {
+          "word": "de-ice",
+          "pos": "v.",
+          "ko": "얼음을 제거하다"
+        },
+        {
+          "word": "de-icing",
+          "pos": "n.",
+          "ko": "제빙 작업"
+        }
+      ]
+    },
+    {
+      "headword": "taint",
+      "pos": "v.",
+      "ko": "오염시키다; (명성을) 더럽히다",
+      "example_en": "The scandal tainted the company's reputation for years.",
+      "example_ko": "그 스캔들은 수년 동안 회사의 평판을 더럽혔다.",
+      "collocations": [
+        "tainted water",
+        "taint someone's reputation"
+      ],
+      "note": "물·음식뿐 아니라 평판·선거·증거에도 쓰는 게 핵심 — tainted evidence(오염된 증거), tainted money(부정한 돈). '조금만 섞여도 전체를 못 쓰게 만든다'는 뉘앙스.",
+      "related": [
+        {
+          "word": "contaminate",
+          "ko": "오염시키다",
+          "note": "contaminate는 주로 물리적 오염(물·토양), taint는 물리적 오염 + 평판·도덕적 오점까지"
+        },
+        {
+          "word": "stain",
+          "ko": "얼룩; 얼룩지게 하다",
+          "note": "stain은 눈에 보이는 얼룩이 기본 뜻, taint는 보이지 않게 스며든 오염"
+        }
+      ]
+    },
+    {
+      "headword": "aquatic",
+      "pos": "a.",
+      "ko": "수생의, 물속에 사는",
+      "example_en": "Even small increases in salinity can be lethal to aquatic insects.",
+      "example_ko": "염도가 조금만 올라가도 수생 곤충에게는 치명적일 수 있다.",
+      "collocations": [
+        "aquatic life",
+        "aquatic ecosystem"
+      ],
+      "note": "어원: aqua(물) — aquarium(수족관), aquifer(대수층), aqueduct(수로)가 같은 뿌리. 반대편 짝은 terrestrial(육상의, terra=땅).",
+      "related": [
+        {
+          "word": "marine",
+          "ko": "바다의, 해양의",
+          "note": "marine은 바다(짠물)에 한정, aquatic은 민물·바다 구분 없이 '물속' 전반"
+        }
+      ]
+    },
+    {
+      "headword": "traction",
+      "pos": "n.",
+      "ko": "(바퀴의) 접지력, 견인력; (생각·제품이) 호응을 얻음",
+      "example_en": "The idea of a four-day workweek has gained traction among younger employees.",
+      "example_ko": "주 4일 근무제라는 아이디어가 젊은 직원들 사이에서 호응을 얻고 있다.",
+      "collocations": [
+        "gain traction",
+        "lose traction"
+      ],
+      "note": "tract-(끌다) — 바퀴가 땅을 '붙잡고 끄는' 힘. 비즈니스에선 gain traction(바퀴가 헛돌지 않고 앞으로 나가듯 → 호응·추진력을 얻다)이 토익·시사 빈출. tractor(끄는 차)·attract(끌어당기다)·distract(딴 데로 끌다)와 같은 뿌리.",
+      "family": [
+        {
+          "word": "tractor",
+          "pos": "n.",
+          "ko": "트랙터"
+        },
+        {
+          "word": "attract",
+          "pos": "v.",
+          "ko": "끌어들이다"
+        },
+        {
+          "word": "retract",
+          "pos": "v.",
+          "ko": "(말을) 철회하다 — 뒤로 끌어당기다"
+        }
+      ]
+    },
+    {
+      "headword": "treacherous",
+      "pos": "a.",
+      "ko": "(길·날씨가) 위험한; 배신하는",
+      "example_en": "Freezing rain made the mountain roads treacherous overnight.",
+      "example_ko": "어는비 때문에 산길이 밤새 위험해졌다.",
+      "collocations": [
+        "treacherous conditions",
+        "treacherous roads"
+      ],
+      "note": "원래 뜻은 '배신하는'(treachery=배신). 길이나 얼음이 '멀쩡해 보이다가 배신한다' → 겉보기와 달리 위험한. 그래서 날씨 뉴스에서 black ice와 짝으로 자주 나온다.",
+      "family": [
+        {
+          "word": "treachery",
+          "pos": "n.",
+          "ko": "배신, 배반"
+        }
+      ]
+    },
+    {
+      "headword": "calibrate",
+      "pos": "v.",
+      "ko": "(계기·장비를) 정밀하게 조정하다, 보정하다",
+      "example_en": "The technician calibrates the scales every morning before the market opens.",
+      "example_ko": "기술자는 매일 아침 시장이 열기 전에 저울을 보정한다.",
+      "collocations": [
+        "calibrate equipment",
+        "carefully calibrated"
+      ],
+      "note": "caliber(구경·총알 지름)에서 온 말 — 총구 지름을 정확히 재듯 '눈금을 기준에 딱 맞춘다'. 비유로 '반응·정책의 강도를 적절히 맞추다'(a carefully calibrated response)로도 쓴다.",
+      "family": [
+        {
+          "word": "calibration",
+          "pos": "n.",
+          "ko": "보정, 눈금 조정"
+        },
+        {
+          "word": "caliber",
+          "pos": "n.",
+          "ko": "구경; (사람의) 역량, 자질"
+        }
+      ]
+    },
+    {
+      "headword": "scatter",
+      "pos": "v.",
+      "ko": "흩뿌리다; 흩어지다",
+      "example_en": "The company's offices are scattered across five countries.",
+      "example_ko": "그 회사의 사무소는 다섯 나라에 흩어져 있다.",
+      "collocations": [
+        "scattered showers",
+        "be scattered across"
+      ],
+      "note": "일기예보의 scattered showers는 '곳에 따라 소나기' — 토익 듣기 단골. 과거분사 scattered가 '여기저기 흩어진'이라는 형용사로 더 자주 쓰인다.",
+      "related": [
+        {
+          "word": "disperse",
+          "ko": "흩어지게 하다, 해산시키다",
+          "note": "disperse는 군중·연기 등이 '퍼져 사라지는' 느낌의 격식어, scatter는 물건을 아무렇게나 '뿌리는' 일상어"
+        }
+      ]
+    },
+    {
+      "headword": "diffuse",
+      "pos": "a.",
+      "ko": "넓게 퍼진, 분산된; (v.) 확산시키다, (긴장을) 완화하다",
+      "example_en": "The negotiator managed to diffuse tension between the two sides.",
+      "example_ko": "협상가는 양측 사이의 긴장을 누그러뜨리는 데 성공했다.",
+      "collocations": [
+        "diffuse responsibility",
+        "diffuse tension"
+      ],
+      "note": "dif-(따로따로) + fuse(붓다) = 사방으로 부어 퍼뜨리다. 형용사는 [디퓨-스], 동사는 [디퓨-즈]로 발음이 갈린다. 피해·책임이 diffuse하면 '누구 탓인지 딱 집기 어렵다'는 뉘앙스.",
+      "related": [
+        {
+          "word": "defuse",
+          "ko": "(폭탄의) 뇌관을 제거하다; (위기를) 진정시키다",
+          "note": "발음이 거의 같아 원어민도 혼동 — 긴장 완화는 엄밀히 defuse(de-fuse=도화선 제거)가 정석"
+        }
+      ],
+      "family": [
+        {
+          "word": "diffusion",
+          "pos": "n.",
+          "ko": "확산, 보급"
+        }
+      ]
+    },
+    {
+      "headword": "slush",
+      "pos": "n.",
+      "ko": "진창눈(반쯤 녹은 눈)",
+      "example_en": "Commuters waded through ankle-deep slush to reach the station.",
+      "example_ko": "통근자들은 발목까지 차오른 진창눈을 헤치고 역까지 걸어갔다.",
+      "collocations": [
+        "slush and ice",
+        "slush fund"
+      ],
+      "note": "slush fund는 '비자금' — 원래 배에서 고기 기름 찌꺼기(slush)를 팔아 몰래 모은 돈에서 유래. 시사 기사에서는 눈보다 이 뜻으로 더 자주 만난다.",
+      "family": [
+        {
+          "word": "slushy",
+          "pos": "a.",
+          "ko": "질척한"
+        }
+      ]
+    },
+    {
+      "headword": "tributary",
+      "pos": "n.",
+      "ko": "(강의) 지류",
+      "example_en": "Pollution from a single factory spread through every tributary of the river.",
+      "example_ko": "공장 한 곳에서 나온 오염이 그 강의 모든 지류로 퍼졌다.",
+      "collocations": [
+        "a tributary of the river",
+        "major tributary"
+      ],
+      "note": "tribute(공물·조공)와 같은 뿌리 — 작은 강이 큰 강에 물을 '바치는' 모습. 반대로 큰 강에서 갈라져 나가는 물줄기는 distributary(분류).",
+      "related": [
+        {
+          "word": "tribute",
+          "ko": "헌사, 찬사; 공물",
+          "note": "pay tribute to(~에게 경의를 표하다) — 같은 '바치다' 계열"
+        }
+      ]
+    },
+    {
+      "headword": "liable",
+      "pos": "a.",
+      "ko": "(법적) 책임이 있는; ~하기 쉬운",
+      "example_en": "The landlord was held liable for injuries caused by the broken stairs.",
+      "example_ko": "집주인은 부서진 계단 때문에 생긴 부상에 대해 책임이 있다고 판결받았다.",
+      "collocations": [
+        "be held liable for",
+        "be liable to + 동사원형"
+      ],
+      "note": "뜻이 둘로 갈린다: liable for + 명사 = '~에 법적 책임이 있는', liable to + 동사원형 = '~하기 쉬운'(Prices are liable to change. 가격은 변동될 수 있음 — 토익 공지문 단골).",
+      "related": [
+        {
+          "word": "reliable",
+          "ko": "믿을 수 있는",
+          "note": "철자만 비슷할 뿐 rely(의지하다)+able — liable과 뜻 연결이 전혀 없음"
+        },
+        {
+          "word": "likely",
+          "ko": "~할 것 같은",
+          "note": "liable to는 주로 '안 좋은 일이 일어나기 쉬운'에 쓰는 반면 likely는 중립"
+        }
+      ]
+    },
+    {
+      "headword": "litigious",
+      "pos": "a.",
+      "ko": "소송을 좋아하는, 툭하면 소송하는",
+      "example_en": "In such a litigious culture, doctors often order extra tests just to protect themselves.",
+      "example_ko": "그처럼 소송이 잦은 문화에서는 의사들이 그저 자신을 보호하려고 추가 검사를 지시하는 경우가 많다.",
+      "collocations": [
+        "litigious society",
+        "increasingly litigious"
+      ],
+      "note": "litigate(소송하다) → litigation(소송) → litigious(소송을 즐기는). -ious가 '그런 성향이 있는'을 만든다(cf. ambitious, rebellious). 이런 문화가 낳는 과잉 방어를 defensive medicine(방어 진료)이라 한다.",
+      "family": [
+        {
+          "word": "litigate",
+          "pos": "v.",
+          "ko": "소송하다"
+        },
+        {
+          "word": "litigant",
+          "pos": "n.",
+          "ko": "소송 당사자"
+        }
+      ]
+    },
+    {
+      "headword": "overkill",
+      "pos": "n.",
+      "ko": "과잉, 지나친 조치",
+      "example_en": "Hiring a lawyer to dispute a $20 parking fine seems like overkill.",
+      "example_ko": "20달러짜리 주차 위반 과태료에 이의를 제기하려고 변호사를 고용하는 건 지나친 것 같다.",
+      "collocations": [
+        "seem like overkill",
+        "a bit of overkill"
+      ],
+      "note": "원래 냉전기 군사 용어 — 적을 몇 번이고 죽이고도 남을 만큼의 핵무기(over+kill). 지금은 일상에서 '그렇게까지 할 필요는 없다'는 가벼운 핀잔으로 쓴다.",
+      "related": [
+        {
+          "word": "excessive",
+          "ko": "과도한",
+          "note": "excessive는 형용사(an excessive amount), overkill은 명사로 '과잉 대응 그 자체'를 가리킨다"
+        }
+      ]
+    }
+  ]
+}

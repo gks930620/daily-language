@@ -6210,6 +6210,51 @@
     },
     "versatile": {
       "added_on": "2026-12-19"
+    },
+    "salinization": {
+      "added_on": "2026-12-20"
+    },
+    "chloride": {
+      "added_on": "2026-12-20"
+    },
+    "de-icer": {
+      "added_on": "2026-12-20"
+    },
+    "taint": {
+      "added_on": "2026-12-20"
+    },
+    "aquatic": {
+      "added_on": "2026-12-20"
+    },
+    "traction": {
+      "added_on": "2026-12-20"
+    },
+    "treacherous": {
+      "added_on": "2026-12-20"
+    },
+    "calibrate": {
+      "added_on": "2026-12-20"
+    },
+    "scatter": {
+      "added_on": "2026-12-20"
+    },
+    "diffuse": {
+      "added_on": "2026-12-20"
+    },
+    "slush": {
+      "added_on": "2026-12-20"
+    },
+    "tributary": {
+      "added_on": "2026-12-20"
+    },
+    "liable": {
+      "added_on": "2026-12-20"
+    },
+    "litigious": {
+      "added_on": "2026-12-20"
+    },
+    "overkill": {
+      "added_on": "2026-12-20"
     }
   }
 }
