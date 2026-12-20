@@ -1,0 +1,330 @@
+{
+  "schema_version": 1,
+  "lang": "en",
+  "date": "2026-12-21",
+  "passage_note": "보건·과학 — 콘서트 뒤 귀울림은 다음 날이면 사라진다? 이어폰 세대의 '소리 없는' 청력 손실과 되돌릴 수 없는 달팽이관 손상, 그리고 '십대를 꾸짖지 말고 기기의 기본 음량 제한을 켜라'는 제안(해설 기사)",
+  "sentences": [
+    {
+      "en": "Anyone who has left a concert with a deafening ringing in their ears knows the sensation usually subsides by morning, which is precisely why so few treat it as a warning.",
+      "ko": "귀가 먹먹할 정도로 울리는 채 콘서트장을 나와 본 사람이라면 누구나 그 느낌이 대개 아침이면 가라앉는다는 것을 알고 있는데, 바로 그 때문에 그것을 경고로 받아들이는 사람이 거의 없다.",
+      "structure": "· Anyone who has left ~ : 주격 관계대명사 who절(현재완료 — 경험)이 Anyone을 수식하고, 동사는 knows.\n· knows (that) the sensation ~ subsides : 명사절 접속사 that 생략.\n· , which is precisely why ~ : 계속적 용법의 which가 앞 절 전체(아침이면 가라앉는다는 사실)를 받는다. 'which is why ~' = '그래서 ~하다'.\n· so few (people) treat it as ~ : few 뒤 people 생략, 'treat A as B' = 'A를 B로 여기다'.",
+      "vocab_notes": [
+        { "word": "leave a concert", "ko": "콘서트장을 나서다" },
+        { "word": "deafening", "ko": "귀청이 떨어질 듯한, 귀가 먹먹한" },
+        { "word": "ringing in one's ears", "ko": "귀울림, 귀에서 '삐-' 하는 소리" },
+        { "word": "sensation", "ko": "(신체의) 느낌, 감각" },
+        { "word": "subside", "ko": "(증상·소리·폭풍 등이) 가라앉다, 잦아들다" },
+        { "word": "precisely", "ko": "바로, 정확히" },
+        { "word": "treat A as B", "ko": "A를 B로 여기다/취급하다" },
+        { "word": "warning", "ko": "경고, 경고 신호" }
+      ]
+    },
+    {
+      "en": "Audiologists, however, argue that this temporary tinnitus signals strain on the delicate hair cells of the cochlea, and that the damage is irreversible, since these cells do not regenerate in humans.",
+      "ko": "그러나 청각학자들은 이 일시적인 이명이 달팽이관의 섬세한 유모세포(털세포)가 무리하고 있다는 신호이며, 인간의 경우 이 세포들이 재생되지 않기 때문에 그 손상은 되돌릴 수 없다고 주장한다.",
+      "structure": "· argue that ~, and that ~ : argue의 목적어인 that절 두 개가 and로 병렬 연결(두 번째 that을 생략하지 않아 두 주장이 따로임을 분명히 함).\n· signals strain on ~ : signal이 여기서는 동사('~의 신호가 되다'), strain은 명사('무리, 부담').\n· , since ~ : 이유의 부사절 접속사 since('~이므로') — '~이후로'가 아님에 주의.",
+      "vocab_notes": [
+        { "word": "audiologist", "ko": "청각학자, 청능사(청력 검사·관리 전문가)" },
+        { "word": "argue", "ko": "주장하다" },
+        { "word": "temporary", "ko": "일시적인" },
+        { "word": "tinnitus", "ko": "이명(귀울림)" },
+        { "word": "signal", "ko": "~의 신호가 되다, 나타내다" },
+        { "word": "strain", "ko": "무리, 부담, 손상" },
+        { "word": "delicate", "ko": "섬세한, 연약한" },
+        { "word": "hair cell", "ko": "유모세포(소리를 감지하는 털 달린 세포)" },
+        { "word": "cochlea", "ko": "달팽이관" },
+        { "word": "irreversible", "ko": "되돌릴 수 없는, 비가역적인" },
+        { "word": "regenerate", "ko": "재생되다" }
+      ]
+    },
+    {
+      "en": "The World Health Organization estimates that over a billion young people are at risk, less from loud venues than from earbuds worn for hours at decibel levels that would be illegal on a factory floor.",
+      "ko": "세계보건기구(WHO)는 10억 명이 넘는 젊은이들이 위험에 처해 있다고 추산하는데, 그 원인은 시끄러운 공연장이라기보다 공장 작업장이었다면 불법이었을 데시벨 수준으로 몇 시간씩 끼고 있는 이어폰이다.",
+      "structure": "· less from A than from B : 'A 때문이라기보다는 B 때문' — less A than B 비교 구문(B 쪽에 무게).\n· earbuds worn for hours : 과거분사구 worn ~ 이 earbuds를 뒤에서 수식('몇 시간씩 착용되는 이어폰').\n· that would be illegal on a factory floor : 주격 관계대명사절 안의 would는 가정법 — '(만약 공장이라면) 불법일' 이라는 숨은 조건.",
+      "vocab_notes": [
+        { "word": "estimate", "ko": "추산하다, 추정하다" },
+        { "word": "over a billion", "ko": "10억 이상" },
+        { "word": "at risk", "ko": "위험에 처한" },
+        { "word": "venue", "ko": "(공연·행사) 장소" },
+        { "word": "earbud", "ko": "귀에 꽂는 이어폰" },
+        { "word": "wear", "ko": "착용하다(worn은 과거분사)" },
+        { "word": "decibel", "ko": "데시벨(소리 크기의 단위)" },
+        { "word": "illegal", "ko": "불법인" },
+        { "word": "factory floor", "ko": "공장 작업 현장" }
+      ]
+    },
+    {
+      "en": "What makes the problem so insidious is that early loss is barely detectable, leaving many listeners oblivious until they struggle to follow conversations in noisy restaurants.",
+      "ko": "이 문제를 그토록 은밀하게 위험하게 만드는 것은 초기 청력 손실이 거의 감지되지 않는다는 점이며, 그 탓에 많은 사람이 시끄러운 식당에서 대화를 따라가기 힘들어질 때까지 까맣게 모르고 지낸다.",
+      "structure": "· What makes ~ insidious is that ~ : 관계대명사 what절이 주어, is가 동사, that절이 보어. 'make + 목적어 + 형용사' 5형식.\n· , leaving many listeners oblivious : 결과의 분사구문('그 결과 ~하게 만든다'). leave + 목적어 + 형용사 = '~을 …한 상태로 두다'.\n· until they struggle to follow ~ : until 부사절. struggle to V = '~하느라 애먹다'.",
+      "vocab_notes": [
+        { "word": "insidious", "ko": "(모르는 사이에) 서서히 퍼지는, 은밀히 해로운" },
+        { "word": "early loss", "ko": "초기 (청력) 손실" },
+        { "word": "barely", "ko": "거의 ~않는" },
+        { "word": "detectable", "ko": "감지할 수 있는" },
+        { "word": "leave A B", "ko": "A를 B한 상태로 두다" },
+        { "word": "listener", "ko": "듣는 사람(여기서는 이어폰 사용자)" },
+        { "word": "oblivious", "ko": "(문제를) 전혀 의식하지 못하는" },
+        { "word": "struggle to", "ko": "~하느라 애먹다" },
+        { "word": "follow a conversation", "ko": "대화를 따라가다" }
+      ]
+    },
+    {
+      "en": "Some researchers caution that these stark projections rest on self-reported habits, and argue that rather than admonishing teenagers, manufacturers should ship devices with volume limits switched on by default.",
+      "ko": "일부 연구자들은 이 냉혹한 전망치가 자기 보고식 습관 조사에 기대고 있다고 경고하며, 십대들을 훈계하기보다는 제조사들이 음량 제한 기능을 기본으로 켜 둔 채 기기를 출하해야 한다고 주장한다.",
+      "structure": "· caution that ~, and argue that ~ : 주어 Some researchers에 동사 caution·argue가 and로 병렬.\n· rather than admonishing teenagers : rather than + 동명사 = '~하기보다는'. 주절(manufacturers should ~)과 대비.\n· with volume limits switched on : 'with + 명사 + 과거분사' 부대상황 — '음량 제한이 켜진 채로'.",
+      "vocab_notes": [
+        { "word": "caution", "ko": "경고하다, 주의를 주다" },
+        { "word": "stark", "ko": "냉혹한, 극명한" },
+        { "word": "projection", "ko": "예측치, 전망" },
+        { "word": "rest on", "ko": "~에 근거하다, 기대다" },
+        { "word": "self-reported", "ko": "자기 보고식의(본인이 직접 답한)" },
+        { "word": "rather than", "ko": "~하기보다는" },
+        { "word": "admonish", "ko": "훈계하다, 타이르다" },
+        { "word": "manufacturer", "ko": "제조사" },
+        { "word": "ship", "ko": "출하하다, 출시하다" },
+        { "word": "volume limit", "ko": "음량 제한" },
+        { "word": "switch on", "ko": "켜다" },
+        { "word": "by default", "ko": "기본 설정으로" }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "headword": "tinnitus",
+      "pos": "n.",
+      "ko": "이명, 귀울림",
+      "example_en": "Musicians who perform without ear protection often develop chronic tinnitus in their forties.",
+      "example_ko": "귀 보호 장비 없이 공연하는 음악가들은 흔히 40대에 만성 이명이 생긴다.",
+      "collocations": ["suffer from tinnitus", "chronic tinnitus"],
+      "note": "라틴어 tinnire(딸랑거리다)에서 — '딸랑딸랑' 소리를 흉내 낸 의성어 뿌리. 발음은 '티나이터스/티니터스' 둘 다 쓰인다.",
+      "related": [
+        { "word": "ringing in the ears", "ko": "귀울림", "note": "일상 회화에서는 tinnitus 대신 이 표현을 더 많이 쓴다" }
+      ]
+    },
+    {
+      "headword": "decibel",
+      "pos": "n.",
+      "ko": "데시벨(dB, 소리 세기 단위)",
+      "example_en": "Prolonged exposure to sounds above 85 decibels can damage hearing.",
+      "example_ko": "85데시벨을 넘는 소리에 오래 노출되면 청력이 손상될 수 있다.",
+      "collocations": ["decibel level", "85 decibels"],
+      "note": "deci-(10분의 1) + bel(전화 발명가 Bell의 이름). 로그 단위라 10dB 오르면 에너지는 10배 — 85dB와 95dB는 '조금' 차이가 아니다.",
+      "related": [
+        { "word": "decimal", "ko": "소수의, 십진법의", "note": "같은 deci-(10) 뿌리 — decade(10년)도 같은 계열" }
+      ]
+    },
+    {
+      "headword": "cochlea",
+      "pos": "n.",
+      "ko": "달팽이관(내이의 청각 기관)",
+      "example_en": "A cochlear implant bypasses damaged hair cells and stimulates the auditory nerve directly.",
+      "example_ko": "인공 와우는 손상된 유모세포를 건너뛰고 청신경을 직접 자극한다.",
+      "collocations": ["inner ear and cochlea", "cochlear implant"],
+      "note": "그리스어 kokhlias(달팽이·나선 껍데기)에서 — 생김새 그대로 이름이 붙었다. 형용사형 cochlear는 '인공 와우(cochlear implant)'로 뉴스에 자주 나온다.",
+      "family": [
+        { "word": "cochlear", "pos": "a.", "ko": "달팽이관의" }
+      ]
+    },
+    {
+      "headword": "audiologist",
+      "pos": "n.",
+      "ko": "청각학자, 청능사",
+      "example_en": "The audiologist recommended a hearing test every two years for workers in noisy environments.",
+      "example_ko": "청각 전문가는 소음이 많은 환경에서 일하는 근로자에게 2년마다 청력 검사를 받으라고 권했다.",
+      "collocations": ["see an audiologist", "consult an audiologist"],
+      "note": "audi-(듣다) + -logy(학문) + -ist(사람). audi- 뿌리 하나로 audience(듣는 사람들=청중)·audition(들어 보는 것=오디션)·audible(들리는)이 다 풀린다.",
+      "family": [
+        { "word": "audiology", "pos": "n.", "ko": "청각학" },
+        { "word": "audible", "pos": "a.", "ko": "들리는" },
+        { "word": "inaudible", "pos": "a.", "ko": "들리지 않는" }
+      ]
+    },
+    {
+      "headword": "auditory",
+      "pos": "a.",
+      "ko": "청각의",
+      "example_en": "Some children process auditory information more slowly than visual information.",
+      "example_ko": "어떤 아이들은 청각 정보를 시각 정보보다 더 느리게 처리한다.",
+      "collocations": ["auditory nerve", "auditory processing"],
+      "note": "audi-(듣다) + -ory(~의). visual(시각의)·tactile(촉각의)·olfactory(후각의)와 함께 감각 형용사 세트로 외우자.",
+      "related": [
+        { "word": "auditorium", "ko": "강당, 객석", "note": "같은 뿌리 — '듣는 장소'. auditory는 형용사, auditorium은 장소 명사" },
+        { "word": "audit", "ko": "회계 감사", "note": "옛날 감사는 장부를 '소리 내어 읽어 듣는' 방식이었던 데서 — 뜻은 전혀 다르니 주의" }
+      ]
+    },
+    {
+      "headword": "irreversible",
+      "pos": "a.",
+      "ko": "되돌릴 수 없는, 비가역적인",
+      "example_en": "Experts warn that the decision could cause irreversible damage to the company's reputation.",
+      "example_ko": "전문가들은 그 결정이 회사의 평판에 돌이킬 수 없는 손상을 줄 수 있다고 경고한다.",
+      "collocations": ["irreversible damage", "irreversible decline"],
+      "note": "ir-(부정; r 앞에서 in-이 ir-로 바뀜) + reverse(뒤집다) + -ible(~할 수 있는). 같은 규칙: irregular·irrelevant·irresponsible.",
+      "family": [
+        { "word": "reverse", "pos": "v.", "ko": "뒤집다, 되돌리다" },
+        { "word": "irreversibly", "pos": "ad.", "ko": "돌이킬 수 없이" }
+      ],
+      "related": [
+        { "word": "irrevocable", "ko": "취소할 수 없는", "note": "irreversible은 상태·손상이 '원래대로 안 돌아오는', irrevocable은 결정·계약을 '철회할 수 없는'" }
+      ]
+    },
+    {
+      "headword": "deafening",
+      "pos": "a.",
+      "ko": "귀청이 터질 듯한; (침묵이) 의미심장한",
+      "example_en": "The government's silence on the scandal has been deafening.",
+      "example_ko": "그 스캔들에 대한 정부의 침묵은 오히려 귀가 따가울 만큼 의미심장하다.",
+      "collocations": ["deafening noise", "deafening silence"],
+      "note": "deaf(귀먹은) → deafen(귀먹게 하다) → deafening(귀먹게 할 듯한). 시사에서는 'deafening silence'(침묵 자체가 강한 메시지라는 비판)로 더 자주 나온다.",
+      "family": [
+        { "word": "deaf", "pos": "a.", "ko": "귀가 먹은" },
+        { "word": "deafen", "pos": "v.", "ko": "귀를 먹먹하게 하다" },
+        { "word": "deafness", "pos": "n.", "ko": "청각 장애, 난청" }
+      ]
+    },
+    {
+      "headword": "subside",
+      "pos": "v.",
+      "ko": "가라앉다, 진정되다, 잦아들다",
+      "example_en": "Airlines expect demand to subside after the holiday season.",
+      "example_ko": "항공사들은 연휴 시즌이 지나면 수요가 진정될 것으로 예상한다.",
+      "collocations": ["the pain subsides", "the storm subsides", "fears subside"],
+      "note": "sub-(아래로) + sidere(앉다) — '아래로 내려앉다'. 증상·폭풍·분노·물이 잦아드는 것 모두에 쓰고, 명사 subsidence는 '지반 침하'라는 전문 용어로 자주 쓰인다.",
+      "related": [
+        { "word": "subsidize", "ko": "보조금을 주다", "note": "철자가 비슷하지만 뿌리가 다르다(subsidy=지원). subside는 '가라앉다'" }
+      ]
+    },
+    {
+      "headword": "oblivious",
+      "pos": "a.",
+      "ko": "(~을) 의식하지 못하는, 깨닫지 못하는",
+      "example_en": "Many investors seemed oblivious to the risks building up in the housing market.",
+      "example_ko": "많은 투자자가 주택 시장에 쌓여 가는 위험을 의식하지 못하는 듯했다.",
+      "collocations": ["oblivious to the danger", "blissfully oblivious"],
+      "note": "oblivion(망각)의 형용사형 — '잊어버린 것처럼 전혀 신경 쓰지 않는'. 전치사 to/of와 짝을 이룬다(oblivious to the risks).",
+      "related": [
+        { "word": "unaware", "ko": "알지 못하는", "note": "unaware는 단순히 정보가 없음, oblivious는 바로 앞의 위험을 '못 알아챌 만큼 무심한' 뉘앙스" }
+      ]
+    },
+    {
+      "headword": "stark",
+      "pos": "a.",
+      "ko": "냉혹한, 극명한, 삭막한",
+      "example_en": "The report offers a stark warning about the cost of doing nothing.",
+      "example_ko": "그 보고서는 아무것도 하지 않을 때의 비용에 대해 냉혹한 경고를 던진다.",
+      "collocations": ["stark warning", "stark contrast", "stark reality"],
+      "note": "본래 '딱딱한·뻣뻣한' — 꾸밈 하나 없이 '적나라하게 드러난'이라는 감각. 'in stark contrast to ~(~와 극명하게 대조적으로)'는 시사 독해의 단골 구문.",
+      "family": [
+        { "word": "starkly", "pos": "ad.", "ko": "극명하게, 냉혹하게" }
+      ]
+    },
+    {
+      "headword": "admonish",
+      "pos": "v.",
+      "ko": "훈계하다, 꾸짖다; 충고하다",
+      "example_en": "The judge admonished the lawyers for repeatedly interrupting the witness.",
+      "example_ko": "판사는 증인의 말을 거듭 끊은 변호사들을 꾸짖었다.",
+      "collocations": ["admonish A for B", "gently admonish"],
+      "note": "ad-(~에게) + monere(경고하다) — monitor(감시하다)·monument(기억하게 하는 것)와 같은 뿌리. 'admonish A for B'(B한 일로 A를 훈계하다) 형태로 외우자.",
+      "family": [
+        { "word": "admonition", "pos": "n.", "ko": "훈계, 충고" }
+      ],
+      "related": [
+        { "word": "reprimand", "ko": "견책하다", "note": "reprimand는 공식적·징계성 질책, admonish는 그보다 가벼운 '타이름'" }
+      ]
+    },
+    {
+      "headword": "detectable",
+      "pos": "a.",
+      "ko": "감지할 수 있는, 탐지 가능한",
+      "example_en": "Traces of the chemical were detectable in the drinking water of several towns.",
+      "example_ko": "그 화학물질의 흔적이 여러 마을의 식수에서 검출되었다.",
+      "collocations": ["barely detectable", "detectable levels"],
+      "note": "de-(벗기다) + tegere(덮다) — '덮개를 벗겨 찾아내다'. detective(덮인 것을 벗기는 사람=탐정)와 같은 뿌리, 반대로 protect는 '앞을 덮다'.",
+      "family": [
+        { "word": "detect", "pos": "v.", "ko": "감지하다, 탐지하다" },
+        { "word": "detection", "pos": "n.", "ko": "탐지, 발견" },
+        { "word": "undetectable", "pos": "a.", "ko": "감지되지 않는" }
+      ]
+    },
+    {
+      "headword": "sensory",
+      "pos": "a.",
+      "ko": "감각의, 감각 기관의",
+      "example_en": "The museum offers quiet hours for visitors who experience sensory overload.",
+      "example_ko": "그 박물관은 감각 과부하를 겪는 방문객을 위해 조용한 시간대를 운영한다.",
+      "collocations": ["sensory overload", "sensory loss"],
+      "note": "sense에서 갈라지는 형용사 세트를 구분하자: sensory(감각의), sensitive(민감한), sensible(분별 있는 — '민감한'이 아님!), sensual(관능적인).",
+      "related": [
+        { "word": "sensible", "ko": "분별 있는, 합리적인", "note": "한국 학습자가 '민감한'으로 오해하기 쉬운 대표 혼동어 — 민감한은 sensitive" }
+      ]
+    },
+    {
+      "headword": "sobering",
+      "pos": "a.",
+      "ko": "정신이 번쩍 들게 하는, 경각심을 주는",
+      "example_en": "The latest figures are a sobering reminder of how fragile the recovery remains.",
+      "example_ko": "최신 수치는 경기 회복이 여전히 얼마나 취약한지를 정신이 번쩍 들게 일깨워 준다.",
+      "collocations": ["sobering reminder", "sobering statistics"],
+      "note": "sober(술 취하지 않은) → sober up(술이 깨다) → sobering(술이 확 깨게 하는). 들뜬 기대에 찬물을 끼얹는 통계·사실 앞에 붙는다.",
+      "family": [
+        { "word": "sober", "pos": "a.", "ko": "술 취하지 않은; 냉정한" },
+        { "word": "sobriety", "pos": "n.", "ko": "맑은 정신, 금주" }
+      ]
+    },
+    {
+      "headword": "screening",
+      "pos": "n.",
+      "ko": "(질병) 선별 검사; (영화) 상영",
+      "example_en": "Free hearing screenings will be offered at the community center next month.",
+      "example_ko": "다음 달 주민센터에서 무료 청력 선별 검사가 제공된다.",
+      "collocations": ["hearing screening", "cancer screening", "screening process"],
+      "note": "screen(체로 거르다)에서 — 많은 사람을 '걸러서' 이상 있는 사람을 찾는 검사. 채용에서도 'screen applicants(지원자를 걸러내다)'로 쓴다. 영화 '상영'과 뜻이 갈리니 문맥으로 구분.",
+      "family": [
+        { "word": "screen", "pos": "v.", "ko": "검사하다, 걸러내다; 상영하다" }
+      ]
+    },
+    {
+      "headword": "advisable",
+      "pos": "a.",
+      "ko": "권할 만한, 바람직한",
+      "example_en": "It is advisable to book accommodation early during the peak season.",
+      "example_ko": "성수기에는 숙소를 일찍 예약하는 것이 바람직하다.",
+      "collocations": ["it is advisable to", "highly advisable"],
+      "note": "advise(충고하다, 동사 — s 발음 [z]) vs advice(충고, 명사 — c 발음 [s])를 헷갈리지 않는 것이 토익 포인트. advisable은 'It is advisable to V' 가주어 구문으로 거의 고정.",
+      "family": [
+        { "word": "advise", "pos": "v.", "ko": "충고하다, 권고하다" },
+        { "word": "advice", "pos": "n.", "ko": "충고 — 불가산명사(an advice ×)" },
+        { "word": "inadvisable", "pos": "a.", "ko": "권할 수 없는, 현명하지 못한" }
+      ]
+    },
+    {
+      "headword": "recuperate",
+      "pos": "v.",
+      "ko": "회복하다, 기운을 되찾다; (손실을) 만회하다",
+      "example_en": "The CEO is recuperating at home after minor surgery and will return next week.",
+      "example_ko": "CEO는 가벼운 수술 후 자택에서 회복 중이며 다음 주에 복귀한다.",
+      "collocations": ["recuperate from surgery", "time to recuperate"],
+      "note": "re-(다시) + capere(잡다) — '다시 붙잡다'. recover와 같은 계열의 뿌리라 뜻도 비슷하지만, recuperate는 주로 병·피로 뒤 '몸을 추스르는' 과정에 쓴다.",
+      "family": [
+        { "word": "recuperation", "pos": "n.", "ko": "회복, 요양" }
+      ],
+      "related": [
+        { "word": "recoup", "ko": "(손실·비용을) 되찾다", "note": "recoup는 돈, recuperate는 주로 건강 — 둘 다 '되찾다'지만 대상이 갈린다" }
+      ]
+    },
+    {
+      "headword": "unbeknownst",
+      "pos": "ad.",
+      "ko": "(~가) 모르는 사이에, 몰래",
+      "example_en": "Unbeknownst to its customers, the company had been sharing their data with advertisers.",
+      "example_ko": "고객들이 모르는 사이에 그 회사는 고객 데이터를 광고주와 공유해 왔다.",
+      "collocations": ["unbeknownst to someone"],
+      "note": "un- + be- + known — '알려지지 않은 채로'. 거의 항상 'Unbeknownst to A, ~'(A는 모르는 채) 형태로 문장 맨 앞에 나와 반전을 예고한다. unbeknown도 같은 뜻.",
+      "related": [
+        { "word": "without one's knowledge", "ko": "~ 모르게", "note": "같은 뜻의 평이한 표현 — unbeknownst는 글말·기사체" }
+      ]
+    }
+  ]
+}
