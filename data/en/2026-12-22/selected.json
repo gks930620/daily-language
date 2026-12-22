@@ -1,0 +1,386 @@
+{
+  "date": "2026-12-22",
+  "words": [
+    {
+      "headword": "truce",
+      "pos": "n.",
+      "ko": "휴전, 정전",
+      "example_en": "The two sides agreed to a three-day truce to allow aid into the city.",
+      "example_ko": "양측은 구호물자가 도시로 들어갈 수 있도록 사흘간의 휴전에 합의했다.",
+      "collocations": [
+        "call a truce",
+        "a fragile truce",
+        "break a truce"
+      ],
+      "note": "어원: true·trust와 같은 뿌리로 원래 '믿음의 약속'. 서로 쏘지 않겠다는 말을 '믿는' 것이 truce다. 일상에서 다툼을 멈추자고 할 때도 Truce!라고 한다.",
+      "related": [
+        {
+          "word": "ceasefire",
+          "ko": "정전, 사격 중지",
+          "note": "ceasefire는 '사격을 멈춤(cease+fire)'이라는 행위 자체에, truce는 당분간 싸우지 않기로 한 약속에 초점"
+        },
+        {
+          "word": "armistice",
+          "ko": "정전 협정",
+          "note": "전쟁을 공식적으로 멈추는 협정 — 한국전쟁의 1953년 정전 협정이 armistice"
+        }
+      ]
+    },
+    {
+      "headword": "hostility",
+      "pos": "n.",
+      "ko": "적대감; (복수형) 교전",
+      "example_en": "The proposal was met with open hostility from local residents.",
+      "example_ko": "그 제안은 지역 주민들의 노골적인 적대감에 부딪혔다.",
+      "collocations": [
+        "open hostility",
+        "cessation of hostilities",
+        "hostility toward"
+      ],
+      "note": "단수와 복수의 뜻이 갈린다: hostility는 '적대감'이라는 감정, hostilities는 '교전·전투 행위'. 어원은 라틴어 hostis(적).",
+      "family": [
+        {
+          "word": "hostile",
+          "pos": "a.",
+          "ko": "적대적인 — hostile takeover는 '적대적 인수'"
+        }
+      ],
+      "related": [
+        {
+          "word": "hospitality",
+          "ko": "환대",
+          "note": "철자는 비슷하지만 뜻은 정반대 — hostility는 적대, hospitality는 손님을 반기는 환대"
+        }
+      ]
+    },
+    {
+      "headword": "envoy",
+      "pos": "n.",
+      "ko": "특사, 사절",
+      "example_en": "The president sent a special envoy to resume the stalled talks.",
+      "example_ko": "대통령은 교착된 회담을 재개하기 위해 특사를 파견했다.",
+      "collocations": [
+        "a special envoy",
+        "a peace envoy"
+      ],
+      "note": "어원: 프랑스어 envoyer(보내다) — 말 그대로 '보내진 사람'. 특정 임무를 띠고 파견된다는 점이 핵심이다.",
+      "related": [
+        {
+          "word": "ambassador",
+          "ko": "대사",
+          "note": "ambassador는 상대국에 상주하는 대표, envoy는 특정 사안을 위해 파견되는 특사로 자주 쓰인다"
+        }
+      ]
+    },
+    {
+      "headword": "broker",
+      "pos": "v.",
+      "ko": "(협상·거래를) 중재하다, 성사시키다",
+      "example_en": "The union leader helped broker a deal between workers and management.",
+      "example_ko": "그 노조 지도자는 노동자와 경영진 간의 합의를 성사시키는 데 도움을 주었다.",
+      "collocations": [
+        "broker a deal",
+        "broker a ceasefire",
+        "broker an agreement"
+      ],
+      "note": "명사로는 '중개인'(부동산·주식 브로커)이지만, 뉴스에서는 동사로 '가운데서 합의를 성사시키다'가 빈출. 우리말 '브로커'의 부정적 어감은 없다.",
+      "family": [
+        {
+          "word": "brokerage",
+          "pos": "n.",
+          "ko": "중개업; 중개 수수료"
+        }
+      ],
+      "related": [
+        {
+          "word": "mediate",
+          "ko": "중재하다",
+          "note": "mediate는 중간(medi-)에서 조정하는 과정에, broker는 합의를 실제로 성사시키는 결과에 무게"
+        }
+      ]
+    },
+    {
+      "headword": "faction",
+      "pos": "n.",
+      "ko": "파벌, 분파",
+      "example_en": "A dissatisfied faction within the party called for new leadership.",
+      "example_ko": "당내의 불만을 품은 한 파벌이 새 지도부를 요구했다.",
+      "collocations": [
+        "rival factions",
+        "warring factions",
+        "a faction within the party"
+      ],
+      "note": "큰 조직 '안에서' 갈라져 나온 무리라는 점이 핵심. 자기 편 이익만 챙긴다는 부정적 어감이 있어 중립적인 group과 다르다.",
+      "family": [
+        {
+          "word": "factional",
+          "pos": "a.",
+          "ko": "파벌의, 파벌 간의"
+        }
+      ],
+      "related": [
+        {
+          "word": "fraction",
+          "ko": "일부, 분수",
+          "note": "r 하나 차이 — fraction은 '깨진(fract-) 조각'이라 '작은 일부'라는 뜻"
+        }
+      ]
+    },
+    {
+      "headword": "belligerent",
+      "pos": "a.",
+      "ko": "호전적인, 공격적인; (명사) 교전국",
+      "example_en": "The airline refused to board a belligerent passenger who had shouted at staff.",
+      "example_ko": "항공사는 직원에게 고함을 지른 공격적인 승객의 탑승을 거부했다.",
+      "collocations": [
+        "a belligerent tone",
+        "a belligerent passenger"
+      ],
+      "note": "어원: belli-(전쟁) + ger-(수행하다) = '전쟁을 벌이는'. 사람에게 쓰면 '싸우려 드는', 명사로 쓰면 '교전국'이 된다.",
+      "family": [
+        {
+          "word": "belligerence",
+          "pos": "n.",
+          "ko": "호전성, 공격적 태도"
+        }
+      ],
+      "related": [
+        {
+          "word": "rebellion",
+          "ko": "반란",
+          "note": "같은 뿌리 bell-(전쟁) — re-(다시, 맞서) + 전쟁 = 들고일어나 싸움"
+        }
+      ]
+    },
+    {
+      "headword": "provoke",
+      "pos": "v.",
+      "ko": "유발하다, 촉발하다; 화나게 하다",
+      "example_en": "The decision to raise bus fares provoked widespread protests.",
+      "example_ko": "버스 요금을 올리기로 한 결정은 광범위한 시위를 촉발했다.",
+      "collocations": [
+        "provoke a reaction",
+        "provoke outrage",
+        "provoke debate"
+      ],
+      "note": "어원: pro-(앞으로) + voke(부르다) = 반응을 '앞으로 불러내다'. 주로 분노·논란 같은 강한 반응이 목적어로 온다. evoke(기억·감정을 불러일으키다)와 같은 뿌리.",
+      "family": [
+        {
+          "word": "provocation",
+          "pos": "n.",
+          "ko": "도발, 자극"
+        },
+        {
+          "word": "provocative",
+          "pos": "a.",
+          "ko": "도발적인, 자극적인"
+        }
+      ],
+      "related": [
+        {
+          "word": "evoke",
+          "ko": "(기억·감정을) 불러일으키다",
+          "note": "evoke는 추억·이미지를 은은하게 떠올리게 하고, provoke는 분노·항의처럼 격한 반응을 일으킨다"
+        }
+      ]
+    },
+    {
+      "headword": "animosity",
+      "pos": "n.",
+      "ko": "적대감, 반감",
+      "example_en": "Despite years of competition, there is no animosity between the two founders.",
+      "example_ko": "수년간의 경쟁에도 불구하고 두 창업자 사이에는 반감이 없다.",
+      "collocations": [
+        "personal animosity",
+        "animosity between",
+        "animosity toward"
+      ],
+      "note": "어원: anim-(마음, 숨). '마음에 품은 강한 기운'이 나쁜 쪽으로 굳어 '적개심'이 됐다. unanimous(한마음의=만장일치의)와 같은 뿌리.",
+      "related": [
+        {
+          "word": "hostility",
+          "ko": "적대감",
+          "note": "hostility는 겉으로 드러나는 적대적 태도까지, animosity는 마음속에 쌓인 깊은 반감에 초점"
+        }
+      ]
+    },
+    {
+      "headword": "precondition",
+      "pos": "n.",
+      "ko": "전제 조건",
+      "example_en": "The government refused to accept any preconditions for the talks.",
+      "example_ko": "정부는 회담을 위한 어떤 전제 조건도 받아들이기를 거부했다.",
+      "collocations": [
+        "without preconditions",
+        "a precondition for",
+        "set a precondition"
+      ],
+      "note": "pre-(미리) + condition(조건) = 시작하기 전에 먼저 충족돼야 하는 조건. 외교 뉴스의 단골 표현 without preconditions는 '조건 없이'로 통째로 외우면 좋다.",
+      "related": [
+        {
+          "word": "prerequisite",
+          "ko": "필수 요건, 선수 과목",
+          "note": "prerequisite는 자격·과목 등 갖춰야 할 요건에, precondition은 협상·합의의 조건에 잘 쓰인다"
+        }
+      ]
+    },
+    {
+      "headword": "flagrant",
+      "pos": "a.",
+      "ko": "노골적인, 명백한(나쁜 행위에)",
+      "example_en": "The inspectors described the incident as a flagrant violation of safety rules.",
+      "example_ko": "검사관들은 그 사건을 안전 규정의 노골적인 위반이라고 표현했다.",
+      "collocations": [
+        "a flagrant violation",
+        "flagrant disregard for"
+      ],
+      "note": "어원: flag-(타오르다) — 불길처럼 누구 눈에나 보일 만큼 뻔뻔한 잘못. 농구의 '플래그런트 파울'이 바로 이 단어다.",
+      "family": [
+        {
+          "word": "flagrantly",
+          "pos": "ad.",
+          "ko": "노골적으로"
+        }
+      ],
+      "related": [
+        {
+          "word": "fragrant",
+          "ko": "향기로운",
+          "note": "l과 r 하나 차이로 뜻이 전혀 다르다 — fragrant는 fragrance(향기)의 형용사"
+        }
+      ]
+    },
+    {
+      "headword": "disarm",
+      "pos": "v.",
+      "ko": "무장 해제하다; (적의·경계심을) 누그러뜨리다",
+      "example_en": "The rebels agreed to disarm in exchange for seats in parliament.",
+      "example_ko": "반군은 의회 의석을 받는 대가로 무장을 해제하기로 합의했다.",
+      "collocations": [
+        "agree to disarm",
+        "disarm a bomb",
+        "disarm critics"
+      ],
+      "note": "dis-(제거) + arm(무기). 무기뿐 아니라 '마음의 무장'도 푼다 — 그래서 a disarming smile은 '경계심을 풀게 하는 미소'라는 칭찬이다.",
+      "family": [
+        {
+          "word": "disarmament",
+          "pos": "n.",
+          "ko": "군비 축소, 무장 해제"
+        },
+        {
+          "word": "disarming",
+          "pos": "a.",
+          "ko": "경계심을 풀게 하는, 호감 가는"
+        },
+        {
+          "word": "armament",
+          "pos": "n.",
+          "ko": "군비, 무기"
+        }
+      ]
+    },
+    {
+      "headword": "skirmish",
+      "pos": "n.",
+      "ko": "소규모 충돌, 작은 접전",
+      "example_en": "A brief skirmish near the border left two soldiers injured.",
+      "example_ko": "국경 근처에서 벌어진 짧은 충돌로 군인 두 명이 다쳤다.",
+      "collocations": [
+        "a border skirmish",
+        "a minor skirmish"
+      ],
+      "note": "규모로 구분하면 쉽다: skirmish(우발적 소규모 충돌) < battle(전투) < war(전쟁). 비유로 정치인·기업 간의 '가벼운 설전'에도 쓴다.",
+      "related": [
+        {
+          "word": "clash",
+          "ko": "충돌",
+          "note": "clash는 규모와 무관하게 쓰고 의견·일정 충돌에도 쓰지만, skirmish는 '작고 짧은' 싸움이라는 뜻이 들어 있다"
+        }
+      ]
+    },
+    {
+      "headword": "allegiance",
+      "pos": "n.",
+      "ko": "충성, 지지",
+      "example_en": "Younger voters show less allegiance to any single political party.",
+      "example_ko": "젊은 유권자들은 특정 정당에 대한 충성도가 더 낮다.",
+      "collocations": [
+        "pledge allegiance to",
+        "political allegiance",
+        "switch allegiance"
+      ],
+      "note": "국가·정당·지도자처럼 '섬기는 대상'에 대한 공식적 충성. 미국의 '국기에 대한 맹세'가 the Pledge of Allegiance이다.",
+      "related": [
+        {
+          "word": "allegation",
+          "ko": "(증거 없는) 혐의 제기, 주장",
+          "note": "앞부분이 같아 헷갈리지만 allege(주장하다)의 명사로 충성과 무관"
+        },
+        {
+          "word": "loyalty",
+          "ko": "충성심, 의리",
+          "note": "loyalty는 친구·브랜드에도 쓰는 넓은 말, allegiance는 국가·집단에 대한 공식적 충성"
+        }
+      ]
+    },
+    {
+      "headword": "commend",
+      "pos": "v.",
+      "ko": "칭찬하다, 치하하다",
+      "example_en": "The manager commended the team for completing the project ahead of schedule.",
+      "example_ko": "관리자는 프로젝트를 예정보다 일찍 끝낸 것에 대해 팀을 치하했다.",
+      "collocations": [
+        "commend A for B",
+        "highly commended"
+      ],
+      "note": "praise보다 격식 있는 '공식적 칭찬'. recommend(추천하다)는 re- + commend, 즉 '좋다고 거듭 칭찬하다'로 연결하면 함께 외워진다.",
+      "family": [
+        {
+          "word": "commendable",
+          "pos": "a.",
+          "ko": "칭찬할 만한"
+        },
+        {
+          "word": "commendation",
+          "pos": "n.",
+          "ko": "칭찬, 표창"
+        }
+      ],
+      "related": [
+        {
+          "word": "command",
+          "ko": "명령하다",
+          "note": "모음 하나 차이 — commend는 칭찬하다, command는 명령하다"
+        }
+      ]
+    },
+    {
+      "headword": "designate",
+      "pos": "v.",
+      "ko": "지정하다, 지명하다",
+      "example_en": "The area has been designated as a smoke-free zone.",
+      "example_ko": "그 구역은 금연 구역으로 지정되었다.",
+      "collocations": [
+        "designate A as B",
+        "a designated area",
+        "a designated driver"
+      ],
+      "note": "어원: sign(표시) — '여기'라고 표시해 두는 것이 지정이다. 토익에서는 designated parking area(지정 주차 구역)처럼 과거분사형이 빈출.",
+      "family": [
+        {
+          "word": "designation",
+          "pos": "n.",
+          "ko": "지정; 명칭, 직함"
+        }
+      ],
+      "related": [
+        {
+          "word": "design",
+          "ko": "설계하다",
+          "note": "뿌리는 같지만 design은 '설계', designate는 '지정'으로 갈라졌다"
+        }
+      ]
+    }
+  ]
+}
