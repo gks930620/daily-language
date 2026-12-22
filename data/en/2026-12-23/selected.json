@@ -1,0 +1,385 @@
+{
+  "date": "2026-12-23",
+  "words": [
+    {
+      "headword": "cartographer",
+      "pos": "n.",
+      "ko": "지도 제작자",
+      "example_en": "Cartographers now rely on satellite images to update coastlines.",
+      "example_ko": "지도 제작자들은 이제 해안선을 갱신하기 위해 위성 사진에 의존한다.",
+      "collocations": [
+        "a professional cartographer",
+        "a medieval cartographer"
+      ],
+      "note": "어원: carto-(종이·지도, card·chart와 같은 뿌리) + -grapher(그리고 쓰는 사람). photographer(빛으로 그리는 사람)와 같은 구조다.",
+      "family": [
+        {
+          "word": "cartography",
+          "pos": "n.",
+          "ko": "지도 제작(술)"
+        }
+      ]
+    },
+    {
+      "headword": "depict",
+      "pos": "v.",
+      "ko": "그리다, 묘사하다",
+      "example_en": "The report depicts a labor market that is slowly recovering.",
+      "example_ko": "그 보고서는 서서히 회복 중인 노동 시장을 묘사하고 있다.",
+      "collocations": [
+        "depict A as B",
+        "vividly depict"
+      ],
+      "note": "어원: de- + pict(그리다). picture(그림)와 같은 뿌리라서 '그림처럼 보여 주다'로 기억하면 된다. 글·영상으로 묘사할 때도 쓴다.",
+      "family": [
+        {
+          "word": "depiction",
+          "pos": "n.",
+          "ko": "묘사, 서술"
+        }
+      ],
+      "related": [
+        {
+          "word": "describe",
+          "ko": "설명하다, 묘사하다",
+          "note": "describe는 말·글(scribe=쓰다)로 설명하는 것, depict는 그림·이미지처럼 보여 주는 것에 초점"
+        }
+      ]
+    },
+    {
+      "headword": "omit",
+      "pos": "v.",
+      "ko": "빠뜨리다, 생략하다",
+      "example_en": "Please make sure that no required information is omitted from the application form.",
+      "example_ko": "신청서에서 필수 정보가 누락되지 않도록 확인해 주세요.",
+      "collocations": [
+        "omit details",
+        "be omitted from the list"
+      ],
+      "note": "mit(보내다) 계열이라 명사형이 -mission으로 바뀐다: omit→omission, permit→permission, submit→submission. 과거형은 t를 겹쳐 omitted.",
+      "family": [
+        {
+          "word": "omission",
+          "pos": "n.",
+          "ko": "누락, 생략"
+        }
+      ],
+      "related": [
+        {
+          "word": "emit",
+          "ko": "내뿜다, 배출하다",
+          "note": "철자가 한 글자 차이 — emit은 e-(밖으로) 보내다=배출하다, omit은 빼놓다"
+        }
+      ]
+    },
+    {
+      "headword": "projection",
+      "pos": "n.",
+      "ko": "예상(치), 추정; 투영(법)",
+      "example_en": "The company lowered its sales projections for the coming year.",
+      "example_ko": "그 회사는 내년 매출 예상치를 낮췄다.",
+      "collocations": [
+        "sales projections",
+        "population projections",
+        "a map projection"
+      ],
+      "note": "pro-(앞으로) + ject(던지다). 빛을 앞으로 던지면 '투영', 숫자를 미래로 던지면 '예상치'다. 토익·뉴스에서는 '예상치'가 압도적으로 많다.",
+      "family": [
+        {
+          "word": "project",
+          "pos": "v.",
+          "ko": "예상하다; 투영하다"
+        },
+        {
+          "word": "projected",
+          "pos": "a.",
+          "ko": "예상되는"
+        },
+        {
+          "word": "projector",
+          "pos": "n.",
+          "ko": "영사기, 프로젝터"
+        }
+      ]
+    },
+    {
+      "headword": "proportion",
+      "pos": "n.",
+      "ko": "비율, 부분; 균형",
+      "example_en": "A large proportion of the budget is spent on employee training.",
+      "example_ko": "예산의 많은 비율이 직원 교육에 쓰인다.",
+      "collocations": [
+        "a large proportion of",
+        "in proportion to",
+        "out of proportion"
+      ],
+      "note": "portion(몫)에 pro-가 붙어 '몫에 맞게 나눈 비율'. blow something out of proportion은 비율이 깨질 만큼 부풀리다, 즉 '별일 아닌 것을 크게 떠벌리다'라는 회화 표현이다.",
+      "family": [
+        {
+          "word": "proportional",
+          "pos": "a.",
+          "ko": "비례하는"
+        },
+        {
+          "word": "proportionate",
+          "pos": "a.",
+          "ko": "(크기·정도가) 걸맞은"
+        }
+      ]
+    },
+    {
+      "headword": "hemisphere",
+      "pos": "n.",
+      "ko": "(지구·뇌의) 반구",
+      "example_en": "Flu season in the Southern Hemisphere usually peaks between June and August.",
+      "example_ko": "남반구의 독감철은 보통 6월에서 8월 사이에 정점에 이른다.",
+      "collocations": [
+        "the Northern Hemisphere",
+        "the left hemisphere of the brain"
+      ],
+      "note": "hemi-(절반) + sphere(구). 지구를 반으로 나누면 북반구·남반구, 뇌를 반으로 나누면 좌뇌·우뇌라서 둘 다 hemisphere라고 한다.",
+      "related": [
+        {
+          "word": "atmosphere",
+          "ko": "대기; 분위기",
+          "note": "같은 sphere(구) 계열 — atmo-(증기)가 지구를 구 모양으로 감싼 것이 대기"
+        }
+      ]
+    },
+    {
+      "headword": "preconception",
+      "pos": "n.",
+      "ko": "선입견",
+      "example_en": "Interviewers should set aside their preconceptions about older applicants.",
+      "example_ko": "면접관은 나이 든 지원자에 대한 선입견을 버려야 한다.",
+      "collocations": [
+        "challenge a preconception",
+        "preconceptions about"
+      ],
+      "note": "pre-(미리) + conception(생각, 개념). 실제로 겪기 전에 '미리 만들어 둔 생각'이다. 형용사 preconceived는 preconceived notions(선입견)로 거의 굳어 쓰인다.",
+      "family": [
+        {
+          "word": "preconceived",
+          "pos": "a.",
+          "ko": "미리 형성된, 선입견의"
+        },
+        {
+          "word": "conception",
+          "pos": "n.",
+          "ko": "개념, 구상; 임신"
+        }
+      ],
+      "related": [
+        {
+          "word": "misconception",
+          "ko": "오해, 잘못된 통념",
+          "note": "misconception은 '틀린' 생각, preconception은 '미리 가진' 생각 — 맞고 틀림보다 시점이 핵심"
+        }
+      ]
+    },
+    {
+      "headword": "territory",
+      "pos": "n.",
+      "ko": "영토, 구역; 영역",
+      "example_en": "Each sales representative is responsible for a specific territory.",
+      "example_ko": "각 영업 담당자는 특정 구역을 책임진다.",
+      "collocations": [
+        "disputed territory",
+        "a sales territory",
+        "come with the territory"
+      ],
+      "note": "terr-(땅) 계열. 토익에서는 '영업 담당 구역'으로 자주 나온다. It comes with the territory는 '그 일을 하면 으레 따라오는 것'이라는 회화 표현이다.",
+      "family": [
+        {
+          "word": "territorial",
+          "pos": "a.",
+          "ko": "영토의; 텃세를 부리는"
+        }
+      ],
+      "related": [
+        {
+          "word": "terrain",
+          "ko": "지형, 지세",
+          "note": "같은 '땅' 어원이지만 terrain은 산·평지 같은 땅의 생김새, territory는 누군가에게 속한 땅"
+        }
+      ]
+    },
+    {
+      "headword": "annex",
+      "pos": "v.",
+      "ko": "(영토를) 합병하다; 덧붙이다",
+      "example_en": "The city plans to annex several neighboring towns to expand its tax base.",
+      "example_ko": "그 시는 과세 기반을 넓히기 위해 인근의 여러 읍을 합병할 계획이다.",
+      "collocations": [
+        "annex a region",
+        "annex territory"
+      ],
+      "note": "an-(~에) + nex(묶다): 자기 쪽에 '묶어 붙이다'. connect(함께 묶다)와 같은 뿌리다. 명사로 쓰면 본관에 붙인 '별관' 또는 문서에 붙인 '부속서'.",
+      "family": [
+        {
+          "word": "annexation",
+          "pos": "n.",
+          "ko": "(영토) 합병"
+        },
+        {
+          "word": "annex",
+          "pos": "n.",
+          "ko": "별관; 부속 문서"
+        }
+      ]
+    },
+    {
+      "headword": "demarcate",
+      "pos": "v.",
+      "ko": "경계를 정하다, 구분하다",
+      "example_en": "Yellow lines demarcate the area where visitors must wear helmets.",
+      "example_ko": "노란 선은 방문객이 안전모를 써야 하는 구역을 표시한다.",
+      "collocations": [
+        "demarcate a boundary",
+        "clearly demarcated"
+      ],
+      "note": "가운데 marc가 mark(표시)다. '선을 표시해 나누다'로 기억하자. 뉴스의 Military Demarcation Line은 한반도의 '군사분계선'이다.",
+      "family": [
+        {
+          "word": "demarcation",
+          "pos": "n.",
+          "ko": "경계 설정, 구분"
+        }
+      ]
+    },
+    {
+      "headword": "inhabitant",
+      "pos": "n.",
+      "ko": "주민, 서식 동물",
+      "example_en": "The island's inhabitants depend on tourism for most of their income.",
+      "example_ko": "그 섬의 주민들은 수입의 대부분을 관광업에 의존한다.",
+      "collocations": [
+        "the original inhabitants",
+        "local inhabitants"
+      ],
+      "note": "여기서 in-은 부정이 아니라 '안에'라는 뜻이다. 그래서 inhabitable은 '살 수 없는'이 아니라 '살 수 있는'이고, 부정은 uninhabitable이다.",
+      "family": [
+        {
+          "word": "inhabit",
+          "pos": "v.",
+          "ko": "거주하다, 서식하다"
+        },
+        {
+          "word": "uninhabited",
+          "pos": "a.",
+          "ko": "사람이 살지 않는, 무인의"
+        }
+      ],
+      "related": [
+        {
+          "word": "inhibit",
+          "ko": "억제하다",
+          "note": "a와 i 한 글자 차이 — inhabit은 habitat(서식지)을 떠올리면 헷갈리지 않는다"
+        }
+      ]
+    },
+    {
+      "headword": "contour",
+      "pos": "n.",
+      "ko": "윤곽; 등고선",
+      "example_en": "The new road follows the natural contours of the hillside.",
+      "example_ko": "새 도로는 산비탈의 자연스러운 윤곽을 따라 나 있다.",
+      "collocations": [
+        "contour lines",
+        "the contours of the land"
+      ],
+      "note": "tour(돌다)가 들어 있다: 가장자리를 '빙 돌아 그린 선'이 윤곽이다. 얼굴 윤곽을 살리는 화장 '컨투어링'도 이 단어에서 왔다.",
+      "related": [
+        {
+          "word": "outline",
+          "ko": "윤곽; 개요",
+          "note": "outline은 바깥 선이나 글의 개요, contour는 굴곡이 있는 입체적인 형태의 윤곽에 쓴다"
+        }
+      ]
+    },
+    {
+      "headword": "supremacy",
+      "pos": "n.",
+      "ko": "패권, 우위",
+      "example_en": "The two countries are competing for supremacy in semiconductor technology.",
+      "example_ko": "두 나라는 반도체 기술의 패권을 놓고 경쟁하고 있다.",
+      "collocations": [
+        "technological supremacy",
+        "compete for supremacy"
+      ],
+      "note": "supreme(최고의)에 -acy(상태)가 붙어 '최고인 상태'. the Supreme Court(대법원)를 떠올리면 쉽다. 단순히 나은 정도가 아니라 '정상을 차지한 지위'를 뜻한다.",
+      "family": [
+        {
+          "word": "supreme",
+          "pos": "a.",
+          "ko": "최고의, 최상의"
+        }
+      ],
+      "related": [
+        {
+          "word": "superiority",
+          "ko": "우월(성)",
+          "note": "superiority는 상대보다 낫다는 비교, supremacy는 경쟁자 전부를 누른 최고의 지위"
+        }
+      ]
+    },
+    {
+      "headword": "comprehensive",
+      "pos": "a.",
+      "ko": "포괄적인, 종합적인",
+      "example_en": "The hotel conducted a comprehensive review of its safety procedures.",
+      "example_ko": "그 호텔은 안전 절차를 종합적으로 검토했다.",
+      "collocations": [
+        "a comprehensive review",
+        "comprehensive coverage"
+      ],
+      "note": "comprehend는 com-(함께) + prehend(붙잡다): 머리로 다 붙잡으면 '이해하다', 범위를 다 붙잡으면 '포함하다'. -sive는 '포함' 쪽, -sible은 '이해' 쪽으로 뜻이 갈라진다.",
+      "family": [
+        {
+          "word": "comprehend",
+          "pos": "v.",
+          "ko": "이해하다"
+        },
+        {
+          "word": "comprehensible",
+          "pos": "a.",
+          "ko": "이해할 수 있는 — '포괄적인'이 아님에 주의"
+        },
+        {
+          "word": "comprehension",
+          "pos": "n.",
+          "ko": "이해(력)"
+        }
+      ]
+    },
+    {
+      "headword": "respective",
+      "pos": "a.",
+      "ko": "각자의, 각각의",
+      "example_en": "After the meeting, the managers returned to their respective departments.",
+      "example_ko": "회의가 끝난 뒤 관리자들은 각자의 부서로 돌아갔다.",
+      "collocations": [
+        "their respective departments",
+        "respective roles"
+      ],
+      "note": "respect에는 '존경'과 '측면·점' 두 뜻이 있다. respective는 '점' 쪽에서 나와 '각각의', respectful은 '존경' 쪽이다. 뒤에는 보통 복수명사가 온다.",
+      "family": [
+        {
+          "word": "respectively",
+          "pos": "ad.",
+          "ko": "각각, 순서대로"
+        },
+        {
+          "word": "respectful",
+          "pos": "a.",
+          "ko": "(남을) 존중하는, 공손한"
+        },
+        {
+          "word": "respectable",
+          "pos": "a.",
+          "ko": "(존경받을 만큼) 훌륭한, 점잖은"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,346 @@
+{
+  "schema_version": 1,
+  "lang": "en",
+  "date": "2026-12-23",
+  "passage_note": "교양·사회 — 지도는 과연 중립적인가: 지도 제작에 숨은 선택과 왜곡(논설)",
+  "sentences": [
+    {
+      "en": "Most of us regard maps as faithful reproductions of the world, yet every cartographer must decide what to depict, what to exaggerate, and what to omit.",
+      "ko": "우리 대부분은 지도를 세계를 충실하게 재현한 것으로 여기지만, 모든 지도 제작자는 무엇을 그리고, 무엇을 과장하고, 무엇을 뺄지 결정해야 한다.",
+      "structure": "· regard A as B : 'A를 B로 여기다'.\n· yet : 앞 절과 뒤 절을 역접으로 잇는 등위접속사.\n· what to depict, what to exaggerate, and what to omit : '의문사 + to부정사' 명사구 세 개가 병렬로 decide의 목적어 역할.",
+      "vocab_notes": [
+        { "word": "regard A as B", "ko": "A를 B로 여기다" },
+        { "word": "faithful", "ko": "충실한, (원본에) 정확한" },
+        { "word": "reproduction", "ko": "재현, 복제(물)" },
+        { "word": "yet", "ko": "그렇지만" },
+        { "word": "cartographer", "ko": "지도 제작자" },
+        { "word": "depict", "ko": "그리다, 묘사하다" },
+        { "word": "exaggerate", "ko": "과장하다" },
+        { "word": "omit", "ko": "빼다, 생략하다" }
+      ]
+    },
+    {
+      "en": "Because the curved surface of a globe cannot be flattened without distortion, any projection that preserves local shapes must sacrifice the true proportions of the continents.",
+      "ko": "지구의 휘어진 표면은 왜곡 없이 평평하게 펼 수 없기 때문에, 국지적인 모양을 보존하는 도법은 어떤 것이든 대륙의 실제 크기 비율을 희생할 수밖에 없다.",
+      "structure": "· cannot ~ without … : 이중부정으로 '…하지 않고는 ~할 수 없다, ~하면 반드시 …한다'.\n· cannot be flattened : 조동사 + be + 과거분사의 수동태.\n· that preserves local shapes : 주격 관계대명사절이 any projection을 수식. 문장의 동사는 must sacrifice.",
+      "vocab_notes": [
+        { "word": "curved", "ko": "휘어진, 곡선의" },
+        { "word": "surface", "ko": "표면" },
+        { "word": "globe", "ko": "지구, 구(球); 지구본" },
+        { "word": "flatten", "ko": "평평하게 하다" },
+        { "word": "distortion", "ko": "왜곡, 일그러짐" },
+        { "word": "projection", "ko": "(지도의) 투영법, 도법" },
+        { "word": "preserve", "ko": "보존하다, 유지하다" },
+        { "word": "local", "ko": "국지적인, 좁은 범위의" },
+        { "word": "sacrifice", "ko": "희생하다, 포기하다" },
+        { "word": "proportion", "ko": "비율, (크기의) 균형" },
+        { "word": "continent", "ko": "대륙" }
+      ]
+    },
+    {
+      "en": "The familiar Mercator map, devised in 1569 to help sailors steer a steady course, makes Greenland look roughly as large as Africa, even though the latter is in fact about fourteen times bigger.",
+      "ko": "선원들이 일정한 항로를 유지하도록 돕기 위해 1569년에 고안된 친숙한 메르카토르 지도는 그린란드를 아프리카와 거의 비슷한 크기로 보이게 하지만, 실제로는 아프리카가 약 14배 더 크다.",
+      "structure": "· devised in 1569 ~ course : 과거분사구가 삽입되어 The familiar Mercator map을 부연 설명.\n· help + 목적어 + 동사원형(steer) : '~가 …하도록 돕다'.\n· makes Greenland look : 사역동사 make + 목적어 + 동사원형.\n· as large as : 원급 비교. 뒤의 fourteen times bigger는 '배수 + 비교급'.",
+      "vocab_notes": [
+        { "word": "familiar", "ko": "친숙한, 낯익은" },
+        { "word": "devise", "ko": "고안하다" },
+        { "word": "sailor", "ko": "선원" },
+        { "word": "steer", "ko": "(배·차를) 조종하다, 몰다" },
+        { "word": "steady", "ko": "일정한, 꾸준한" },
+        { "word": "course", "ko": "항로, 진로" },
+        { "word": "roughly", "ko": "대략, 거의" },
+        { "word": "even though", "ko": "비록 ~이지만" },
+        { "word": "the latter", "ko": "(둘 중) 후자" },
+        { "word": "in fact", "ko": "실제로는" }
+      ]
+    },
+    {
+      "en": "Critics argue that such distortions are far from harmless: by enlarging Europe and North America at the expense of regions near the equator, the map may have quietly reinforced the preconception that the Northern Hemisphere is naturally more important.",
+      "ko": "비판자들은 그러한 왜곡이 결코 무해하지 않다고 주장한다. 적도 부근 지역을 희생시키면서 유럽과 북미를 확대함으로써, 그 지도가 북반구가 본래 더 중요하다는 선입견을 은연중에 강화해 왔을지도 모른다는 것이다.",
+      "structure": "· far from + 형용사/명사 : '결코 ~이 아닌'.\n· by enlarging ~ : by + 동명사, '~함으로써'(수단).\n· may have reinforced : may have + 과거분사, 과거 일에 대한 추측 '~했을지도 모른다'.\n· the preconception that ~ : that은 동격 접속사로 preconception의 내용을 설명(뒤에 완전한 절).",
+      "vocab_notes": [
+        { "word": "critic", "ko": "비판자, 비평가" },
+        { "word": "argue", "ko": "주장하다" },
+        { "word": "far from", "ko": "결코 ~이 아닌" },
+        { "word": "harmless", "ko": "무해한" },
+        { "word": "enlarge", "ko": "확대하다" },
+        { "word": "at the expense of", "ko": "~을 희생시키면서" },
+        { "word": "region", "ko": "지역" },
+        { "word": "equator", "ko": "적도" },
+        { "word": "quietly", "ko": "조용히, 은연중에" },
+        { "word": "reinforce", "ko": "강화하다" },
+        { "word": "preconception", "ko": "선입견" },
+        { "word": "Northern Hemisphere", "ko": "북반구" },
+        { "word": "naturally", "ko": "본래, 선천적으로" }
+      ]
+    },
+    {
+      "en": "Nor is the problem confined to the past, for some online maps now draw disputed borders differently depending on where the user is located, reminding us that a map is not so much a mirror of territory as an argument about it.",
+      "ko": "이 문제는 과거에만 국한된 것도 아니다. 오늘날 일부 온라인 지도는 이용자의 위치에 따라 분쟁 중인 국경을 다르게 그리는데, 이는 지도가 영토를 비추는 거울이라기보다 영토에 관한 하나의 주장임을 일깨워 준다.",
+      "structure": "· Nor is the problem confined : 부정어 Nor가 문두에 나와 주어와 be동사가 도치.\n· for + 절 : 여기서 for는 '왜냐하면'을 뜻하는 등위접속사.\n· depending on where the user is located : 의문사절(간접의문문)이 전치사 on의 목적어.\n· reminding us that ~ : 앞 절 전체를 받는 분사구문(= and this reminds us that ~).\n· not so much A as B : 'A라기보다는 B'.",
+      "vocab_notes": [
+        { "word": "nor", "ko": "~도 또한 아니다" },
+        { "word": "be confined to", "ko": "~에 국한되다" },
+        { "word": "disputed", "ko": "분쟁 중인, 논란이 되는" },
+        { "word": "border", "ko": "국경" },
+        { "word": "depending on", "ko": "~에 따라" },
+        { "word": "be located", "ko": "위치하다" },
+        { "word": "remind", "ko": "일깨우다, 상기시키다" },
+        { "word": "not so much A as B", "ko": "A라기보다는 B" },
+        { "word": "mirror", "ko": "거울, 그대로 비추는 것" },
+        { "word": "territory", "ko": "영토" },
+        { "word": "argument", "ko": "주장, 논쟁" }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "headword": "cartographer",
+      "pos": "n.",
+      "ko": "지도 제작자",
+      "example_en": "Cartographers now rely on satellite images to update coastlines.",
+      "example_ko": "지도 제작자들은 이제 해안선을 갱신하기 위해 위성 사진에 의존한다.",
+      "collocations": ["a professional cartographer", "a medieval cartographer"],
+      "note": "어원: carto-(종이·지도, card·chart와 같은 뿌리) + -grapher(그리고 쓰는 사람). photographer(빛으로 그리는 사람)와 같은 구조다.",
+      "family": [
+        { "word": "cartography", "pos": "n.", "ko": "지도 제작(술)" }
+      ]
+    },
+    {
+      "headword": "depict",
+      "pos": "v.",
+      "ko": "그리다, 묘사하다",
+      "example_en": "The report depicts a labor market that is slowly recovering.",
+      "example_ko": "그 보고서는 서서히 회복 중인 노동 시장을 묘사하고 있다.",
+      "collocations": ["depict A as B", "vividly depict"],
+      "note": "어원: de- + pict(그리다). picture(그림)와 같은 뿌리라서 '그림처럼 보여 주다'로 기억하면 된다. 글·영상으로 묘사할 때도 쓴다.",
+      "family": [
+        { "word": "depiction", "pos": "n.", "ko": "묘사, 서술" }
+      ],
+      "related": [
+        { "word": "describe", "ko": "설명하다, 묘사하다", "note": "describe는 말·글(scribe=쓰다)로 설명하는 것, depict는 그림·이미지처럼 보여 주는 것에 초점" }
+      ]
+    },
+    {
+      "headword": "omit",
+      "pos": "v.",
+      "ko": "빠뜨리다, 생략하다",
+      "example_en": "Please make sure that no required information is omitted from the application form.",
+      "example_ko": "신청서에서 필수 정보가 누락되지 않도록 확인해 주세요.",
+      "collocations": ["omit details", "be omitted from the list"],
+      "note": "mit(보내다) 계열이라 명사형이 -mission으로 바뀐다: omit→omission, permit→permission, submit→submission. 과거형은 t를 겹쳐 omitted.",
+      "family": [
+        { "word": "omission", "pos": "n.", "ko": "누락, 생략" }
+      ],
+      "related": [
+        { "word": "emit", "ko": "내뿜다, 배출하다", "note": "철자가 한 글자 차이 — emit은 e-(밖으로) 보내다=배출하다, omit은 빼놓다" }
+      ]
+    },
+    {
+      "headword": "projection",
+      "pos": "n.",
+      "ko": "예상(치), 추정; 투영(법)",
+      "example_en": "The company lowered its sales projections for the coming year.",
+      "example_ko": "그 회사는 내년 매출 예상치를 낮췄다.",
+      "collocations": ["sales projections", "population projections", "a map projection"],
+      "note": "pro-(앞으로) + ject(던지다). 빛을 앞으로 던지면 '투영', 숫자를 미래로 던지면 '예상치'다. 토익·뉴스에서는 '예상치'가 압도적으로 많다.",
+      "family": [
+        { "word": "project", "pos": "v.", "ko": "예상하다; 투영하다" },
+        { "word": "projected", "pos": "a.", "ko": "예상되는" },
+        { "word": "projector", "pos": "n.", "ko": "영사기, 프로젝터" }
+      ]
+    },
+    {
+      "headword": "proportion",
+      "pos": "n.",
+      "ko": "비율, 부분; 균형",
+      "example_en": "A large proportion of the budget is spent on employee training.",
+      "example_ko": "예산의 많은 비율이 직원 교육에 쓰인다.",
+      "collocations": ["a large proportion of", "in proportion to", "out of proportion"],
+      "note": "portion(몫)에 pro-가 붙어 '몫에 맞게 나눈 비율'. blow something out of proportion은 비율이 깨질 만큼 부풀리다, 즉 '별일 아닌 것을 크게 떠벌리다'라는 회화 표현이다.",
+      "family": [
+        { "word": "proportional", "pos": "a.", "ko": "비례하는" },
+        { "word": "proportionate", "pos": "a.", "ko": "(크기·정도가) 걸맞은" }
+      ]
+    },
+    {
+      "headword": "hemisphere",
+      "pos": "n.",
+      "ko": "(지구·뇌의) 반구",
+      "example_en": "Flu season in the Southern Hemisphere usually peaks between June and August.",
+      "example_ko": "남반구의 독감철은 보통 6월에서 8월 사이에 정점에 이른다.",
+      "collocations": ["the Northern Hemisphere", "the left hemisphere of the brain"],
+      "note": "hemi-(절반) + sphere(구). 지구를 반으로 나누면 북반구·남반구, 뇌를 반으로 나누면 좌뇌·우뇌라서 둘 다 hemisphere라고 한다.",
+      "related": [
+        { "word": "atmosphere", "ko": "대기; 분위기", "note": "같은 sphere(구) 계열 — atmo-(증기)가 지구를 구 모양으로 감싼 것이 대기" }
+      ]
+    },
+    {
+      "headword": "preconception",
+      "pos": "n.",
+      "ko": "선입견",
+      "example_en": "Interviewers should set aside their preconceptions about older applicants.",
+      "example_ko": "면접관은 나이 든 지원자에 대한 선입견을 버려야 한다.",
+      "collocations": ["challenge a preconception", "preconceptions about"],
+      "note": "pre-(미리) + conception(생각, 개념). 실제로 겪기 전에 '미리 만들어 둔 생각'이다. 형용사 preconceived는 preconceived notions(선입견)로 거의 굳어 쓰인다.",
+      "family": [
+        { "word": "preconceived", "pos": "a.", "ko": "미리 형성된, 선입견의" },
+        { "word": "conception", "pos": "n.", "ko": "개념, 구상; 임신" }
+      ],
+      "related": [
+        { "word": "misconception", "ko": "오해, 잘못된 통념", "note": "misconception은 '틀린' 생각, preconception은 '미리 가진' 생각 — 맞고 틀림보다 시점이 핵심" }
+      ]
+    },
+    {
+      "headword": "territory",
+      "pos": "n.",
+      "ko": "영토, 구역; 영역",
+      "example_en": "Each sales representative is responsible for a specific territory.",
+      "example_ko": "각 영업 담당자는 특정 구역을 책임진다.",
+      "collocations": ["disputed territory", "a sales territory", "come with the territory"],
+      "note": "terr-(땅) 계열. 토익에서는 '영업 담당 구역'으로 자주 나온다. It comes with the territory는 '그 일을 하면 으레 따라오는 것'이라는 회화 표현이다.",
+      "family": [
+        { "word": "territorial", "pos": "a.", "ko": "영토의; 텃세를 부리는" }
+      ],
+      "related": [
+        { "word": "terrain", "ko": "지형, 지세", "note": "같은 '땅' 어원이지만 terrain은 산·평지 같은 땅의 생김새, territory는 누군가에게 속한 땅" }
+      ]
+    },
+    {
+      "headword": "annex",
+      "pos": "v.",
+      "ko": "(영토를) 합병하다; 덧붙이다",
+      "example_en": "The city plans to annex several neighboring towns to expand its tax base.",
+      "example_ko": "그 시는 과세 기반을 넓히기 위해 인근의 여러 읍을 합병할 계획이다.",
+      "collocations": ["annex a region", "annex territory"],
+      "note": "an-(~에) + nex(묶다): 자기 쪽에 '묶어 붙이다'. connect(함께 묶다)와 같은 뿌리다. 명사로 쓰면 본관에 붙인 '별관' 또는 문서에 붙인 '부속서'.",
+      "family": [
+        { "word": "annexation", "pos": "n.", "ko": "(영토) 합병" },
+        { "word": "annex", "pos": "n.", "ko": "별관; 부속 문서" }
+      ]
+    },
+    {
+      "headword": "demarcate",
+      "pos": "v.",
+      "ko": "경계를 정하다, 구분하다",
+      "example_en": "Yellow lines demarcate the area where visitors must wear helmets.",
+      "example_ko": "노란 선은 방문객이 안전모를 써야 하는 구역을 표시한다.",
+      "collocations": ["demarcate a boundary", "clearly demarcated"],
+      "note": "가운데 marc가 mark(표시)다. '선을 표시해 나누다'로 기억하자. 뉴스의 Military Demarcation Line은 한반도의 '군사분계선'이다.",
+      "family": [
+        { "word": "demarcation", "pos": "n.", "ko": "경계 설정, 구분" }
+      ]
+    },
+    {
+      "headword": "inhabitant",
+      "pos": "n.",
+      "ko": "주민, 서식 동물",
+      "example_en": "The island's inhabitants depend on tourism for most of their income.",
+      "example_ko": "그 섬의 주민들은 수입의 대부분을 관광업에 의존한다.",
+      "collocations": ["the original inhabitants", "local inhabitants"],
+      "note": "여기서 in-은 부정이 아니라 '안에'라는 뜻이다. 그래서 inhabitable은 '살 수 없는'이 아니라 '살 수 있는'이고, 부정은 uninhabitable이다.",
+      "family": [
+        { "word": "inhabit", "pos": "v.", "ko": "거주하다, 서식하다" },
+        { "word": "uninhabited", "pos": "a.", "ko": "사람이 살지 않는, 무인의" }
+      ],
+      "related": [
+        { "word": "inhibit", "ko": "억제하다", "note": "a와 i 한 글자 차이 — inhabit은 habitat(서식지)을 떠올리면 헷갈리지 않는다" }
+      ]
+    },
+    {
+      "headword": "contour",
+      "pos": "n.",
+      "ko": "윤곽; 등고선",
+      "example_en": "The new road follows the natural contours of the hillside.",
+      "example_ko": "새 도로는 산비탈의 자연스러운 윤곽을 따라 나 있다.",
+      "collocations": ["contour lines", "the contours of the land"],
+      "note": "tour(돌다)가 들어 있다: 가장자리를 '빙 돌아 그린 선'이 윤곽이다. 얼굴 윤곽을 살리는 화장 '컨투어링'도 이 단어에서 왔다.",
+      "related": [
+        { "word": "outline", "ko": "윤곽; 개요", "note": "outline은 바깥 선이나 글의 개요, contour는 굴곡이 있는 입체적인 형태의 윤곽에 쓴다" }
+      ]
+    },
+    {
+      "headword": "supremacy",
+      "pos": "n.",
+      "ko": "패권, 우위",
+      "example_en": "The two countries are competing for supremacy in semiconductor technology.",
+      "example_ko": "두 나라는 반도체 기술의 패권을 놓고 경쟁하고 있다.",
+      "collocations": ["technological supremacy", "compete for supremacy"],
+      "note": "supreme(최고의)에 -acy(상태)가 붙어 '최고인 상태'. the Supreme Court(대법원)를 떠올리면 쉽다. 단순히 나은 정도가 아니라 '정상을 차지한 지위'를 뜻한다.",
+      "family": [
+        { "word": "supreme", "pos": "a.", "ko": "최고의, 최상의" }
+      ],
+      "related": [
+        { "word": "superiority", "ko": "우월(성)", "note": "superiority는 상대보다 낫다는 비교, supremacy는 경쟁자 전부를 누른 최고의 지위" }
+      ]
+    },
+    {
+      "headword": "comprehensive",
+      "pos": "a.",
+      "ko": "포괄적인, 종합적인",
+      "example_en": "The hotel conducted a comprehensive review of its safety procedures.",
+      "example_ko": "그 호텔은 안전 절차를 종합적으로 검토했다.",
+      "collocations": ["a comprehensive review", "comprehensive coverage"],
+      "note": "comprehend는 com-(함께) + prehend(붙잡다): 머리로 다 붙잡으면 '이해하다', 범위를 다 붙잡으면 '포함하다'. -sive는 '포함' 쪽, -sible은 '이해' 쪽으로 뜻이 갈라진다.",
+      "family": [
+        { "word": "comprehend", "pos": "v.", "ko": "이해하다" },
+        { "word": "comprehensible", "pos": "a.", "ko": "이해할 수 있는 — '포괄적인'이 아님에 주의" },
+        { "word": "comprehension", "pos": "n.", "ko": "이해(력)" }
+      ]
+    },
+    {
+      "headword": "respective",
+      "pos": "a.",
+      "ko": "각자의, 각각의",
+      "example_en": "After the meeting, the managers returned to their respective departments.",
+      "example_ko": "회의가 끝난 뒤 관리자들은 각자의 부서로 돌아갔다.",
+      "collocations": ["their respective departments", "respective roles"],
+      "note": "respect에는 '존경'과 '측면·점' 두 뜻이 있다. respective는 '점' 쪽에서 나와 '각각의', respectful은 '존경' 쪽이다. 뒤에는 보통 복수명사가 온다.",
+      "family": [
+        { "word": "respectively", "pos": "ad.", "ko": "각각, 순서대로" },
+        { "word": "respectful", "pos": "a.", "ko": "(남을) 존중하는, 공손한" },
+        { "word": "respectable", "pos": "a.", "ko": "(존경받을 만큼) 훌륭한, 점잖은" }
+      ]
+    },
+    {
+      "headword": "invaluable",
+      "pos": "a.",
+      "ko": "매우 귀중한",
+      "example_en": "Her experience in overseas markets proved invaluable to the team.",
+      "example_ko": "해외 시장에서 쌓은 그의 경험은 팀에 매우 귀중한 것으로 드러났다.",
+      "collocations": ["invaluable advice", "an invaluable asset"],
+      "note": "in-(부정) + valuable이라 '가치 없는'처럼 보이지만 정반대다. '값을 매길 수 없을 만큼' 귀중하다는 뜻으로, priceless와 같은 발상이다.",
+      "family": [
+        { "word": "valuable", "pos": "a.", "ko": "귀중한, 값비싼" },
+        { "word": "valuables", "pos": "n.", "ko": "귀중품" }
+      ],
+      "related": [
+        { "word": "worthless", "ko": "가치 없는", "note": "'가치 없는'은 invaluable이 아니라 worthless 또는 valueless" }
+      ]
+    },
+    {
+      "headword": "personnel",
+      "pos": "n.",
+      "ko": "(전체) 직원, 인력; 인사과",
+      "example_en": "Only authorized personnel are allowed to enter the laboratory.",
+      "example_ko": "허가받은 직원만 실험실에 들어갈 수 있다.",
+      "collocations": ["authorized personnel", "the personnel department"],
+      "note": "집합명사라 -s를 붙이지 않고 보통 복수 취급한다. 강세가 끝에 있어 '퍼스널'이 아니라 '퍼서넬'에 가깝게 읽는다.",
+      "related": [
+        { "word": "personal", "ko": "개인적인", "note": "철자(n 하나, -al)와 강세(앞)가 다르다 — 토익 파트 5의 단골 혼동어" }
+      ]
+    },
+    {
+      "headword": "preliminary",
+      "pos": "a.",
+      "ko": "예비의, 사전의",
+      "example_en": "Preliminary results suggest that the new drug is safe for most patients.",
+      "example_ko": "예비 결과에 따르면 신약은 대부분의 환자에게 안전한 것으로 보인다.",
+      "collocations": ["preliminary results", "a preliminary investigation"],
+      "note": "pre-(앞) + limin(문지방): 본론이라는 방에 들어가기 '문지방 앞' 단계다. 뉴스의 preliminary figures는 나중에 수정될 수 있는 '잠정치'를 뜻한다.",
+      "related": [
+        { "word": "primary", "ko": "주된; 최초의", "note": "모양이 비슷하지만 primary는 '가장 중요한', preliminary는 '본 단계에 앞선'" }
+      ]
+    }
+  ]
+}
