@@ -1,0 +1,337 @@
+{
+  "schema_version": 1,
+  "lang": "en",
+  "date": "2026-12-24",
+  "passage_note": "경제·교양 — 크리스마스 선물은 정말 비효율적인 낭비인가(논설)",
+  "sentences": [
+    {
+      "en": "Every December, economists with a taste for mischief revive an argument first made in 1993, when Joel Waldfogel calculated that holiday gift-giving destroys between a tenth and a third of the value of what is given.",
+      "ko": "매년 12월이면 짓궂은 취향을 지닌 경제학자들은 1993년에 처음 제기된 주장을 다시 꺼내 드는데, 그해 조엘 월드포겔은 연말 선물 주고받기가 선물 가치의 10분의 1에서 3분의 1을 파괴한다고 계산했다.",
+      "structure": "· first made in 1993 : 과거분사구가 an argument를 뒤에서 수식.\n· 1993, when ~ : 관계부사 when의 계속적 용법('그해에 ~했다').\n· between A and B : A와 B 사이. 여기서는 a tenth(10분의 1)와 a third(3분의 1)라는 분수 표현이 들어감.\n· what is given : 선행사를 포함한 관계대명사 what절이 전치사 of의 목적어('주어지는 것').",
+      "vocab_notes": [
+        { "word": "economist", "ko": "경제학자" },
+        { "word": "a taste for", "ko": "~에 대한 취향, ~을 즐기는 성향" },
+        { "word": "mischief", "ko": "장난기, 짓궂음" },
+        { "word": "revive", "ko": "되살리다, 다시 꺼내다" },
+        { "word": "make an argument", "ko": "주장을 펴다" },
+        { "word": "calculate", "ko": "계산하다, 산출하다" },
+        { "word": "gift-giving", "ko": "선물 주고받기" },
+        { "word": "destroy", "ko": "파괴하다, 없애다" },
+        { "word": "a tenth", "ko": "10분의 1" },
+        { "word": "value", "ko": "가치" }
+      ]
+    },
+    {
+      "en": "His reasoning was simple: because givers rarely know exactly what others want, a sweater that cost fifty dollars may be worth only thirty to the person who unwraps it, and the difference, known as deadweight loss, benefits no one.",
+      "ko": "그의 논리는 단순했다. 주는 사람은 상대가 무엇을 원하는지 정확히 아는 경우가 드물기 때문에, 50달러를 주고 산 스웨터가 포장을 푸는 사람에게는 30달러의 가치밖에 없을 수 있고, '사중손실'이라 불리는 그 차액은 누구에게도 이득이 되지 않는다는 것이다.",
+      "structure": "· 콜론(:) 뒤에서 앞의 reasoning 내용을 구체적으로 풀어 설명.\n· what others want : 의문사절(간접의문문)이 know의 목적어.\n· a sweater that cost ~ : 주격 관계대명사절. 이때 cost는 과거형(cost-cost-cost)이고, 문장의 동사는 may be.\n· known as deadweight loss : 주어 the difference와 동사 benefits 사이에 삽입된 과거분사구.",
+      "vocab_notes": [
+        { "word": "reasoning", "ko": "추론, 논리" },
+        { "word": "rarely", "ko": "좀처럼 ~하지 않다" },
+        { "word": "exactly", "ko": "정확히" },
+        { "word": "cost", "ko": "(비용이) ~ 들다" },
+        { "word": "worth", "ko": "~의 가치가 있는" },
+        { "word": "unwrap", "ko": "포장을 풀다" },
+        { "word": "difference", "ko": "차이, 차액" },
+        { "word": "known as", "ko": "~라고 알려진, ~라 불리는" },
+        { "word": "deadweight loss", "ko": "사중손실(아무에게도 돌아가지 않고 사라지는 손실)" },
+        { "word": "benefit", "ko": "~에게 이득이 되다" }
+      ]
+    },
+    {
+      "en": "Were presents nothing more than a means of transferring goods, cash would indeed be the most sensible thing to put under the tree.",
+      "ko": "만약 선물이 물건을 옮겨 주는 수단에 불과하다면, 트리 아래 놓아두기에 가장 합리적인 것은 정말로 현금일 것이다.",
+      "structure": "· Were presents ~ : 가정법 과거에서 if가 생략되어 주어와 동사가 도치된 형태(= If presents were ~).\n· 주절의 would be : 현재 사실과 반대되는 가정의 결과. 즉 '실제로 선물은 단순한 전달 수단이 아니다'라는 뜻을 암시.\n· to put under the tree : the most sensible thing을 수식하는 to부정사의 형용사적 용법.",
+      "vocab_notes": [
+        { "word": "nothing more than", "ko": "~에 불과한, 단지 ~일 뿐인" },
+        { "word": "a means of", "ko": "~의 수단" },
+        { "word": "transfer", "ko": "옮기다, 이전하다" },
+        { "word": "goods", "ko": "물건, 재화" },
+        { "word": "cash", "ko": "현금" },
+        { "word": "indeed", "ko": "정말로, 실제로" },
+        { "word": "sensible", "ko": "합리적인, 분별 있는" }
+      ]
+    },
+    {
+      "en": "Anthropologists, however, have long maintained that what a gift conveys is not so much its market price as a relationship, bound together by reciprocity and by the effort of imagining another person's wishes.",
+      "ko": "그러나 인류학자들은 선물이 전하는 것은 시장 가격이라기보다 관계이며, 그 관계는 서로 주고받는 호혜성과 상대가 바라는 것을 상상해 보려는 노력으로 묶여 있다고 오래전부터 주장해 왔다.",
+      "structure": "· have long maintained that ~ : 현재완료 계속 용법. that절이 maintained의 목적어.\n· what a gift conveys : 관계대명사 what절이 that절 안의 주어('선물이 전하는 것').\n· not so much A as B : 'A라기보다는 B'.\n· bound together by ~ : 과거분사구가 a relationship을 보충 설명. by ~ and by ~의 병렬 구조.",
+      "vocab_notes": [
+        { "word": "anthropologist", "ko": "인류학자" },
+        { "word": "maintain", "ko": "주장하다(여기서는 '유지하다'가 아님)" },
+        { "word": "convey", "ko": "전달하다, 전하다" },
+        { "word": "not so much A as B", "ko": "A라기보다는 B" },
+        { "word": "market price", "ko": "시장 가격" },
+        { "word": "relationship", "ko": "관계" },
+        { "word": "bind together", "ko": "하나로 묶다(bind-bound-bound)" },
+        { "word": "reciprocity", "ko": "호혜성, 서로 주고받음" },
+        { "word": "effort", "ko": "노력" },
+        { "word": "imagine", "ko": "상상하다" }
+      ]
+    },
+    {
+      "en": "Seen in this light, the very inefficiency that troubles economists may be precisely what makes a gift meaningful, for a gesture that cost the giver no time, thought or risk of error would tell the recipient very little.",
+      "ko": "이런 관점에서 보면, 경제학자들을 괴롭히는 바로 그 비효율성이야말로 선물을 의미 있게 만드는 것일지도 모른다. 주는 사람에게 시간도, 고민도, 잘못 고를 위험도 요구하지 않은 표현이라면 받는 사람에게 전하는 바가 거의 없을 것이기 때문이다.",
+      "structure": "· Seen in this light : 수동 분사구문(= When it is seen in this light).\n· the very + 명사 : very가 명사를 강조하여 '바로 그 ~'.\n· what makes a gift meaningful : 관계대명사 what절이 보어. 그 안은 make + 목적어 + 목적격보어(형용사)의 5형식.\n· , for ~ : 이유를 덧붙이는 등위접속사 for('왜냐하면 ~이기 때문이다').\n· cost + 사람 + 비용 : '~에게 …을 치르게 하다'의 4형식 구문.",
+      "vocab_notes": [
+        { "word": "in this light", "ko": "이런 관점에서" },
+        { "word": "the very", "ko": "바로 그" },
+        { "word": "inefficiency", "ko": "비효율성" },
+        { "word": "trouble", "ko": "괴롭히다, 고민하게 하다" },
+        { "word": "precisely", "ko": "바로, 정확히" },
+        { "word": "meaningful", "ko": "의미 있는" },
+        { "word": "gesture", "ko": "(마음을 보여 주는) 표현, 행동" },
+        { "word": "risk of error", "ko": "실수할 위험" },
+        { "word": "recipient", "ko": "받는 사람, 수령인" }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "headword": "reciprocity",
+      "pos": "n.",
+      "ko": "호혜성, 상호 이익",
+      "example_en": "The two countries lowered their trade barriers on the basis of reciprocity.",
+      "example_ko": "두 나라는 호혜성을 바탕으로 무역 장벽을 낮추었다.",
+      "collocations": ["on the basis of reciprocity", "the principle of reciprocity"],
+      "note": "어원: 라틴어 reciprocus(갔다가 되돌아오는) — 준 것이 되돌아오는 관계다. 통상 뉴스에서는 '상대국이 해 주는 만큼 해 준다'는 상호주의를 뜻한다.",
+      "family": [
+        { "word": "reciprocate", "pos": "v.", "ko": "보답하다, 화답하다" },
+        { "word": "reciprocal", "pos": "a.", "ko": "상호 간의" }
+      ]
+    },
+    {
+      "headword": "gesture",
+      "pos": "n.",
+      "ko": "몸짓; (마음을 보여 주는) 표현, 행동",
+      "example_en": "The airline offered free meals as a gesture of goodwill to delayed passengers.",
+      "example_ko": "그 항공사는 지연을 겪은 승객들에게 호의의 표시로 무료 식사를 제공했다.",
+      "collocations": ["a gesture of goodwill", "a kind gesture"],
+      "note": "'제스처=손짓'으로만 알면 뉴스에서 막힌다. 실제 효과보다 '의사를 보여 주는 행동'이라는 뜻이 핵심이라, an empty gesture는 '말뿐인 생색내기'다.",
+      "related": [
+        { "word": "posture", "ko": "자세, 태도", "note": "gesture는 움직이는 동작, posture는 유지하고 있는 자세" }
+      ]
+    },
+    {
+      "headword": "deadweight loss",
+      "pos": "n.",
+      "ko": "사중손실, 자중손실",
+      "example_en": "Economists warn that the new tax could create a significant deadweight loss.",
+      "example_ko": "경제학자들은 새로운 세금이 상당한 사중손실을 낳을 수 있다고 경고한다.",
+      "collocations": ["create a deadweight loss", "the deadweight loss of taxation"],
+      "note": "deadweight는 '스스로 움직이지 않는 순전한 무게=짐'. 한쪽의 손해가 다른 쪽의 이익으로 옮겨 가지 않고 사회 전체에서 그냥 사라지는 손실을 가리킨다.",
+      "related": [
+        { "word": "sunk cost", "ko": "매몰 비용", "note": "sunk cost는 이미 써서 되찾을 수 없는 돈, deadweight loss는 비효율 때문에 아무도 얻지 못하는 가치" }
+      ]
+    },
+    {
+      "headword": "bestow",
+      "pos": "v.",
+      "ko": "수여하다, 부여하다",
+      "example_en": "The university bestowed an honorary degree on the retired judge.",
+      "example_ko": "그 대학은 은퇴한 판사에게 명예 학위를 수여했다.",
+      "collocations": ["bestow an honor on", "bestow a title on"],
+      "note": "give의 격식체로, 명예·칭호·선물처럼 귀한 것을 '내려 주는' 느낌이다. 전치사가 to가 아니라 on인 점이 핵심: bestow A on B(B에게 A를 수여하다).",
+      "related": [
+        { "word": "present", "ko": "수여하다, 증여하다", "note": "present는 present B with A, bestow는 bestow A on B로 어순과 전치사가 다르다" }
+      ]
+    },
+    {
+      "headword": "considerate",
+      "pos": "a.",
+      "ko": "사려 깊은, 배려하는",
+      "example_en": "Passengers are asked to be considerate of others and keep their voices down.",
+      "example_ko": "승객 여러분은 다른 사람을 배려하여 목소리를 낮춰 주시기 바랍니다.",
+      "collocations": ["be considerate of others", "a considerate neighbor"],
+      "note": "토익 단골 함정: consider에 -ate가 붙으면 '남을 생각해 주는=배려하는', -able이 붙으면 '고려할 만큼 큰=상당한'으로 뜻이 갈라진다.",
+      "family": [
+        { "word": "consider", "pos": "v.", "ko": "고려하다" },
+        { "word": "considerable", "pos": "a.", "ko": "상당한 — '배려하는'이 아님에 주의" },
+        { "word": "consideration", "pos": "n.", "ko": "고려; 배려" }
+      ]
+    },
+    {
+      "headword": "sentimental",
+      "pos": "a.",
+      "ko": "감정적인, 감상적인",
+      "example_en": "The watch is not expensive, but it has great sentimental value to her.",
+      "example_ko": "그 시계는 비싸지 않지만 그녀에게는 큰 정서적 가치가 있다.",
+      "collocations": ["sentimental value", "for sentimental reasons"],
+      "note": "sentimental value는 '돈으로 따질 수 없는 추억의 가치'로 긍정적이지만, 글이나 영화를 sentimental하다고 하면 '감정을 짜내는, 신파조의'라는 비판이 된다.",
+      "family": [
+        { "word": "sentiment", "pos": "n.", "ko": "정서; (시장·여론의) 심리" },
+        { "word": "sentimentality", "pos": "n.", "ko": "감상적임" }
+      ]
+    },
+    {
+      "headword": "cherish",
+      "pos": "v.",
+      "ko": "소중히 여기다, (추억·희망을) 간직하다",
+      "example_en": "Many residents cherish the memory of the old theater that once stood here.",
+      "example_ko": "많은 주민이 한때 이곳에 있던 옛 극장의 추억을 소중히 간직하고 있다.",
+      "collocations": ["cherish the memory", "a cherished tradition"],
+      "note": "어원: 프랑스어 cher(소중한, 비싼) — 같은 뿌리의 charity(자선)도 원래 '아끼는 마음'이었다. 물건을 아껴 쓰는 게 아니라 마음으로 아끼는 것이다.",
+      "related": [
+        { "word": "treasure", "ko": "귀하게 여기다", "note": "treasure는 보물처럼 귀히 여김, cherish는 애정을 담아 마음에 품음에 초점" }
+      ]
+    },
+    {
+      "headword": "keepsake",
+      "pos": "n.",
+      "ko": "(추억이 담긴) 기념품, 유품",
+      "example_en": "Each guest received a small photo album as a keepsake of the wedding.",
+      "example_ko": "하객들은 각자 결혼식 기념품으로 작은 사진첩을 받았다.",
+      "collocations": ["as a keepsake", "a family keepsake"],
+      "note": "keep(간직하다)+sake(위함) — 준 사람을 '위해 간직하는' 물건이다. for the sake of(~을 위하여)의 그 sake다.",
+      "related": [
+        { "word": "souvenir", "ko": "(여행) 기념품", "note": "souvenir는 여행지에서 사 오는 물건, keepsake는 사람이나 순간을 기억하려고 간직하는 물건" }
+      ]
+    },
+    {
+      "headword": "stingy",
+      "pos": "a.",
+      "ko": "인색한, 쩨쩨한",
+      "example_en": "Employees complained that the company was stingy with year-end bonuses.",
+      "example_ko": "직원들은 회사가 연말 보너스에 인색하다고 불평했다.",
+      "collocations": ["be stingy with money", "a stingy boss"],
+      "note": "발음 주의: '스팅기'가 아니라 '스틴지[stíndʒi]'다. 전치사는 with를 써서 stingy with money(돈에 인색한)라고 한다.",
+      "related": [
+        { "word": "frugal", "ko": "검소한", "note": "frugal은 낭비하지 않는다는 칭찬, stingy는 써야 할 때도 안 쓴다는 비난" }
+      ]
+    },
+    {
+      "headword": "intimate",
+      "pos": "a.",
+      "ko": "친밀한; (지식이) 깊은",
+      "example_en": "The consultant has an intimate knowledge of the local housing market.",
+      "example_ko": "그 컨설턴트는 지역 주택 시장을 속속들이 알고 있다.",
+      "collocations": ["an intimate relationship", "an intimate knowledge of"],
+      "note": "어원: 라틴어 intimus(가장 안쪽의) — 마음 가장 안쪽까지 들어온 사이다. 형용사는 [-mət], 동사 '넌지시 알리다'는 [-meit]로 발음이 달라진다.",
+      "family": [
+        { "word": "intimacy", "pos": "n.", "ko": "친밀함" },
+        { "word": "intimate", "pos": "v.", "ko": "넌지시 알리다, 암시하다" }
+      ],
+      "related": [
+        { "word": "intimidate", "ko": "위협하다", "note": "철자는 비슷하지만 timid(소심한)에서 온 말로 '겁을 주다' — 뜻이 전혀 다르다" }
+      ]
+    },
+    {
+      "headword": "mismatch",
+      "pos": "n.",
+      "ko": "불일치, 부조화",
+      "example_en": "There is a growing mismatch between graduates' skills and employers' needs.",
+      "example_ko": "졸업생의 역량과 고용주의 요구 사이에 불일치가 커지고 있다.",
+      "collocations": ["a skills mismatch", "a mismatch between A and B"],
+      "note": "mis-(잘못)+match(짝) = 잘못 맞춰진 짝. 고용 기사의 skills mismatch는 '일자리도 사람도 있는데 서로 안 맞는' 상태로, 단순한 일자리 부족과 다르다.",
+      "family": [
+        { "word": "mismatched", "pos": "a.", "ko": "짝이 맞지 않는" }
+      ]
+    },
+    {
+      "headword": "tactful",
+      "pos": "a.",
+      "ko": "재치 있게 배려하는, 요령 있는",
+      "example_en": "The manager found a tactful way to turn down the client's request.",
+      "example_ko": "그 관리자는 고객의 요청을 기분 상하지 않게 거절할 방법을 찾아냈다.",
+      "collocations": ["a tactful way", "a tactful reply"],
+      "note": "tact는 라틴어 tangere(만지다)에서 온 말로 '섬세한 손끝 감각' — 상대의 감정을 건드리지 않는 감각이다. contact(접촉)·intact(손대지 않은)와 같은 뿌리.",
+      "family": [
+        { "word": "tact", "pos": "n.", "ko": "눈치, 재치" },
+        { "word": "tactless", "pos": "a.", "ko": "눈치 없는" }
+      ],
+      "related": [
+        { "word": "tactical", "ko": "전술적인", "note": "tactic(전술)에서 온 말로 tact(눈치)와는 무관하다" }
+      ]
+    },
+    {
+      "headword": "proceed",
+      "pos": "v.",
+      "ko": "진행하다, 나아가다",
+      "example_en": "Passengers for Flight 207 should proceed to Gate 12 immediately.",
+      "example_ko": "207편 승객께서는 즉시 12번 탑승구로 이동해 주시기 바랍니다.",
+      "collocations": ["proceed with the plan", "proceed to the gate"],
+      "note": "pro-(앞으로)+ceed(가다). 자동사라서 '계획을 진행하다'는 proceed with the plan처럼 with가 필요하다. 명사 복수형 proceeds는 '수익금'으로 뜻이 갈라진다.",
+      "family": [
+        { "word": "procedure", "pos": "n.", "ko": "절차" },
+        { "word": "proceedings", "pos": "n.", "ko": "소송 절차; 회의록" },
+        { "word": "proceeds", "pos": "n.", "ko": "수익금 — '진행'이 아님에 주의" }
+      ],
+      "related": [
+        { "word": "precede", "ko": "앞서다, 선행하다", "note": "pre-(먼저)+cede(가다) — 철자 끝이 -cede이고 순서상 먼저 온다는 뜻" }
+      ]
+    },
+    {
+      "headword": "exhaustive",
+      "pos": "a.",
+      "ko": "철저한, 남김없이 다루는",
+      "example_en": "Investigators conducted an exhaustive review of the company's safety records.",
+      "example_ko": "조사관들은 그 회사의 안전 기록을 철저히 검토했다.",
+      "collocations": ["an exhaustive review", "an exhaustive list"],
+      "note": "exhaust는 '바닥까지 다 써 버리다'. 힘을 다 쓰면 exhausting(진을 빼는), 가능한 항목을 다 훑으면 exhaustive(빠짐없는)로 갈라진다.",
+      "family": [
+        { "word": "exhaust", "pos": "v.", "ko": "다 써 버리다; 지치게 하다" },
+        { "word": "exhausting", "pos": "a.", "ko": "진을 빼는, 몹시 피곤하게 하는" },
+        { "word": "exhausted", "pos": "a.", "ko": "기진맥진한; 고갈된" }
+      ]
+    },
+    {
+      "headword": "confidential",
+      "pos": "a.",
+      "ko": "기밀의, 비밀의",
+      "example_en": "All information provided in this survey will be kept strictly confidential.",
+      "example_ko": "이 설문에서 제공된 모든 정보는 엄격히 비밀로 유지됩니다.",
+      "collocations": ["strictly confidential", "confidential information"],
+      "note": "confide(믿고 털어놓다)에서 갈라진 두 갈래: 자신을 믿으면 confident(자신 있는), 상대를 믿고 맡긴 내용이면 confidential(기밀의)이다.",
+      "family": [
+        { "word": "confident", "pos": "a.", "ko": "자신 있는, 확신하는" },
+        { "word": "confidentiality", "pos": "n.", "ko": "비밀 유지, 기밀성" },
+        { "word": "confidence", "pos": "n.", "ko": "자신감; 신뢰" }
+      ]
+    },
+    {
+      "headword": "allude",
+      "pos": "v.",
+      "ko": "넌지시 언급하다, 암시하다",
+      "example_en": "The minister alluded to possible tax cuts but gave no details.",
+      "example_ko": "장관은 감세 가능성을 넌지시 언급했지만 세부 내용은 밝히지 않았다.",
+      "collocations": ["allude to a problem", "allude to the fact that"],
+      "note": "어원: ad-(~쪽으로)+ludere(놀다) — 대놓고 말하지 않고 장난치듯 슬쩍 건드리는 것. 항상 to와 함께 쓰며, 직접 말하는 refer to보다 간접적이다.",
+      "family": [
+        { "word": "allusion", "pos": "n.", "ko": "암시, 간접적 언급" }
+      ],
+      "related": [
+        { "word": "elude", "ko": "교묘히 피하다", "note": "e-(밖으로)가 붙어 '빠져나가다' — allude to(넌지시 언급하다)와 발음이 비슷해 헷갈리기 쉽다" }
+      ]
+    },
+    {
+      "headword": "eloquent",
+      "pos": "a.",
+      "ko": "유창한, 설득력 있는",
+      "example_en": "The union leader made an eloquent appeal for safer working conditions.",
+      "example_ko": "그 노조 지도자는 더 안전한 근로 환경을 설득력 있게 호소했다.",
+      "collocations": ["an eloquent speaker", "an eloquent appeal"],
+      "note": "어원: e-(밖으로)+loqu(말하다) — 생각을 밖으로 멋지게 뽑아내는 것. colloquial(구어체의)의 loqu와 같은 뿌리다.",
+      "family": [
+        { "word": "eloquence", "pos": "n.", "ko": "웅변, 유창한 말솜씨" }
+      ],
+      "related": [
+        { "word": "fluent", "ko": "(언어가) 유창한", "note": "fluent는 막힘없이 말함, eloquent는 듣는 이를 움직일 만큼 표현력 있게 말함" }
+      ]
+    },
+    {
+      "headword": "waver",
+      "pos": "v.",
+      "ko": "흔들리다, 망설이다",
+      "example_en": "Public support for the reform began to waver as costs increased.",
+      "example_ko": "비용이 늘어나면서 개혁에 대한 대중의 지지가 흔들리기 시작했다.",
+      "collocations": ["waver between A and B", "never waver in one's support"],
+      "note": "wave(물결)를 떠올리면 된다 — 마음이나 지지가 물결처럼 이리저리 흔들리는 것. unwavering support(흔들림 없는 지지)는 외교 기사 단골 표현이다.",
+      "family": [
+        { "word": "unwavering", "pos": "a.", "ko": "흔들림 없는, 확고한" }
+      ],
+      "related": [
+        { "word": "waiver", "ko": "(권리의) 포기, 면제 서류", "note": "발음이 같다 — waive(면제하다)의 명사형으로 뜻은 전혀 무관하다" }
+      ]
+    }
+  ]
+}
