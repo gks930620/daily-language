@@ -1,0 +1,354 @@
+{
+  "date": "2026-12-25",
+  "words": [
+    {
+      "headword": "acknowledge",
+      "pos": "v.",
+      "ko": "인정하다; (수령을) 확인해 주다",
+      "example_en": "The airline acknowledged that its booking system had failed during the holiday rush.",
+      "example_ko": "그 항공사는 연휴 성수기에 자사 예약 시스템이 마비됐다는 점을 인정했다.",
+      "collocations": [
+        "acknowledge a mistake",
+        "acknowledge receipt of",
+        "be widely acknowledged"
+      ],
+      "note": "안에 knowledge(앎)가 들어 있다 — '알고 있다고 밖으로 표시하다'가 핵심. 그래서 잘못의 '인정'도, 비즈니스 메일의 '잘 받았습니다(acknowledge receipt)'도 한 단어로 된다.",
+      "family": [
+        {
+          "word": "acknowledgment",
+          "pos": "n.",
+          "ko": "인정; 수령 확인; (책의) 감사의 말"
+        }
+      ],
+      "related": [
+        {
+          "word": "admit",
+          "ko": "시인하다",
+          "note": "admit은 숨기고 싶던 것을 마지못해 시인하는 느낌, acknowledge는 사실임을 공식적으로 인정하는 중립적 느낌"
+        }
+      ]
+    },
+    {
+      "headword": "wrongdoing",
+      "pos": "n.",
+      "ko": "잘못, 비행, 부정행위",
+      "example_en": "The former executive has denied any wrongdoing in connection with the merger.",
+      "example_ko": "그 전직 임원은 합병과 관련해 어떠한 부정행위도 없었다고 부인했다.",
+      "collocations": [
+        "deny any wrongdoing",
+        "admit wrongdoing",
+        "corporate wrongdoing"
+      ],
+      "note": "wrong + doing을 붙인 말로, 단순 실수가 아니라 법적·도덕적으로 잘못된 행위를 가리킨다. 뉴스에서는 deny any wrongdoing(혐의를 전면 부인하다)이 통째로 굳은 표현이다.",
+      "family": [
+        {
+          "word": "wrongdoer",
+          "pos": "n.",
+          "ko": "비행을 저지른 사람, 가해자"
+        }
+      ]
+    },
+    {
+      "headword": "blunder",
+      "pos": "n.",
+      "ko": "(어리석은) 큰 실수",
+      "example_en": "Launching the product without safety tests proved to be a costly blunder.",
+      "example_ko": "안전성 시험 없이 제품을 출시한 것은 값비싼 실책으로 드러났다.",
+      "collocations": [
+        "a costly blunder",
+        "commit a blunder",
+        "a diplomatic blunder"
+      ],
+      "note": "원래 '눈을 감은 듯 더듬거리며 비틀비틀 걷다'라는 뜻에서 왔다. 앞을 안 보고 가다 크게 부딪히는 그림 — 부주의나 판단 착오로 생긴 창피한 실수에 쓴다.",
+      "related": [
+        {
+          "word": "error",
+          "ko": "오류",
+          "note": "error는 중립적·기술적인 오류, blunder는 '어떻게 그런 실수를'이라는 비난이 섞인다"
+        }
+      ]
+    },
+    {
+      "headword": "indignation",
+      "pos": "n.",
+      "ko": "분개, 의분",
+      "example_en": "News of the executives' bonuses sparked public indignation after the mass layoffs.",
+      "example_ko": "대량 해고 뒤에 전해진 임원들의 보너스 소식은 대중의 공분을 불러일으켰다.",
+      "collocations": [
+        "spark indignation",
+        "public indignation",
+        "righteous indignation"
+      ],
+      "note": "어원: in-(아닌) + dign-(가치 있는, dignity의 뿌리) — '부당하다고 여겨 느끼는 분노'. 단순히 화가 난 anger와 달리 '이건 옳지 않다'는 정의감이 깔려 있다.",
+      "family": [
+        {
+          "word": "indignant",
+          "pos": "a.",
+          "ko": "분개한"
+        },
+        {
+          "word": "indignity",
+          "pos": "n.",
+          "ko": "모욕, 수모 — '분노'가 아님에 주의"
+        }
+      ]
+    },
+    {
+      "headword": "candor",
+      "pos": "n.",
+      "ko": "솔직함, 허심탄회함",
+      "example_en": "Investors praised the CEO for her candor about the company's declining sales.",
+      "example_ko": "투자자들은 회사의 매출 감소에 대해 솔직하게 밝힌 CEO를 높이 평가했다.",
+      "collocations": [
+        "speak with candor",
+        "refreshing candor"
+      ],
+      "note": "어원: 라틴어 cand-(하얗게 빛나다) — 숨김없이 '하얀' 마음. candle(양초)도 같은 뿌리이고, candidate(후보)는 고대 로마 공직 후보가 흰 옷을 입은 데서 왔다.",
+      "family": [
+        {
+          "word": "candid",
+          "pos": "a.",
+          "ko": "솔직한"
+        },
+        {
+          "word": "candidly",
+          "pos": "ad.",
+          "ko": "솔직하게"
+        }
+      ]
+    },
+    {
+      "headword": "reparation",
+      "pos": "n.",
+      "ko": "배상, 보상; (복수형) 전쟁 배상금",
+      "example_en": "The court ordered the mining company to make reparation to the affected villages.",
+      "example_ko": "법원은 그 광산 회사에 피해를 입은 마을들에 배상하라고 명령했다.",
+      "collocations": [
+        "make reparation",
+        "war reparations",
+        "pay reparations"
+      ],
+      "note": "repair(수리하다)와 같은 뿌리 — 고장 난 물건이 아니라 '망가진 관계와 피해를 수리하는 것'이 배상이다. 국가 간 전쟁 배상금은 보통 복수형 reparations로 쓴다.",
+      "related": [
+        {
+          "word": "compensation",
+          "ko": "보상(금)",
+          "note": "compensation은 손실을 돈으로 메우는 일반적인 말(급여도 포함), reparation은 '저지른 잘못에 대한 속죄'의 의미가 강하다"
+        }
+      ]
+    },
+    {
+      "headword": "contrition",
+      "pos": "n.",
+      "ko": "뉘우침, 깊은 회한",
+      "example_en": "The judge noted that the defendant had shown no sign of contrition.",
+      "example_ko": "판사는 피고인이 뉘우치는 기색을 전혀 보이지 않았다고 지적했다.",
+      "collocations": [
+        "show contrition",
+        "a sign of contrition",
+        "express contrition"
+      ],
+      "note": "어원: con-(완전히) + trit-(문지르다, 갈다) — 죄책감에 마음이 '갈려 부서진' 상태. 남들에게 드러나는 뉘우침의 태도를 말할 때 특히 자주 쓴다.",
+      "family": [
+        {
+          "word": "contrite",
+          "pos": "a.",
+          "ko": "깊이 뉘우치는"
+        }
+      ],
+      "related": [
+        {
+          "word": "regret",
+          "ko": "유감, 후회",
+          "note": "regret은 내 잘못이 아니어도 쓸 수 있지만(유감), contrition은 자기 잘못을 인정해야 성립한다"
+        }
+      ]
+    },
+    {
+      "headword": "spokesperson",
+      "pos": "n.",
+      "ko": "대변인",
+      "example_en": "A spokesperson for the ministry declined to comment on the ongoing investigation.",
+      "example_ko": "그 부처의 대변인은 진행 중인 조사에 대해 언급을 거부했다.",
+      "collocations": [
+        "a company spokesperson",
+        "a spokesperson for"
+      ],
+      "note": "spokesman/spokeswoman 대신 성별을 드러내지 않는 표현으로 자리 잡았다. chairman → chairperson, fireman → firefighter와 같은 흐름. 뒤에는 of보다 for(~를 대신해)가 잘 붙는다."
+    },
+    {
+      "headword": "defuse",
+      "pos": "v.",
+      "ko": "(긴장·위기를) 완화하다; (폭탄의) 신관을 제거하다",
+      "example_en": "The manager defused the tense situation by listening calmly to the customer's complaint.",
+      "example_ko": "매니저는 고객의 불만을 차분히 들어 주어 긴장된 상황을 누그러뜨렸다.",
+      "collocations": [
+        "defuse tension",
+        "defuse a crisis",
+        "defuse a bomb"
+      ],
+      "note": "de-(제거) + fuse(신관·도화선) — 폭탄에서 도화선을 뽑듯 '터지기 직전의 분위기'를 가라앉힌다. 그래서 목적어로 tension·crisis·anger가 온다.",
+      "related": [
+        {
+          "word": "diffuse",
+          "ko": "퍼뜨리다, 확산시키다",
+          "note": "발음과 철자가 비슷해 원어민도 헷갈린다 — diffuse는 '퍼지게 하다', defuse는 '뇌관을 뽑다'로 전혀 다른 말"
+        }
+      ]
+    },
+    {
+      "headword": "vague",
+      "pos": "a.",
+      "ko": "모호한, 막연한",
+      "example_en": "The contract was so vague that both sides interpreted it differently.",
+      "example_ko": "계약서가 너무 모호해서 양측이 서로 다르게 해석했다.",
+      "collocations": [
+        "a vague promise",
+        "a vague idea",
+        "deliberately vague"
+      ],
+      "note": "어원: 라틴어 vag-(떠돌다) — 뜻이 한곳에 머물지 않고 떠다녀 흐릿하다. vagabond(방랑자)와 같은 뿌리.",
+      "family": [
+        {
+          "word": "vaguely",
+          "pos": "ad.",
+          "ko": "막연히, 어렴풋이"
+        },
+        {
+          "word": "vagueness",
+          "pos": "n.",
+          "ko": "모호함"
+        }
+      ],
+      "related": [
+        {
+          "word": "ambiguous",
+          "ko": "중의적인, 애매한",
+          "note": "ambiguous는 뜻이 둘 이상으로 읽혀서 애매한 것, vague는 구체성이 없어 흐릿한 것"
+        }
+      ]
+    },
+    {
+      "headword": "appease",
+      "pos": "v.",
+      "ko": "달래다, 요구를 들어주어 진정시키다",
+      "example_en": "The government cut fuel taxes in an attempt to appease angry truck drivers.",
+      "example_ko": "정부는 성난 트럭 기사들을 달래기 위해 유류세를 인하했다.",
+      "collocations": [
+        "appease critics",
+        "appease shareholders",
+        "a policy of appeasement"
+      ],
+      "note": "안에 peace(평화)와 같은 뿌리가 숨어 있다 — '평화 상태로 만들다'. 다만 원칙을 양보해서 달랜다는 부정적 뉘앙스가 있고, 1930년대 대독 유화 정책을 appeasement라고 부른다.",
+      "family": [
+        {
+          "word": "appeasement",
+          "pos": "n.",
+          "ko": "달램; 유화 정책"
+        }
+      ]
+    },
+    {
+      "headword": "atone",
+      "pos": "v.",
+      "ko": "속죄하다, 보상하다",
+      "example_en": "The firm donated millions to atone for the environmental damage it had caused.",
+      "example_ko": "그 회사는 자신이 초래한 환경 피해를 속죄하는 뜻으로 수백만 달러를 기부했다.",
+      "collocations": [
+        "atone for one's sins",
+        "atone for a mistake"
+      ],
+      "note": "at + one을 그대로 붙인 단어다 — 틀어진 상대와 다시 '하나(at one)'가 되려고 잘못을 갚는 것. 자동사라서 대상 앞에 반드시 for를 쓴다.",
+      "family": [
+        {
+          "word": "atonement",
+          "pos": "n.",
+          "ko": "속죄"
+        }
+      ]
+    },
+    {
+      "headword": "inept",
+      "pos": "a.",
+      "ko": "서투른, 무능한",
+      "example_en": "Critics blamed the crisis on the agency's inept handling of the recall.",
+      "example_ko": "비판자들은 그 위기를 해당 기관의 서투른 리콜 처리 탓으로 돌렸다.",
+      "collocations": [
+        "inept handling",
+        "socially inept",
+        "politically inept"
+      ],
+      "note": "in-(아닌) + apt(알맞은, 소질 있는)가 변한 형태. aptitude(적성), adept(능숙한)와 한 뿌리라서 adept ↔ inept를 반의어 짝으로 외우면 편하다.",
+      "family": [
+        {
+          "word": "ineptitude",
+          "pos": "n.",
+          "ko": "서투름, 무능"
+        }
+      ],
+      "related": [
+        {
+          "word": "inapt",
+          "ko": "부적절한",
+          "note": "inapt는 말·비유가 상황에 '안 맞는', inept는 사람·일 처리가 '서투른'"
+        }
+      ]
+    },
+    {
+      "headword": "preliminary",
+      "pos": "a.",
+      "ko": "예비의, 사전의",
+      "example_en": "Preliminary findings suggest that the leak was caused by a damaged valve.",
+      "example_ko": "예비 조사 결과는 누출이 손상된 밸브 때문이었음을 시사한다.",
+      "collocations": [
+        "preliminary findings",
+        "a preliminary investigation",
+        "preliminary results"
+      ],
+      "note": "어원: pre-(앞) + limin-(문지방) — '문지방을 넘기 전', 즉 본 단계에 들어가기 전. eliminate(문지방 밖으로 내보내다 = 제거하다)도 같은 뿌리.",
+      "related": [
+        {
+          "word": "provisional",
+          "ko": "잠정적인",
+          "note": "preliminary는 본 단계에 앞선 '준비' 단계, provisional은 정식 결정이 날 때까지의 '임시'"
+        }
+      ]
+    },
+    {
+      "headword": "oversee",
+      "pos": "v.",
+      "ko": "감독하다, 총괄하다",
+      "example_en": "Ms. Grant was hired to oversee the expansion of the company's Asian operations.",
+      "example_ko": "그랜트 씨는 회사의 아시아 사업 확장을 총괄하기 위해 채용되었다.",
+      "collocations": [
+        "oversee a project",
+        "oversee operations"
+      ],
+      "note": "'위에서(over) 내려다보다(see)' = 감독하다. 라틴어계 supervise(super 위 + vis 보다)와 구조까지 똑같은 쌍둥이 단어다.",
+      "family": [
+        {
+          "word": "overseer",
+          "pos": "n.",
+          "ko": "감독관"
+        },
+        {
+          "word": "oversight",
+          "pos": "n.",
+          "ko": "감독; (못 보고 지나친) 실수 — 정반대의 두 뜻에 주의"
+        }
+      ],
+      "related": [
+        {
+          "word": "overlook",
+          "ko": "간과하다; 내려다보다",
+          "note": "see와 look이 비슷해도 뜻은 반대 — oversee는 '챙겨 본다', overlook은 '못 보고 넘긴다'"
+        },
+        {
+          "word": "overseas",
+          "ko": "해외의, 해외로",
+          "note": "s 하나 차이지만 sea(바다) 너머라는 전혀 다른 단어"
+        }
+      ]
+    }
+  ]
+}

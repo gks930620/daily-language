@@ -1,0 +1,339 @@
+{
+  "schema_version": 1,
+  "lang": "en",
+  "date": "2026-12-25",
+  "passage_note": "사회·심리 — 기업의 사과는 왜 자주 실패하는가(칼럼)",
+  "sentences": [
+    {
+      "en": "When a company is caught in a scandal, its first instinct is often to issue a statement so carefully worded that it expresses regret without acknowledging any wrongdoing.",
+      "ko": "기업이 스캔들에 휘말리면, 대개 가장 먼저 나오는 본능적 반응은 어떤 잘못도 인정하지 않으면서 유감만 표하도록 아주 신중하게 표현을 고른 성명을 내는 것이다.",
+      "structure": "· to issue ~ : is의 보어로 쓰인 to부정사의 명사적 용법.\n· so carefully worded that ~ : 'so + 부사/형용사 + that절' = '매우 ~해서 …하다'. worded 이하가 a statement를 뒤에서 수식하는 과거분사구.\n· without acknowledging : 전치사 without + 동명사 = '~하지 않은 채'.",
+      "vocab_notes": [
+        { "word": "be caught in", "ko": "~에 휘말리다" },
+        { "word": "scandal", "ko": "스캔들, 추문" },
+        { "word": "instinct", "ko": "본능, 본능적 반응" },
+        { "word": "issue a statement", "ko": "성명을 발표하다" },
+        { "word": "carefully worded", "ko": "신중하게 표현을 고른" },
+        { "word": "express regret", "ko": "유감을 표하다" },
+        { "word": "acknowledge", "ko": "인정하다" },
+        { "word": "wrongdoing", "ko": "잘못, 비행" }
+      ]
+    },
+    {
+      "en": "Phrases such as \"we are sorry if anyone was offended\" may satisfy the legal department, but they tend to provoke further indignation, since they quietly shift the blame from the company that committed the blunder to the customers who suffered from it.",
+      "ko": "\"불쾌하셨던 분이 계시다면 죄송합니다\" 같은 문구는 법무팀을 만족시킬지는 몰라도 더 큰 분노를 불러일으키기 쉬운데, 큰 실수를 저지른 회사에서 그로 인해 피해를 본 고객에게로 슬그머니 책임을 떠넘기기 때문이다.",
+      "structure": "· may ~, but … : '~일지는 몰라도 …하다'. 앞을 양보하고 뒤에서 핵심을 말하는 논설문의 전형적 흐름.\n· since : 여기서는 '~이래로'가 아니라 이유의 접속사 '~ 때문에'.\n· shift A from B to C : 'A를 B에서 C로 옮기다'. B(the company)와 C(the customers)를 각각 주격 관계대명사절(that ~, who ~)이 수식해 길어졌다.",
+      "vocab_notes": [
+        { "word": "phrase", "ko": "문구, 구절" },
+        { "word": "offend", "ko": "불쾌하게 하다, 기분 상하게 하다" },
+        { "word": "satisfy", "ko": "만족시키다" },
+        { "word": "legal department", "ko": "법무팀, 법무 부서" },
+        { "word": "tend to", "ko": "~하는 경향이 있다" },
+        { "word": "provoke", "ko": "불러일으키다, 유발하다" },
+        { "word": "further", "ko": "더한, 추가의" },
+        { "word": "indignation", "ko": "분개, 분노" },
+        { "word": "shift the blame", "ko": "책임을 떠넘기다" },
+        { "word": "commit a blunder", "ko": "큰 실수를 저지르다" },
+        { "word": "suffer from", "ko": "~로 고통받다, 피해를 보다" }
+      ]
+    },
+    {
+      "en": "What the public looks for, psychologists argue, is not eloquence but candor: a clear account of what went wrong, an admission of responsibility, and a concrete offer of reparation.",
+      "ko": "심리학자들의 주장에 따르면 대중이 원하는 것은 유창한 말솜씨가 아니라 솔직함, 즉 무엇이 잘못되었는지에 대한 명확한 설명, 책임의 인정, 그리고 구체적인 보상 제안이다.",
+      "structure": "· What the public looks for : 선행사를 포함한 관계대명사 what절이 주어('~하는 것') — 단수 취급하여 is.\n· psychologists argue : 콤마 사이에 끼어든 삽입절. 빼고 읽으면 뼈대가 보인다.\n· not A but B : 'A가 아니라 B'.\n· 콜론(:) 뒤는 candor의 구체적 내용을 명사구 세 개로 나열한 병렬구조. what went wrong은 전치사 of의 목적어 역할.",
+      "vocab_notes": [
+        { "word": "the public", "ko": "대중" },
+        { "word": "look for", "ko": "찾다, 기대하다" },
+        { "word": "psychologist", "ko": "심리학자" },
+        { "word": "argue", "ko": "주장하다" },
+        { "word": "eloquence", "ko": "유창한 말솜씨, 웅변" },
+        { "word": "candor", "ko": "솔직함" },
+        { "word": "account", "ko": "설명, 해명(여기서는 '계좌'가 아님)" },
+        { "word": "go wrong", "ko": "잘못되다" },
+        { "word": "admission", "ko": "인정, 시인(여기서는 '입장·입학'이 아님)" },
+        { "word": "responsibility", "ko": "책임" },
+        { "word": "concrete", "ko": "구체적인" },
+        { "word": "reparation", "ko": "보상, 배상" }
+      ]
+    },
+    {
+      "en": "Only when contrition is backed by a visible cost, such as refunds or a change in leadership, does it become credible, for words alone can be produced by any spokesperson at no expense.",
+      "ko": "뉘우침은 환불이나 경영진 교체처럼 눈에 보이는 대가가 뒷받침될 때에만 비로소 믿을 만해지는데, 말뿐이라면 어느 대변인이든 아무 비용 없이 만들어 낼 수 있기 때문이다.",
+      "structure": "· Only when ~ does it become … : only가 이끄는 부사절이 문두로 나가면서 주절이 '조동사 does + 주어 it + 동사원형'으로 도치됐다. 원래 어순은 It becomes credible only when ~.\n· , for ~ : 여기서 for는 전치사가 아니라 이유를 덧붙이는 등위접속사('왜냐하면 ~이니까').\n· words alone : alone이 명사 뒤에서 '~만으로는'의 뜻으로 한정.",
+      "vocab_notes": [
+        { "word": "contrition", "ko": "뉘우침, 회개" },
+        { "word": "be backed by", "ko": "~로 뒷받침되다" },
+        { "word": "visible", "ko": "눈에 보이는" },
+        { "word": "refund", "ko": "환불" },
+        { "word": "a change in leadership", "ko": "경영진(지도부) 교체" },
+        { "word": "credible", "ko": "믿을 만한" },
+        { "word": "alone", "ko": "(명사 뒤에서) ~만으로" },
+        { "word": "spokesperson", "ko": "대변인" },
+        { "word": "at no expense", "ko": "아무 비용 없이" }
+      ]
+    },
+    {
+      "en": "Lawyers have long warned that such openness invites lawsuits, yet some hospitals that began disclosing their errors promptly have reported fewer claims, suggesting that a sincere apology may defuse anger more effectively than the vague language intended to appease everyone.",
+      "ko": "변호사들은 그런 솔직한 태도가 소송을 부른다고 오랫동안 경고해 왔지만, 과실을 신속히 공개하기 시작한 일부 병원에서는 오히려 배상 청구가 줄었다고 보고했으며, 이는 모두를 달래려는 모호한 표현보다 진심 어린 사과가 분노를 더 효과적으로 가라앉힐 수 있음을 시사한다.",
+      "structure": "· have long warned : 현재완료 계속 용법, long은 '오랫동안'이라는 부사.\n· some hospitals [that began ~ promptly] have reported : 주격 관계대명사절이 주어를 수식, 진짜 동사는 have reported.\n· , suggesting that ~ : 앞 절 전체 내용을 의미상 주어로 하는 분사구문(= and this suggests that ~).\n· intended to appease everyone : 과거분사구가 the vague language를 뒤에서 수식.",
+      "vocab_notes": [
+        { "word": "warn", "ko": "경고하다" },
+        { "word": "openness", "ko": "솔직함, 개방성" },
+        { "word": "invite", "ko": "(문제를) 부르다, 자초하다" },
+        { "word": "lawsuit", "ko": "소송" },
+        { "word": "disclose", "ko": "공개하다, 밝히다" },
+        { "word": "promptly", "ko": "신속히, 지체 없이" },
+        { "word": "claim", "ko": "(배상) 청구" },
+        { "word": "suggest", "ko": "시사하다" },
+        { "word": "sincere", "ko": "진심 어린" },
+        { "word": "defuse", "ko": "(긴장·분노를) 가라앉히다" },
+        { "word": "effectively", "ko": "효과적으로" },
+        { "word": "vague", "ko": "모호한" },
+        { "word": "intended to", "ko": "~하려고 의도된" },
+        { "word": "appease", "ko": "달래다" }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "headword": "acknowledge",
+      "pos": "v.",
+      "ko": "인정하다; (수령을) 확인해 주다",
+      "example_en": "The airline acknowledged that its booking system had failed during the holiday rush.",
+      "example_ko": "그 항공사는 연휴 성수기에 자사 예약 시스템이 마비됐다는 점을 인정했다.",
+      "collocations": ["acknowledge a mistake", "acknowledge receipt of", "be widely acknowledged"],
+      "note": "안에 knowledge(앎)가 들어 있다 — '알고 있다고 밖으로 표시하다'가 핵심. 그래서 잘못의 '인정'도, 비즈니스 메일의 '잘 받았습니다(acknowledge receipt)'도 한 단어로 된다.",
+      "family": [
+        { "word": "acknowledgment", "pos": "n.", "ko": "인정; 수령 확인; (책의) 감사의 말" }
+      ],
+      "related": [
+        { "word": "admit", "ko": "시인하다", "note": "admit은 숨기고 싶던 것을 마지못해 시인하는 느낌, acknowledge는 사실임을 공식적으로 인정하는 중립적 느낌" }
+      ]
+    },
+    {
+      "headword": "wrongdoing",
+      "pos": "n.",
+      "ko": "잘못, 비행, 부정행위",
+      "example_en": "The former executive has denied any wrongdoing in connection with the merger.",
+      "example_ko": "그 전직 임원은 합병과 관련해 어떠한 부정행위도 없었다고 부인했다.",
+      "collocations": ["deny any wrongdoing", "admit wrongdoing", "corporate wrongdoing"],
+      "note": "wrong + doing을 붙인 말로, 단순 실수가 아니라 법적·도덕적으로 잘못된 행위를 가리킨다. 뉴스에서는 deny any wrongdoing(혐의를 전면 부인하다)이 통째로 굳은 표현이다.",
+      "family": [
+        { "word": "wrongdoer", "pos": "n.", "ko": "비행을 저지른 사람, 가해자" }
+      ]
+    },
+    {
+      "headword": "blunder",
+      "pos": "n.",
+      "ko": "(어리석은) 큰 실수",
+      "example_en": "Launching the product without safety tests proved to be a costly blunder.",
+      "example_ko": "안전성 시험 없이 제품을 출시한 것은 값비싼 실책으로 드러났다.",
+      "collocations": ["a costly blunder", "commit a blunder", "a diplomatic blunder"],
+      "note": "원래 '눈을 감은 듯 더듬거리며 비틀비틀 걷다'라는 뜻에서 왔다. 앞을 안 보고 가다 크게 부딪히는 그림 — 부주의나 판단 착오로 생긴 창피한 실수에 쓴다.",
+      "related": [
+        { "word": "error", "ko": "오류", "note": "error는 중립적·기술적인 오류, blunder는 '어떻게 그런 실수를'이라는 비난이 섞인다" }
+      ]
+    },
+    {
+      "headword": "indignation",
+      "pos": "n.",
+      "ko": "분개, 의분",
+      "example_en": "News of the executives' bonuses sparked public indignation after the mass layoffs.",
+      "example_ko": "대량 해고 뒤에 전해진 임원들의 보너스 소식은 대중의 공분을 불러일으켰다.",
+      "collocations": ["spark indignation", "public indignation", "righteous indignation"],
+      "note": "어원: in-(아닌) + dign-(가치 있는, dignity의 뿌리) — '부당하다고 여겨 느끼는 분노'. 단순히 화가 난 anger와 달리 '이건 옳지 않다'는 정의감이 깔려 있다.",
+      "family": [
+        { "word": "indignant", "pos": "a.", "ko": "분개한" },
+        { "word": "indignity", "pos": "n.", "ko": "모욕, 수모 — '분노'가 아님에 주의" }
+      ]
+    },
+    {
+      "headword": "candor",
+      "pos": "n.",
+      "ko": "솔직함, 허심탄회함",
+      "example_en": "Investors praised the CEO for her candor about the company's declining sales.",
+      "example_ko": "투자자들은 회사의 매출 감소에 대해 솔직하게 밝힌 CEO를 높이 평가했다.",
+      "collocations": ["speak with candor", "refreshing candor"],
+      "note": "어원: 라틴어 cand-(하얗게 빛나다) — 숨김없이 '하얀' 마음. candle(양초)도 같은 뿌리이고, candidate(후보)는 고대 로마 공직 후보가 흰 옷을 입은 데서 왔다.",
+      "family": [
+        { "word": "candid", "pos": "a.", "ko": "솔직한" },
+        { "word": "candidly", "pos": "ad.", "ko": "솔직하게" }
+      ]
+    },
+    {
+      "headword": "reparation",
+      "pos": "n.",
+      "ko": "배상, 보상; (복수형) 전쟁 배상금",
+      "example_en": "The court ordered the mining company to make reparation to the affected villages.",
+      "example_ko": "법원은 그 광산 회사에 피해를 입은 마을들에 배상하라고 명령했다.",
+      "collocations": ["make reparation", "war reparations", "pay reparations"],
+      "note": "repair(수리하다)와 같은 뿌리 — 고장 난 물건이 아니라 '망가진 관계와 피해를 수리하는 것'이 배상이다. 국가 간 전쟁 배상금은 보통 복수형 reparations로 쓴다.",
+      "related": [
+        { "word": "compensation", "ko": "보상(금)", "note": "compensation은 손실을 돈으로 메우는 일반적인 말(급여도 포함), reparation은 '저지른 잘못에 대한 속죄'의 의미가 강하다" }
+      ]
+    },
+    {
+      "headword": "contrition",
+      "pos": "n.",
+      "ko": "뉘우침, 깊은 회한",
+      "example_en": "The judge noted that the defendant had shown no sign of contrition.",
+      "example_ko": "판사는 피고인이 뉘우치는 기색을 전혀 보이지 않았다고 지적했다.",
+      "collocations": ["show contrition", "a sign of contrition", "express contrition"],
+      "note": "어원: con-(완전히) + trit-(문지르다, 갈다) — 죄책감에 마음이 '갈려 부서진' 상태. 남들에게 드러나는 뉘우침의 태도를 말할 때 특히 자주 쓴다.",
+      "family": [
+        { "word": "contrite", "pos": "a.", "ko": "깊이 뉘우치는" }
+      ],
+      "related": [
+        { "word": "regret", "ko": "유감, 후회", "note": "regret은 내 잘못이 아니어도 쓸 수 있지만(유감), contrition은 자기 잘못을 인정해야 성립한다" }
+      ]
+    },
+    {
+      "headword": "spokesperson",
+      "pos": "n.",
+      "ko": "대변인",
+      "example_en": "A spokesperson for the ministry declined to comment on the ongoing investigation.",
+      "example_ko": "그 부처의 대변인은 진행 중인 조사에 대해 언급을 거부했다.",
+      "collocations": ["a company spokesperson", "a spokesperson for"],
+      "note": "spokesman/spokeswoman 대신 성별을 드러내지 않는 표현으로 자리 잡았다. chairman → chairperson, fireman → firefighter와 같은 흐름. 뒤에는 of보다 for(~를 대신해)가 잘 붙는다."
+    },
+    {
+      "headword": "defuse",
+      "pos": "v.",
+      "ko": "(긴장·위기를) 완화하다; (폭탄의) 신관을 제거하다",
+      "example_en": "The manager defused the tense situation by listening calmly to the customer's complaint.",
+      "example_ko": "매니저는 고객의 불만을 차분히 들어 주어 긴장된 상황을 누그러뜨렸다.",
+      "collocations": ["defuse tension", "defuse a crisis", "defuse a bomb"],
+      "note": "de-(제거) + fuse(신관·도화선) — 폭탄에서 도화선을 뽑듯 '터지기 직전의 분위기'를 가라앉힌다. 그래서 목적어로 tension·crisis·anger가 온다.",
+      "related": [
+        { "word": "diffuse", "ko": "퍼뜨리다, 확산시키다", "note": "발음과 철자가 비슷해 원어민도 헷갈린다 — diffuse는 '퍼지게 하다', defuse는 '뇌관을 뽑다'로 전혀 다른 말" }
+      ]
+    },
+    {
+      "headword": "vague",
+      "pos": "a.",
+      "ko": "모호한, 막연한",
+      "example_en": "The contract was so vague that both sides interpreted it differently.",
+      "example_ko": "계약서가 너무 모호해서 양측이 서로 다르게 해석했다.",
+      "collocations": ["a vague promise", "a vague idea", "deliberately vague"],
+      "note": "어원: 라틴어 vag-(떠돌다) — 뜻이 한곳에 머물지 않고 떠다녀 흐릿하다. vagabond(방랑자)와 같은 뿌리.",
+      "family": [
+        { "word": "vaguely", "pos": "ad.", "ko": "막연히, 어렴풋이" },
+        { "word": "vagueness", "pos": "n.", "ko": "모호함" }
+      ],
+      "related": [
+        { "word": "ambiguous", "ko": "중의적인, 애매한", "note": "ambiguous는 뜻이 둘 이상으로 읽혀서 애매한 것, vague는 구체성이 없어 흐릿한 것" }
+      ]
+    },
+    {
+      "headword": "appease",
+      "pos": "v.",
+      "ko": "달래다, 요구를 들어주어 진정시키다",
+      "example_en": "The government cut fuel taxes in an attempt to appease angry truck drivers.",
+      "example_ko": "정부는 성난 트럭 기사들을 달래기 위해 유류세를 인하했다.",
+      "collocations": ["appease critics", "appease shareholders", "a policy of appeasement"],
+      "note": "안에 peace(평화)와 같은 뿌리가 숨어 있다 — '평화 상태로 만들다'. 다만 원칙을 양보해서 달랜다는 부정적 뉘앙스가 있고, 1930년대 대독 유화 정책을 appeasement라고 부른다.",
+      "family": [
+        { "word": "appeasement", "pos": "n.", "ko": "달램; 유화 정책" }
+      ]
+    },
+    {
+      "headword": "atone",
+      "pos": "v.",
+      "ko": "속죄하다, 보상하다",
+      "example_en": "The firm donated millions to atone for the environmental damage it had caused.",
+      "example_ko": "그 회사는 자신이 초래한 환경 피해를 속죄하는 뜻으로 수백만 달러를 기부했다.",
+      "collocations": ["atone for one's sins", "atone for a mistake"],
+      "note": "at + one을 그대로 붙인 단어다 — 틀어진 상대와 다시 '하나(at one)'가 되려고 잘못을 갚는 것. 자동사라서 대상 앞에 반드시 for를 쓴다.",
+      "family": [
+        { "word": "atonement", "pos": "n.", "ko": "속죄" }
+      ]
+    },
+    {
+      "headword": "inept",
+      "pos": "a.",
+      "ko": "서투른, 무능한",
+      "example_en": "Critics blamed the crisis on the agency's inept handling of the recall.",
+      "example_ko": "비판자들은 그 위기를 해당 기관의 서투른 리콜 처리 탓으로 돌렸다.",
+      "collocations": ["inept handling", "socially inept", "politically inept"],
+      "note": "in-(아닌) + apt(알맞은, 소질 있는)가 변한 형태. aptitude(적성), adept(능숙한)와 한 뿌리라서 adept ↔ inept를 반의어 짝으로 외우면 편하다.",
+      "family": [
+        { "word": "ineptitude", "pos": "n.", "ko": "서투름, 무능" }
+      ],
+      "related": [
+        { "word": "inapt", "ko": "부적절한", "note": "inapt는 말·비유가 상황에 '안 맞는', inept는 사람·일 처리가 '서투른'" }
+      ]
+    },
+    {
+      "headword": "preliminary",
+      "pos": "a.",
+      "ko": "예비의, 사전의",
+      "example_en": "Preliminary findings suggest that the leak was caused by a damaged valve.",
+      "example_ko": "예비 조사 결과는 누출이 손상된 밸브 때문이었음을 시사한다.",
+      "collocations": ["preliminary findings", "a preliminary investigation", "preliminary results"],
+      "note": "어원: pre-(앞) + limin-(문지방) — '문지방을 넘기 전', 즉 본 단계에 들어가기 전. eliminate(문지방 밖으로 내보내다 = 제거하다)도 같은 뿌리.",
+      "related": [
+        { "word": "provisional", "ko": "잠정적인", "note": "preliminary는 본 단계에 앞선 '준비' 단계, provisional은 정식 결정이 날 때까지의 '임시'" }
+      ]
+    },
+    {
+      "headword": "oversee",
+      "pos": "v.",
+      "ko": "감독하다, 총괄하다",
+      "example_en": "Ms. Grant was hired to oversee the expansion of the company's Asian operations.",
+      "example_ko": "그랜트 씨는 회사의 아시아 사업 확장을 총괄하기 위해 채용되었다.",
+      "collocations": ["oversee a project", "oversee operations"],
+      "note": "'위에서(over) 내려다보다(see)' = 감독하다. 라틴어계 supervise(super 위 + vis 보다)와 구조까지 똑같은 쌍둥이 단어다.",
+      "family": [
+        { "word": "overseer", "pos": "n.", "ko": "감독관" },
+        { "word": "oversight", "pos": "n.", "ko": "감독; (못 보고 지나친) 실수 — 정반대의 두 뜻에 주의" }
+      ],
+      "related": [
+        { "word": "overlook", "ko": "간과하다; 내려다보다", "note": "see와 look이 비슷해도 뜻은 반대 — oversee는 '챙겨 본다', overlook은 '못 보고 넘긴다'" },
+        { "word": "overseas", "ko": "해외의, 해외로", "note": "s 하나 차이지만 sea(바다) 너머라는 전혀 다른 단어" }
+      ]
+    },
+    {
+      "headword": "accommodate",
+      "pos": "v.",
+      "ko": "수용하다; (요구에) 맞춰 주다",
+      "example_en": "The new conference center can accommodate up to 800 guests.",
+      "example_ko": "새 컨퍼런스 센터는 최대 800명의 손님을 수용할 수 있다.",
+      "collocations": ["accommodate up to", "accommodate a request", "accommodate guests"],
+      "note": "핵심은 '상대에게 맞춰 자리를 내주다' — 사람에게 자리를 내주면 '수용하다', 요구에 자리를 내주면 '들어주다'. 철자는 c 두 개, m 두 개(cc·mm)로 외운다.",
+      "family": [
+        { "word": "accommodation", "pos": "n.", "ko": "숙박 시설; 편의, 조정" },
+        { "word": "accommodating", "pos": "a.", "ko": "남의 편의를 잘 봐주는, 협조적인" }
+      ]
+    },
+    {
+      "headword": "alternate",
+      "pos": "v.",
+      "ko": "번갈아 하다, 교대로 일어나다",
+      "example_en": "Employees alternate between working at home and working in the office.",
+      "example_ko": "직원들은 재택근무와 사무실 근무를 번갈아 한다.",
+      "collocations": ["alternate between A and B", "on alternate days"],
+      "note": "alter-(둘 중 다른 하나)에서 나온 말로, A 다음 B, 다시 A로 오가는 그림이다. 형용사로 on alternate days는 '대체 날짜'가 아니라 '하루걸러'.",
+      "family": [
+        { "word": "alternately", "pos": "ad.", "ko": "번갈아, 교대로" }
+      ],
+      "related": [
+        { "word": "alternative", "ko": "대안(의)", "note": "alternative는 '대신 고를 수 있는 것', alternate는 기본적으로 '번갈아'. 부사 alternatively(그 대신에)와 alternately(번갈아)도 구별할 것" }
+      ]
+    },
+    {
+      "headword": "intricate",
+      "pos": "a.",
+      "ko": "복잡하게 얽힌, 정교한",
+      "example_en": "The report traces the intricate network of suppliers behind a single smartphone.",
+      "example_ko": "그 보고서는 스마트폰 한 대 뒤에 있는 복잡하게 얽힌 공급업체망을 추적한다.",
+      "collocations": ["an intricate network", "intricate details", "an intricate pattern"],
+      "note": "어원: in-(안에) + tric-(얽힘, 성가신 것) — 실타래처럼 안에서 얽힌 모습. 같은 뿌리의 extricate는 ex-(밖으로)가 붙어 '얽힌 데서 빼내다'가 된다.",
+      "family": [
+        { "word": "intricacy", "pos": "n.", "ko": "복잡함; (복수형) 복잡한 세부 사항" }
+      ],
+      "related": [
+        { "word": "complicated", "ko": "복잡한", "note": "complicated는 '골치 아프게 복잡한', intricate는 세부가 많고 정교하다는 감탄이 섞일 수 있다" }
+      ]
+    }
+  ]
+}
