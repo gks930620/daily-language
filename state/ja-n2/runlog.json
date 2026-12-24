@@ -1139,7 +1139,11 @@
     },
     "2026-12-25": {
       "prepared_at": "2026-12-24T22:34:28.903Z",
-      "settled": false
+      "settled": true,
+      "settled_at": "2026-12-24T22:39:31.956Z",
+      "content_sha256": "ce9232ad02054be4042519d252b412bcefc22763c7baf19535c23e7ff07c814c",
+      "notes": [],
+      "built_at": "2026-12-24T22:39:32.318Z"
     }
   }
 }
