@@ -1,0 +1,393 @@
+{
+  "date": "2026-12-26",
+  "words": [
+    {
+      "headword": "cursive",
+      "pos": "n./a.",
+      "ko": "필기체; 필기체의",
+      "example_en": "Many younger employees admit that they cannot read letters written in cursive.",
+      "example_ko": "많은 젊은 직원들이 필기체로 쓰인 편지를 읽지 못한다고 인정한다.",
+      "collocations": [
+        "write in cursive",
+        "cursive handwriting"
+      ],
+      "note": "어원: curs-(달리다) — 펜을 떼지 않고 '달리듯' 이어 쓰는 글씨. 화면 위를 달리는 cursor(커서)와 같은 뿌리다.",
+      "related": [
+        {
+          "word": "cursory",
+          "ko": "대충 하는, 피상적인",
+          "note": "같은 '달리다' 뿌리지만 '달리며 훑어보는'에서 '건성의'가 됨 — a cursory glance(대충 훑어봄)"
+        }
+      ]
+    },
+    {
+      "headword": "curriculum",
+      "pos": "n.",
+      "ko": "교육과정",
+      "example_en": "The university has revised its business curriculum to include courses on data analysis.",
+      "example_ko": "그 대학은 데이터 분석 강좌를 포함하도록 경영학 교육과정을 개편했다.",
+      "collocations": [
+        "the school curriculum",
+        "revise the curriculum",
+        "a core curriculum"
+      ],
+      "note": "라틴어로 '달리는 코스' — 학생이 완주해야 할 과정이라는 그림이다. 이력서 CV(curriculum vitae)는 직역하면 '인생의 경로'. 복수형은 curricula 또는 curriculums.",
+      "family": [
+        {
+          "word": "curricular",
+          "pos": "a.",
+          "ko": "교육과정의"
+        },
+        {
+          "word": "extracurricular",
+          "pos": "a.",
+          "ko": "정규 과목 외의 — extracurricular activities(과외 활동, 동아리 등)"
+        }
+      ],
+      "related": [
+        {
+          "word": "syllabus",
+          "ko": "강의 계획서",
+          "note": "curriculum은 학교·학과 전체의 과정, syllabus는 한 과목의 세부 계획"
+        }
+      ]
+    },
+    {
+      "headword": "transcribe",
+      "pos": "v.",
+      "ko": "받아 적다, 글로 옮기다",
+      "example_en": "The software automatically transcribes meetings and sends a summary to all participants.",
+      "example_ko": "그 소프트웨어는 회의 내용을 자동으로 글로 옮겨 모든 참석자에게 요약본을 보낸다.",
+      "collocations": [
+        "transcribe an interview",
+        "transcribe a recording"
+      ],
+      "note": "trans-(건너서) + scribe(쓰다) = 소리를 글로 '건너' 적다. scribe 가족은 접두사로 외운다: describe(묘사하다), prescribe(미리 쓰다=처방하다), subscribe(아래에 이름을 쓰다=구독하다).",
+      "family": [
+        {
+          "word": "transcription",
+          "pos": "n.",
+          "ko": "받아 적기, 필사(행위)"
+        },
+        {
+          "word": "transcript",
+          "pos": "n.",
+          "ko": "녹취록; 성적 증명서(결과물)"
+        }
+      ],
+      "related": [
+        {
+          "word": "translate",
+          "ko": "번역하다",
+          "note": "transcribe는 같은 언어를 글자로 옮기는 것, translate는 다른 언어로 옮기는 것"
+        }
+      ]
+    },
+    {
+      "headword": "paraphrase",
+      "pos": "v./n.",
+      "ko": "다른 말로 바꾸어 표현하다; 바꾸어 쓴 표현",
+      "example_en": "To make sure she had understood the client, she paraphrased his request before ending the call.",
+      "example_ko": "고객의 말을 제대로 이해했는지 확인하기 위해 그녀는 통화를 끝내기 전에 그의 요청을 자기 말로 바꾸어 말했다.",
+      "collocations": [
+        "paraphrase a passage",
+        "to paraphrase someone"
+      ],
+      "note": "para-(곁에) + phrase(표현하다) = 원문 '곁에' 다른 표현을 놓다. 토익 파트 7은 정답 보기가 본문을 paraphrase한 문장인 경우가 많으니, 곧 시험 기술의 이름이기도 하다.",
+      "related": [
+        {
+          "word": "summarize",
+          "ko": "요약하다",
+          "note": "summarize는 길이를 줄이는 것, paraphrase는 길이와 관계없이 표현을 바꾸는 것"
+        },
+        {
+          "word": "quote",
+          "ko": "인용하다",
+          "note": "quote는 원문 그대로, paraphrase는 자기 말로"
+        }
+      ]
+    },
+    {
+      "headword": "rote",
+      "pos": "n./a.",
+      "ko": "기계적인 반복(의), 암기식(의)",
+      "example_en": "The reform aims to replace rote learning with projects that encourage critical thinking.",
+      "example_ko": "그 개혁은 암기식 학습을 비판적 사고를 장려하는 프로젝트로 대체하는 것을 목표로 한다.",
+      "collocations": [
+        "learn by rote",
+        "rote learning",
+        "rote memorization"
+      ],
+      "note": "이해 없이 반복만 한다는 부정적 뉘앙스가 핵심이다. learn by heart는 '외우다'로 중립적이지만 learn by rote는 '뜻도 모르고 달달 외우다'라는 비판이 담긴다.",
+      "related": [
+        {
+          "word": "wrote",
+          "ko": "썼다(write의 과거형)",
+          "note": "발음이 완전히 같다 — 듣기에서는 앞의 by, 뒤의 learning으로 구별"
+        }
+      ]
+    },
+    {
+      "headword": "intricate",
+      "pos": "a.",
+      "ko": "복잡하게 얽힌, 정교한",
+      "example_en": "Investigators spent months tracing the intricate network of shell companies.",
+      "example_ko": "수사관들은 복잡하게 얽힌 유령 회사망을 추적하는 데 몇 달을 보냈다.",
+      "collocations": [
+        "an intricate pattern",
+        "intricate details",
+        "an intricate network"
+      ],
+      "note": "라틴어 tricae(얽힌 것, 골칫거리) 안에(in-) 들어간 상태. 반대로 ex-(밖으로)를 붙인 extricate는 '얽힌 데서 빼내다, 구해 내다'가 된다.",
+      "family": [
+        {
+          "word": "intricacy",
+          "pos": "n.",
+          "ko": "복잡함; (복수로) 복잡한 세부 사항"
+        },
+        {
+          "word": "intricately",
+          "pos": "ad.",
+          "ko": "정교하게, 복잡하게"
+        }
+      ],
+      "related": [
+        {
+          "word": "complicated",
+          "ko": "복잡한",
+          "note": "complicated는 '어려워서 골치 아픈', intricate는 '작은 부분이 섬세하게 얽힌' — 공예·무늬에는 intricate가 칭찬이 된다"
+        }
+      ]
+    },
+    {
+      "headword": "dexterity",
+      "pos": "n.",
+      "ko": "손재주, 민첩함",
+      "example_en": "Assembling the device by hand requires patience and considerable manual dexterity.",
+      "example_ko": "그 기기를 손으로 조립하려면 인내심과 상당한 손재주가 필요하다.",
+      "collocations": [
+        "manual dexterity",
+        "finger dexterity",
+        "mental dexterity"
+      ],
+      "note": "라틴어 dexter(오른쪽) — 오른손처럼 능숙하다는 뜻. ambidextrous(양손잡이의)는 ambi-(양쪽)를 붙여 '양쪽이 다 오른손'이라는 재미있는 조합이다.",
+      "family": [
+        {
+          "word": "dexterous",
+          "pos": "a.",
+          "ko": "손재주가 있는, 솜씨 좋은"
+        },
+        {
+          "word": "ambidextrous",
+          "pos": "a.",
+          "ko": "양손잡이의"
+        }
+      ]
+    },
+    {
+      "headword": "tactile",
+      "pos": "a.",
+      "ko": "촉각의, 만질 수 있는",
+      "example_en": "Many readers still prefer the tactile experience of turning the pages of a printed book.",
+      "example_ko": "많은 독자들은 여전히 종이책의 책장을 넘기는 촉각적 경험을 더 좋아한다.",
+      "collocations": [
+        "tactile feedback",
+        "a tactile experience",
+        "tactile paving"
+      ],
+      "note": "어원: tact-(만지다) — contact는 '함께 닿다=접촉', intact는 '손대지 않은=온전한'. 시각장애인용 점자 블록이 tactile paving이다.",
+      "related": [
+        {
+          "word": "tactful",
+          "ko": "재치 있는, 요령 있는",
+          "note": "같은 뿌리지만 사람을 대하는 '감촉(tact)'이 좋다는 뜻 — tactile은 감각, tactful은 처세"
+        },
+        {
+          "word": "tactical",
+          "ko": "전술적인",
+          "note": "철자만 비슷하고 뿌리가 다름 — tactics(전술)의 형용사"
+        }
+      ]
+    },
+    {
+      "headword": "comprehension",
+      "pos": "n.",
+      "ko": "이해(력)",
+      "example_en": "Researchers found that reading on paper led to better comprehension than reading on a screen.",
+      "example_ko": "연구자들은 종이로 읽는 것이 화면으로 읽는 것보다 더 나은 이해로 이어진다는 사실을 알아냈다.",
+      "collocations": [
+        "reading comprehension",
+        "listening comprehension",
+        "beyond comprehension"
+      ],
+      "note": "동사 comprehend는 com-(완전히) + prehend(붙잡다) = '꽉 붙잡다'. 머리로 잡으면 comprehensible(이해할 수 있는), 범위를 다 감싸 잡으면 comprehensive(포괄적인)로 갈라진다.",
+      "family": [
+        {
+          "word": "comprehend",
+          "pos": "v.",
+          "ko": "이해하다"
+        },
+        {
+          "word": "comprehensible",
+          "pos": "a.",
+          "ko": "이해할 수 있는"
+        },
+        {
+          "word": "comprehensive",
+          "pos": "a.",
+          "ko": "포괄적인, 종합적인 — '이해하는'이 아님에 주의"
+        }
+      ]
+    },
+    {
+      "headword": "stationery",
+      "pos": "n.",
+      "ko": "문구류; 편지지",
+      "example_en": "Requests for office stationery should be submitted to the supply department by Friday.",
+      "example_ko": "사무용 문구류 신청은 금요일까지 비품 부서에 제출해야 합니다.",
+      "collocations": [
+        "office stationery",
+        "a stationery store",
+        "company stationery"
+      ],
+      "note": "철자 기억법: 문구류는 envelope(봉투)·letter(편지)의 e → stationery. 셀 수 없는 명사라서 stationeries라고 쓰지 않는다.",
+      "related": [
+        {
+          "word": "stationary",
+          "ko": "움직이지 않는, 정지한",
+          "note": "발음이 거의 같고 철자는 a 하나 차이 — a stationary vehicle(정지한 차량), a stationary bike(실내 자전거)"
+        }
+      ]
+    },
+    {
+      "headword": "scribble",
+      "pos": "v./n.",
+      "ko": "휘갈겨 쓰다, 낙서하다; 낙서",
+      "example_en": "The manager scribbled a phone number on a napkin and handed it to the visitor.",
+      "example_ko": "매니저는 냅킨에 전화번호를 휘갈겨 적어 방문객에게 건넸다.",
+      "collocations": [
+        "scribble a note",
+        "scribble down an address"
+      ],
+      "note": "scrib-(쓰다)에 동작을 잘게 반복하는 느낌의 -le가 붙었다고 보면 쉽다. sparkle(반짝반짝 빛나다)·crackle(탁탁 소리 내다)의 -le와 같은 느낌으로 '끄적끄적 쓰다'.",
+      "related": [
+        {
+          "word": "doodle",
+          "ko": "(딴생각하며) 낙서하다",
+          "note": "scribble은 급하게 글씨를 휘갈기는 것, doodle은 무심코 그림·무늬를 그리는 것"
+        },
+        {
+          "word": "jot down",
+          "ko": "간단히 적어 두다",
+          "note": "jot down은 짧은 메모라는 점이, scribble은 글씨가 엉망이라는 점이 핵심"
+        }
+      ]
+    },
+    {
+      "headword": "demise",
+      "pos": "n.",
+      "ko": "종말, 몰락; 사망",
+      "example_en": "The rise of streaming services hastened the demise of video rental stores.",
+      "example_ko": "스트리밍 서비스의 부상은 비디오 대여점의 몰락을 앞당겼다.",
+      "collocations": [
+        "the demise of the company",
+        "lead to the demise of",
+        "untimely demise"
+      ],
+      "note": "어원은 '떠나보내다'(de- + mise, 보내다) — 왕이 죽어 자리가 다음 사람에게 넘어가는 것에서 '사망·종말'이 되었다. 기사에서는 사람보다 기업·제도·산업의 몰락에 자주 쓴다. 강세는 뒤에: 디마이즈.",
+      "related": [
+        {
+          "word": "premise",
+          "ko": "전제; (복수로) 건물·구내",
+          "note": "모양은 비슷하지만 '앞에(pre-) 보내 둔 것=전제'. 발음도 '프레미스'로 다르다"
+        }
+      ]
+    },
+    {
+      "headword": "proofread",
+      "pos": "v.",
+      "ko": "교정보다",
+      "example_en": "Please proofread the brochure carefully before it is sent to the printer.",
+      "example_ko": "인쇄소에 보내기 전에 안내 책자를 꼼꼼히 교정봐 주세요.",
+      "collocations": [
+        "proofread a document",
+        "proofread carefully"
+      ],
+      "note": "여기서 proof는 '증거'가 아니라 인쇄 전에 시험 삼아 찍어 본 '교정쇄'다. 교정쇄(proof)를 읽는다(read)는 뜻. 과거형도 철자는 proofread 그대로이고 발음만 '-레드'로 바뀐다.",
+      "family": [
+        {
+          "word": "proofreader",
+          "pos": "n.",
+          "ko": "교정자"
+        },
+        {
+          "word": "proofreading",
+          "pos": "n.",
+          "ko": "교정 (작업)"
+        }
+      ],
+      "related": [
+        {
+          "word": "edit",
+          "ko": "편집하다",
+          "note": "edit은 내용·구성까지 고치는 것, proofread는 마지막에 오탈자·문법을 잡는 것"
+        }
+      ]
+    },
+    {
+      "headword": "deviate",
+      "pos": "v.",
+      "ko": "벗어나다, 이탈하다",
+      "example_en": "Employees must not deviate from the safety procedures under any circumstances.",
+      "example_ko": "직원들은 어떠한 경우에도 안전 절차에서 벗어나서는 안 된다.",
+      "collocations": [
+        "deviate from the plan",
+        "deviate from the norm"
+      ],
+      "note": "de-(떨어져) + via(길) = 길에서 벗어나다. 그래서 전치사는 항상 from. via(~을 경유하여)와 같은 뿌리이고, 통계의 '표준편차'가 standard deviation이다.",
+      "family": [
+        {
+          "word": "deviation",
+          "pos": "n.",
+          "ko": "이탈; 편차"
+        },
+        {
+          "word": "deviant",
+          "pos": "a.",
+          "ko": "(사회 규범에서) 일탈한 — 부정적 어감이 강함"
+        }
+      ]
+    },
+    {
+      "headword": "commemorate",
+      "pos": "v.",
+      "ko": "기념하다, 추모하다",
+      "example_en": "The company held a banquet to commemorate its fiftieth anniversary.",
+      "example_ko": "그 회사는 창립 50주년을 기념하기 위해 연회를 열었다.",
+      "collocations": [
+        "commemorate the anniversary",
+        "commemorate the victims"
+      ],
+      "note": "com-(함께) + memor(기억하는) = 함께 기억하다. memory·memorial이 보이면 뜻이 풀린다. '함께 기억'이므로 기쁜 창립일에도, 슬픈 참사 추모에도 쓸 수 있다.",
+      "family": [
+        {
+          "word": "commemoration",
+          "pos": "n.",
+          "ko": "기념, 추모"
+        },
+        {
+          "word": "commemorative",
+          "pos": "a.",
+          "ko": "기념하는 — a commemorative plaque(기념 명판)"
+        }
+      ],
+      "related": [
+        {
+          "word": "celebrate",
+          "ko": "축하하다",
+          "note": "celebrate는 즐거운 축하에만, commemorate는 엄숙한 추모까지 포함"
+        }
+      ]
+    }
+  ]
+}
